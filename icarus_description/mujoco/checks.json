@@ -1,0 +1,668 @@
+{
+  "load": {
+    "ok": true,
+    "nbody": 63,
+    "njnt": 62,
+    "nu": 31,
+    "nq": 68,
+    "floating_base": true,
+    "contacts_at_home": 132
+  },
+  "sweep": {
+    "kinematic_ok": true,
+    "dynamic_ok": true,
+    "max_tracking_error": {
+      "hip_pitch_left": 2.32,
+      "hip_pitch_left_unit": "deg",
+      "hip_roll_left": 5.52,
+      "hip_roll_left_unit": "deg",
+      "hip_yaw_left": 0.56,
+      "hip_yaw_left_unit": "deg",
+      "knee_left": 2.62,
+      "knee_left_unit": "deg",
+      "ankle_pitch_left": 0.5,
+      "ankle_pitch_left_unit": "deg",
+      "ankle_roll_left": 0.2,
+      "ankle_roll_left_unit": "deg",
+      "hip_pitch_right": 2.32,
+      "hip_pitch_right_unit": "deg",
+      "hip_roll_right": 5.97,
+      "hip_roll_right_unit": "deg",
+      "hip_yaw_right": 0.56,
+      "hip_yaw_right_unit": "deg",
+      "knee_right": 2.62,
+      "knee_right_unit": "deg",
+      "ankle_pitch_right": 0.5,
+      "ankle_pitch_right_unit": "deg",
+      "ankle_roll_right": 0.2,
+      "ankle_roll_right_unit": "deg",
+      "waist_yaw": 4.7,
+      "waist_yaw_unit": "deg",
+      "waist_roll": 4.9,
+      "waist_roll_unit": "deg",
+      "waist_pitch": 1.01,
+      "waist_pitch_unit": "deg",
+      "shoulder_pitch_left": 3.49,
+      "shoulder_pitch_left_unit": "deg",
+      "shoulder_roll_left": 3.21,
+      "shoulder_roll_left_unit": "deg",
+      "shoulder_yaw_left": 0.94,
+      "shoulder_yaw_left_unit": "deg",
+      "elbow_left": 1.85,
+      "elbow_left_unit": "deg",
+      "wrist_roll_left": 8.94,
+      "wrist_roll_left_unit": "deg",
+      "wrist_pitch_left": 5.5,
+      "wrist_pitch_left_unit": "deg",
+      "wrist_yaw_left": 45.33,
+      "wrist_yaw_left_unit": "deg",
+      "shoulder_pitch_right": 3.49,
+      "shoulder_pitch_right_unit": "deg",
+      "shoulder_roll_right": 3.17,
+      "shoulder_roll_right_unit": "deg",
+      "shoulder_yaw_right": 0.94,
+      "shoulder_yaw_right_unit": "deg",
+      "elbow_right": 1.85,
+      "elbow_right_unit": "deg",
+      "wrist_roll_right": 8.94,
+      "wrist_roll_right_unit": "deg",
+      "wrist_pitch_right": 5.5,
+      "wrist_pitch_right_unit": "deg",
+      "wrist_yaw_right": 42.48,
+      "wrist_yaw_right_unit": "deg",
+      "neck_yaw": 4.81,
+      "neck_yaw_unit": "deg",
+      "neck_pitch": 1.86,
+      "neck_pitch_unit": "deg"
+    },
+    "warnings": {},
+    "reached": {
+      "hip_pitch_left": {
+        "range": [
+          -110.0,
+          40.0
+        ],
+        "reached": [
+          -110.8,
+          40.4
+        ]
+      },
+      "hip_roll_left": {
+        "range": [
+          -20.0,
+          45.0
+        ],
+        "reached": [
+          -15.7,
+          44.7
+        ],
+        "blocked_end": -20.0,
+        "first_contact_at": -11.5,
+        "parts_touching": [
+          "foot_left",
+          "foot_right"
+        ],
+        "cause": "the other side (foot_right), not this left limb itself",
+        "reach_ignoring_other_side": -20.0
+      },
+      "hip_yaw_left": {
+        "range": [
+          -45.0,
+          45.0
+        ],
+        "reached": [
+          -45.0,
+          45.0
+        ]
+      },
+      "knee_left": {
+        "range": [
+          0.0,
+          150.0
+        ],
+        "reached": [
+          0.0,
+          150.1
+        ]
+      },
+      "ankle_pitch_left": {
+        "range": [
+          -40.0,
+          40.0
+        ],
+        "reached": [
+          -40.0,
+          40.0
+        ]
+      },
+      "ankle_roll_left": {
+        "range": [
+          -20.0,
+          20.0
+        ],
+        "reached": [
+          -20.0,
+          20.0
+        ]
+      },
+      "hip_pitch_right": {
+        "range": [
+          -110.0,
+          40.0
+        ],
+        "reached": [
+          -110.8,
+          40.4
+        ]
+      },
+      "hip_roll_right": {
+        "range": [
+          -45.0,
+          20.0
+        ],
+        "reached": [
+          -44.7,
+          15.7
+        ],
+        "blocked_end": 20.0,
+        "first_contact_at": 11.5,
+        "parts_touching": [
+          "foot_left",
+          "foot_right"
+        ],
+        "cause": "the other side (foot_left), not this right limb itself",
+        "reach_ignoring_other_side": 20.0
+      },
+      "hip_yaw_right": {
+        "range": [
+          -45.0,
+          45.0
+        ],
+        "reached": [
+          -45.0,
+          45.0
+        ]
+      },
+      "knee_right": {
+        "range": [
+          0.0,
+          150.0
+        ],
+        "reached": [
+          0.0,
+          150.1
+        ]
+      },
+      "ankle_pitch_right": {
+        "range": [
+          -40.0,
+          40.0
+        ],
+        "reached": [
+          -40.0,
+          40.0
+        ]
+      },
+      "ankle_roll_right": {
+        "range": [
+          -20.0,
+          20.0
+        ],
+        "reached": [
+          -20.0,
+          20.0
+        ]
+      },
+      "waist_yaw": {
+        "range": [
+          -150.0,
+          150.0
+        ],
+        "reached": [
+          -150.4,
+          150.4
+        ]
+      },
+      "waist_roll": {
+        "range": [
+          -30.0,
+          30.0
+        ],
+        "reached": [
+          -28.2,
+          28.3
+        ]
+      },
+      "waist_pitch": {
+        "range": [
+          -30.0,
+          40.0
+        ],
+        "reached": [
+          -30.1,
+          40.2
+        ]
+      },
+      "shoulder_pitch_left": {
+        "range": [
+          -180.0,
+          60.0
+        ],
+        "reached": [
+          -180.6,
+          60.5
+        ]
+      },
+      "shoulder_roll_left": {
+        "range": [
+          0.0,
+          90.0
+        ],
+        "reached": [
+          0.0,
+          90.0
+        ]
+      },
+      "shoulder_yaw_left": {
+        "range": [
+          -90.0,
+          90.0
+        ],
+        "reached": [
+          -90.0,
+          90.0
+        ]
+      },
+      "elbow_left": {
+        "range": [
+          -120.0,
+          0.0
+        ],
+        "reached": [
+          -120.3,
+          0.1
+        ]
+      },
+      "wrist_roll_left": {
+        "range": [
+          -150.0,
+          150.0
+        ],
+        "reached": [
+          -150.0,
+          150.0
+        ]
+      },
+      "wrist_pitch_left": {
+        "range": [
+          -90.0,
+          90.0
+        ],
+        "reached": [
+          -90.0,
+          90.0
+        ]
+      },
+      "wrist_yaw_left": {
+        "range": [
+          -90.0,
+          90.0
+        ],
+        "reached": [
+          -53.6,
+          90.0
+        ],
+        "blocked_end": -90.0,
+        "first_contact_at": -26.5,
+        "parts_touching": [
+          "actuator_hip_yaw_left",
+          "finger_middle_distal_left"
+        ],
+        "cause": "parts on the same side",
+        "best_with_parent": {
+          "joint": "wrist_pitch_left",
+          "at": 90.0,
+          "reached": -60.5
+        }
+      },
+      "shoulder_pitch_right": {
+        "range": [
+          -180.0,
+          60.0
+        ],
+        "reached": [
+          -180.6,
+          60.5
+        ]
+      },
+      "shoulder_roll_right": {
+        "range": [
+          -90.0,
+          0.0
+        ],
+        "reached": [
+          -90.0,
+          0.0
+        ]
+      },
+      "shoulder_yaw_right": {
+        "range": [
+          -90.0,
+          90.0
+        ],
+        "reached": [
+          -90.0,
+          90.0
+        ]
+      },
+      "elbow_right": {
+        "range": [
+          -120.0,
+          0.0
+        ],
+        "reached": [
+          -120.3,
+          0.1
+        ]
+      },
+      "wrist_roll_right": {
+        "range": [
+          -150.0,
+          150.0
+        ],
+        "reached": [
+          -150.0,
+          150.0
+        ]
+      },
+      "wrist_pitch_right": {
+        "range": [
+          -90.0,
+          90.0
+        ],
+        "reached": [
+          -90.0,
+          90.0
+        ]
+      },
+      "wrist_yaw_right": {
+        "range": [
+          -90.0,
+          90.0
+        ],
+        "reached": [
+          -90.0,
+          50.8
+        ],
+        "blocked_end": 90.0,
+        "first_contact_at": 26.5,
+        "parts_touching": [
+          "actuator_hip_yaw_right",
+          "finger_middle_distal_right"
+        ],
+        "cause": "parts on the same side",
+        "best_with_parent": {
+          "joint": "wrist_pitch_right",
+          "at": 90.0,
+          "reached": 61.0
+        }
+      },
+      "neck_yaw": {
+        "range": [
+          -80.0,
+          80.0
+        ],
+        "reached": [
+          -80.0,
+          80.0
+        ]
+      },
+      "neck_pitch": {
+        "range": [
+          -30.0,
+          30.0
+        ],
+        "reached": [
+          -30.0,
+          30.0
+        ]
+      }
+    },
+    "blocked": {
+      "hip_roll_left": {
+        "range": [
+          -20.0,
+          45.0
+        ],
+        "reached": [
+          -15.7,
+          44.7
+        ],
+        "blocked_end": -20.0,
+        "first_contact_at": -11.5,
+        "parts_touching": [
+          "foot_left",
+          "foot_right"
+        ],
+        "cause": "the other side (foot_right), not this left limb itself",
+        "reach_ignoring_other_side": -20.0
+      },
+      "hip_roll_right": {
+        "range": [
+          -45.0,
+          20.0
+        ],
+        "reached": [
+          -44.7,
+          15.7
+        ],
+        "blocked_end": 20.0,
+        "first_contact_at": 11.5,
+        "parts_touching": [
+          "foot_left",
+          "foot_right"
+        ],
+        "cause": "the other side (foot_left), not this right limb itself",
+        "reach_ignoring_other_side": 20.0
+      },
+      "wrist_yaw_left": {
+        "range": [
+          -90.0,
+          90.0
+        ],
+        "reached": [
+          -53.6,
+          90.0
+        ],
+        "blocked_end": -90.0,
+        "first_contact_at": -26.5,
+        "parts_touching": [
+          "actuator_hip_yaw_left",
+          "finger_middle_distal_left"
+        ],
+        "cause": "parts on the same side",
+        "best_with_parent": {
+          "joint": "wrist_pitch_left",
+          "at": 90.0,
+          "reached": -60.5
+        }
+      },
+      "wrist_yaw_right": {
+        "range": [
+          -90.0,
+          90.0
+        ],
+        "reached": [
+          -90.0,
+          50.8
+        ],
+        "blocked_end": 90.0,
+        "first_contact_at": 26.5,
+        "parts_touching": [
+          "actuator_hip_yaw_right",
+          "finger_middle_distal_right"
+        ],
+        "cause": "parts on the same side",
+        "best_with_parent": {
+          "joint": "wrist_pitch_right",
+          "at": 90.0,
+          "reached": 61.0
+        }
+      }
+    },
+    "ok": true
+  },
+  "mass": {
+    "ok": true,
+    "model_total_kg": 38.541,
+    "actuator_kg": 28.736,
+    "spec_estimate_total_kg": 44.4,
+    "spec_estimate_actuator_kg": 28.9,
+    "vs_estimate": "-13.2 %"
+  },
+  "stand": {
+    "ok": true,
+    "seconds": 5.0,
+    "generated_kp": {
+      "hip_pitch_left": 2000.0,
+      "hip_roll_left": 1420.0,
+      "hip_yaw_left": 1050.0,
+      "knee_left": 2000.0,
+      "ankle_pitch_left": 1603.3,
+      "ankle_roll_left": 1730.6,
+      "hip_pitch_right": 2000.0,
+      "hip_roll_right": 1420.0,
+      "hip_yaw_right": 1050.0,
+      "knee_right": 2000.0,
+      "ankle_pitch_right": 1603.3,
+      "ankle_roll_right": 1730.6,
+      "waist_yaw": 600.0,
+      "waist_roll": 1482.0,
+      "waist_pitch": 1084.7,
+      "shoulder_pitch_left": 600.0,
+      "shoulder_roll_left": 600.0,
+      "shoulder_yaw_left": 340.0,
+      "elbow_left": 340.0,
+      "wrist_roll_left": 49.0,
+      "wrist_pitch_left": 49.0,
+      "wrist_yaw_left": 49.0,
+      "shoulder_pitch_right": 600.0,
+      "shoulder_roll_right": 600.0,
+      "shoulder_yaw_right": 340.0,
+      "elbow_right": 340.0,
+      "wrist_roll_right": 49.0,
+      "wrist_pitch_right": 49.0,
+      "wrist_yaw_right": 49.0,
+      "neck_yaw": 49.0,
+      "neck_pitch": 49.0
+    },
+    "at_generated_gains": {
+      "gain_scale": 1.0,
+      "ok": true,
+      "height_start_m": 0.6845,
+      "height_end_m": 0.6857,
+      "tilt_deg": 0.03,
+      "drift_xy_m": 0.0002,
+      "peak_force_fraction_of_limit": {
+        "hip_pitch_left": 0.002,
+        "hip_roll_left": 0.0,
+        "hip_yaw_left": 0.0,
+        "knee_left": 0.002,
+        "ankle_pitch_left": 0.006,
+        "ankle_roll_left": 0.0,
+        "hip_pitch_right": 0.002,
+        "hip_roll_right": 0.0,
+        "hip_yaw_right": 0.0,
+        "knee_right": 0.002,
+        "ankle_pitch_right": 0.006,
+        "ankle_roll_right": 0.0,
+        "waist_yaw": 0.0,
+        "waist_roll": 0.0,
+        "waist_pitch": 0.006,
+        "shoulder_pitch_left": 0.001,
+        "shoulder_roll_left": 0.007,
+        "shoulder_yaw_left": 0.0,
+        "elbow_left": 0.001,
+        "wrist_roll_left": 0.001,
+        "wrist_pitch_left": 0.006,
+        "wrist_yaw_left": 0.008,
+        "shoulder_pitch_right": 0.001,
+        "shoulder_roll_right": 0.007,
+        "shoulder_yaw_right": 0.0,
+        "elbow_right": 0.001,
+        "wrist_roll_right": 0.001,
+        "wrist_pitch_right": 0.006,
+        "wrist_yaw_right": 0.008,
+        "neck_yaw": 0.0,
+        "neck_pitch": 0.003
+      }
+    },
+    "min_gain_scale_that_stands": 0.1,
+    "min_kp_that_stands": {
+      "hip_pitch_left": 200.0,
+      "hip_roll_left": 142.0,
+      "hip_yaw_left": 105.0,
+      "knee_left": 200.0,
+      "ankle_pitch_left": 160.3,
+      "ankle_roll_left": 173.1,
+      "hip_pitch_right": 200.0,
+      "hip_roll_right": 142.0,
+      "hip_yaw_right": 105.0,
+      "knee_right": 200.0,
+      "ankle_pitch_right": 160.3,
+      "ankle_roll_right": 173.1,
+      "waist_yaw": 60.0,
+      "waist_roll": 148.2,
+      "waist_pitch": 108.5,
+      "shoulder_pitch_left": 60.0,
+      "shoulder_roll_left": 60.0,
+      "shoulder_yaw_left": 34.0,
+      "elbow_left": 34.0,
+      "wrist_roll_left": 4.9,
+      "wrist_pitch_left": 4.9,
+      "wrist_yaw_left": 4.9,
+      "shoulder_pitch_right": 60.0,
+      "shoulder_roll_right": 60.0,
+      "shoulder_yaw_right": 34.0,
+      "elbow_right": 34.0,
+      "wrist_roll_right": 4.9,
+      "wrist_pitch_right": 4.9,
+      "wrist_yaw_right": 4.9,
+      "neck_yaw": 4.9,
+      "neck_pitch": 4.9
+    },
+    "ladder": [
+      {
+        "gain_scale": 0.02,
+        "ok": false,
+        "height_end_m": 0.0667,
+        "tilt_deg": 88.29
+      },
+      {
+        "gain_scale": 0.05,
+        "ok": false,
+        "height_end_m": 0.0668,
+        "tilt_deg": 87.86
+      },
+      {
+        "gain_scale": 0.1,
+        "ok": true,
+        "height_end_m": 0.6856,
+        "tilt_deg": 1.07
+      },
+      {
+        "gain_scale": 0.2,
+        "ok": true,
+        "height_end_m": 0.6857,
+        "tilt_deg": 0.22
+      },
+      {
+        "gain_scale": 0.5,
+        "ok": true,
+        "height_end_m": 0.6857,
+        "tilt_deg": 0.06
+      }
+    ]
+  },
+  "ok": true
+}

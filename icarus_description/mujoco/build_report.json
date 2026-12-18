@@ -9,9 +9,9 @@
     "meshes": "sim/humanoid_streamlined/meshes"
   },
   "mass": {
-    "total_kg": 38.442,
+    "total_kg": 38.5412,
     "actuator_kg": 28.736,
-    "spec_estimate_total_kg": 44.3,
+    "spec_estimate_total_kg": 44.4,
     "spec_estimate_actuator_kg": 28.9,
     "spec_mass_budget_kg": 38
   },
@@ -179,7 +179,7 @@
         "actuator_shoulder_pitch_right",
         "actuator_neck_yaw"
       ],
-      "mass_kg": 7.2969,
+      "mass_kg": 7.3975,
       "parent": "waist_cross",
       "joint": "waist_pitch"
     },
@@ -206,7 +206,7 @@
         "elbow_bracket_left",
         "actuator_elbow_left"
       ],
-      "mass_kg": 0.5584,
+      "mass_kg": 0.5411,
       "parent": "link_upper_left",
       "joint": "shoulder_yaw_left"
     },
@@ -238,7 +238,7 @@
         "wrist_pulley_yaw_left",
         "wrist_belt_yaw_left"
       ],
-      "mass_kg": 0.1584,
+      "mass_kg": 0.175,
       "parent": "wrist_bracket_left",
       "joint": "wrist_pitch_left"
     },
@@ -400,7 +400,7 @@
         "elbow_bracket_right",
         "actuator_elbow_right"
       ],
-      "mass_kg": 0.5584,
+      "mass_kg": 0.5411,
       "parent": "link_upper_right",
       "joint": "shoulder_yaw_right"
     },
@@ -432,7 +432,7 @@
         "wrist_pulley_yaw_right",
         "wrist_belt_yaw_right"
       ],
-      "mass_kg": 0.1584,
+      "mass_kg": 0.175,
       "parent": "wrist_bracket_right",
       "joint": "wrist_pitch_right"
     },
@@ -751,7 +751,7 @@
       "source": "spec mass_kg"
     },
     "waist_frame": {
-      "mass_kg": 0.1438,
+      "mass_kg": 0.2444,
       "source": "spec mass_kg"
     },
     "actuator_waist_a": {
@@ -819,7 +819,7 @@
       "source": "catalog myactuator-x4-36-l"
     },
     "elbow_bracket_left": {
-      "mass_kg": 0.1984,
+      "mass_kg": 0.1811,
       "source": "spec mass_kg"
     },
     "actuator_elbow_left": {
@@ -855,7 +855,7 @@
       "source": "spec mass_kg"
     },
     "wrist_link_left": {
-      "mass_kg": 0.076,
+      "mass_kg": 0.0926,
       "source": "spec mass_kg"
     },
     "actuator_wrist_yaw_left": {
@@ -983,7 +983,7 @@
       "source": "catalog myactuator-x4-36-l"
     },
     "elbow_bracket_right": {
-      "mass_kg": 0.1984,
+      "mass_kg": 0.1811,
       "source": "spec mass_kg"
     },
     "actuator_elbow_right": {
@@ -1019,7 +1019,7 @@
       "source": "spec mass_kg"
     },
     "wrist_link_right": {
-      "mass_kg": 0.076,
+      "mass_kg": 0.0926,
       "source": "spec mass_kg"
     },
     "actuator_wrist_yaw_right": {

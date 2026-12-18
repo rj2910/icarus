@@ -429,7 +429,7 @@
     <collision name="waist_cross_c6"><geometry><mesh filename="meshes/waist_cross_c6.stl"/></geometry></collision>
   </link>
   <link name="waist_frame">
-    <inertial><origin xyz="0.00749713 -0.000363168 0.136241" rpy="0 0 0"/><mass value="7.2969"/><inertia ixx="0.0636005" ixy="-1.98672e-05" ixz="0.00384671" iyy="0.0479023" iyz="0.000155885" izz="0.0302694"/></inertial>
+    <inertial><origin xyz="0.0074272 -0.000358229 0.134799" rpy="0 0 0"/><mass value="7.3975"/><inertia ixx="0.0648369" ixy="-1.96819e-05" ixz="0.00379322" iyy="0.0493901" iyz="0.000159708" izz="0.0307498"/></inertial>
     <visual name="waist_frame"><geometry><mesh filename="meshes/waist_frame.stl"/></geometry></visual>
     <visual name="actuator_waist_a"><geometry><mesh filename="meshes/actuator_waist_a.stl"/></geometry></visual>
     <visual name="waist_crank_a"><geometry><mesh filename="meshes/waist_crank_a.stl"/></geometry></visual>
@@ -558,7 +558,7 @@
     <collision name="actuator_shoulder_yaw_left_hull"><geometry><mesh filename="meshes/actuator_shoulder_yaw_left_hull.stl"/></geometry></collision>
   </link>
   <link name="elbow_bracket_left">
-    <inertial><origin xyz="5.67524e-18 0.019833 -0.0691809" rpy="0 0 0"/><mass value="0.5584"/><inertia ixx="0.000630041" ixy="1.9716e-20" ixz="-1.31366e-19" iyy="0.000565195" iyz="8.23935e-05" izz="0.000301481"/></inertial>
+    <inertial><origin xyz="6.30567e-18 0.0201918 -0.0704321" rpy="0 0 0"/><mass value="0.5411"/><inertia ixx="0.00059391" ixy="4.94826e-21" ixz="-7.2858e-20" iyy="0.000531332" iyz="7.44862e-05" izz="0.000292926"/></inertial>
     <visual name="elbow_bracket_left"><geometry><mesh filename="meshes/elbow_bracket_left.stl"/></geometry></visual>
     <visual name="actuator_elbow_left"><geometry><mesh filename="meshes/actuator_elbow_left.stl"/></geometry></visual>
     <collision name="elbow_bracket_left_c0"><geometry><mesh filename="meshes/elbow_bracket_left_c0.stl"/></geometry></collision>
@@ -636,7 +636,7 @@
     <collision name="wrist_belt_pitch_left_c9"><geometry><mesh filename="meshes/wrist_belt_pitch_left_c9.stl"/></geometry></collision>
   </link>
   <link name="wrist_link_left">
-    <inertial><origin xyz="0.00166974 0.00583047 -0.00290925" rpy="0 0 0"/><mass value="0.1584"/><inertia ixx="7.25305e-05" ixy="8.83765e-07" ixz="1.52477e-06" iyy="6.36578e-05" iyz="-6.35397e-06" izz="7.13706e-05"/></inertial>
+    <inertial><origin xyz="0.00151135 0.00576107 -0.00432361" rpy="0 0 0"/><mass value="0.175"/><inertia ixx="7.81933e-05" ixy="8.6541e-07" ixz="1.1507e-06" iyy="6.87851e-05" iyz="-7.10576e-06" izz="7.5061e-05"/></inertial>
     <visual name="wrist_link_left"><geometry><mesh filename="meshes/wrist_link_left.stl"/></geometry></visual>
     <visual name="actuator_wrist_yaw_left"><geometry><mesh filename="meshes/actuator_wrist_yaw_left.stl"/></geometry></visual>
     <visual name="wrist_pulley_yaw_left"><geometry><mesh filename="meshes/wrist_pulley_yaw_left.stl"/></geometry></visual>
@@ -805,7 +805,7 @@
     <collision name="actuator_shoulder_yaw_right_hull"><geometry><mesh filename="meshes/actuator_shoulder_yaw_right_hull.stl"/></geometry></collision>
   </link>
   <link name="elbow_bracket_right">
-    <inertial><origin xyz="6.13459e-18 -0.019833 -0.0691809" rpy="0 0 0"/><mass value="0.5584"/><inertia ixx="0.000630041" ixy="-1.8838e-20" ixz="2.30755e-19" iyy="0.000565195" iyz="-8.23935e-05" izz="0.000301481"/></inertial>
+    <inertial><origin xyz="6.38931e-18 -0.0201918 -0.0704321" rpy="0 0 0"/><mass value="0.5411"/><inertia ixx="0.00059391" ixy="-7.29312e-21" ixz="2.22702e-19" iyy="0.000531332" iyz="-7.44862e-05" izz="0.000292926"/></inertial>
     <visual name="elbow_bracket_right"><geometry><mesh filename="meshes/elbow_bracket_right.stl"/></geometry></visual>
     <visual name="actuator_elbow_right"><geometry><mesh filename="meshes/actuator_elbow_right.stl"/></geometry></visual>
     <collision name="elbow_bracket_right_c0"><geometry><mesh filename="meshes/elbow_bracket_right_c0.stl"/></geometry></collision>
@@ -881,7 +881,7 @@
     <collision name="wrist_belt_pitch_right_c9"><geometry><mesh filename="meshes/wrist_belt_pitch_right_c9.stl"/></geometry></collision>
   </link>
   <link name="wrist_link_right">
-    <inertial><origin xyz="0.00166974 -0.00583047 -0.00290925" rpy="0 0 0"/><mass value="0.1584"/><inertia ixx="7.25305e-05" ixy="-8.83765e-07" ixz="1.52477e-06" iyy="6.36578e-05" iyz="6.35397e-06" izz="7.13706e-05"/></inertial>
+    <inertial><origin xyz="0.00151135 -0.00576107 -0.00432361" rpy="0 0 0"/><mass value="0.175"/><inertia ixx="7.81933e-05" ixy="-8.6541e-07" ixz="1.1507e-06" iyy="6.87851e-05" iyz="7.10576e-06" izz="7.5061e-05"/></inertial>
     <visual name="wrist_link_right"><geometry><mesh filename="meshes/wrist_link_right.stl"/></geometry></visual>
     <visual name="actuator_wrist_yaw_right"><geometry><mesh filename="meshes/actuator_wrist_yaw_right.stl"/></geometry></visual>
     <visual name="wrist_pulley_yaw_right"><geometry><mesh filename="meshes/wrist_pulley_yaw_right.stl"/></geometry></visual>
