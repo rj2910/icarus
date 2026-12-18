@@ -1,0 +1,2540 @@
+{
+  "robot": "humanoid_streamlined",
+  "floating_base": true,
+  "torque_limit": "peak",
+  "files": {
+    "urdf": "sim/humanoid_streamlined/humanoid_streamlined.urdf",
+    "mjcf": "sim/humanoid_streamlined/humanoid_streamlined.xml",
+    "scene": "sim/humanoid_streamlined/scene.xml",
+    "meshes": "sim/humanoid_streamlined/meshes"
+  },
+  "mass": {
+    "total_kg": 38.442,
+    "actuator_kg": 28.736,
+    "spec_estimate_total_kg": 44.3,
+    "spec_estimate_actuator_kg": 28.9,
+    "spec_mass_budget_kg": 38
+  },
+  "links": {
+    "pelvis": {
+      "parts": [
+        "pelvis",
+        "actuator_hip_pitch_left",
+        "actuator_hip_pitch_right",
+        "actuator_waist_yaw"
+      ],
+      "mass_kg": 4.7355,
+      "parent": null,
+      "joint": null
+    },
+    "hip_pitch_bracket_left": {
+      "parts": [
+        "hip_pitch_bracket_left",
+        "actuator_hip_roll_left"
+      ],
+      "mass_kg": 2.6054,
+      "parent": "pelvis",
+      "joint": "hip_pitch_left"
+    },
+    "hip_roll_bracket_left": {
+      "parts": [
+        "hip_roll_bracket_left",
+        "actuator_hip_yaw_left"
+      ],
+      "mass_kg": 1.6258,
+      "parent": "hip_pitch_bracket_left",
+      "joint": "hip_roll_left"
+    },
+    "link_thigh_left": {
+      "parts": [
+        "link_thigh_left",
+        "thigh_tube_left",
+        "actuator_knee_left"
+      ],
+      "mass_kg": 1.9324,
+      "parent": "hip_roll_bracket_left",
+      "joint": "hip_yaw_left"
+    },
+    "link_shank_left": {
+      "parts": [
+        "link_shank_left",
+        "shank_plate_left",
+        "actuator_ankle_a_left",
+        "actuator_ankle_b_left",
+        "ankle_crank_a_left",
+        "ankle_rod_a_left",
+        "ankle_crank_b_left",
+        "ankle_rod_b_left"
+      ],
+      "mass_kg": 3.4477,
+      "parent": "link_thigh_left",
+      "joint": "knee_left"
+    },
+    "ankle_cross_left": {
+      "parts": [
+        "ankle_cross_left"
+      ],
+      "mass_kg": 0.0538,
+      "parent": "link_shank_left",
+      "joint": "ankle_pitch_left"
+    },
+    "foot_left": {
+      "parts": [
+        "foot_left"
+      ],
+      "mass_kg": 0.4373,
+      "parent": "ankle_cross_left",
+      "joint": "ankle_roll_left"
+    },
+    "hip_pitch_bracket_right": {
+      "parts": [
+        "hip_pitch_bracket_right",
+        "actuator_hip_roll_right"
+      ],
+      "mass_kg": 2.6054,
+      "parent": "pelvis",
+      "joint": "hip_pitch_right"
+    },
+    "hip_roll_bracket_right": {
+      "parts": [
+        "hip_roll_bracket_right",
+        "actuator_hip_yaw_right"
+      ],
+      "mass_kg": 1.6258,
+      "parent": "hip_pitch_bracket_right",
+      "joint": "hip_roll_right"
+    },
+    "link_thigh_right": {
+      "parts": [
+        "link_thigh_right",
+        "thigh_tube_right",
+        "actuator_knee_right"
+      ],
+      "mass_kg": 1.9324,
+      "parent": "hip_roll_bracket_right",
+      "joint": "hip_yaw_right"
+    },
+    "link_shank_right": {
+      "parts": [
+        "link_shank_right",
+        "shank_plate_right",
+        "actuator_ankle_a_right",
+        "actuator_ankle_b_right",
+        "ankle_crank_a_right",
+        "ankle_rod_a_right",
+        "ankle_crank_b_right",
+        "ankle_rod_b_right"
+      ],
+      "mass_kg": 3.4477,
+      "parent": "link_thigh_right",
+      "joint": "knee_right"
+    },
+    "ankle_cross_right": {
+      "parts": [
+        "ankle_cross_right"
+      ],
+      "mass_kg": 0.0538,
+      "parent": "link_shank_right",
+      "joint": "ankle_pitch_right"
+    },
+    "foot_right": {
+      "parts": [
+        "foot_right"
+      ],
+      "mass_kg": 0.4373,
+      "parent": "ankle_cross_right",
+      "joint": "ankle_roll_right"
+    },
+    "waist_bracket": {
+      "parts": [
+        "waist_bracket"
+      ],
+      "mass_kg": 0.1836,
+      "parent": "pelvis",
+      "joint": "waist_yaw"
+    },
+    "waist_cross": {
+      "parts": [
+        "waist_cross"
+      ],
+      "mass_kg": 0.0352,
+      "parent": "waist_bracket",
+      "joint": "waist_roll"
+    },
+    "waist_frame": {
+      "parts": [
+        "waist_frame",
+        "actuator_waist_a",
+        "waist_crank_a",
+        "waist_rod_a",
+        "actuator_waist_b",
+        "waist_crank_b",
+        "waist_rod_b",
+        "torso",
+        "battery",
+        "driver_board",
+        "compute",
+        "imu",
+        "actuator_shoulder_pitch_left",
+        "actuator_shoulder_pitch_right",
+        "actuator_neck_yaw"
+      ],
+      "mass_kg": 7.2969,
+      "parent": "waist_cross",
+      "joint": "waist_pitch"
+    },
+    "shoulder_bracket_left": {
+      "parts": [
+        "shoulder_bracket_left",
+        "actuator_shoulder_roll_left"
+      ],
+      "mass_kg": 0.9258,
+      "parent": "waist_frame",
+      "joint": "shoulder_pitch_left"
+    },
+    "link_upper_left": {
+      "parts": [
+        "link_upper_left",
+        "actuator_shoulder_yaw_left"
+      ],
+      "mass_kg": 0.5504,
+      "parent": "shoulder_bracket_left",
+      "joint": "shoulder_roll_left"
+    },
+    "elbow_bracket_left": {
+      "parts": [
+        "elbow_bracket_left",
+        "actuator_elbow_left"
+      ],
+      "mass_kg": 0.5584,
+      "parent": "link_upper_left",
+      "joint": "shoulder_yaw_left"
+    },
+    "link_forearm_left": {
+      "parts": [
+        "link_forearm_left",
+        "forearm_tube_left",
+        "actuator_wrist_roll_left"
+      ],
+      "mass_kg": 0.2704,
+      "parent": "elbow_bracket_left",
+      "joint": "elbow_left"
+    },
+    "wrist_bracket_left": {
+      "parts": [
+        "wrist_bracket_left",
+        "actuator_wrist_pitch_left",
+        "wrist_pulley_pitch_left",
+        "wrist_belt_pitch_left"
+      ],
+      "mass_kg": 0.1343,
+      "parent": "link_forearm_left",
+      "joint": "wrist_roll_left"
+    },
+    "wrist_link_left": {
+      "parts": [
+        "wrist_link_left",
+        "actuator_wrist_yaw_left",
+        "wrist_pulley_yaw_left",
+        "wrist_belt_yaw_left"
+      ],
+      "mass_kg": 0.1584,
+      "parent": "wrist_bracket_left",
+      "joint": "wrist_pitch_left"
+    },
+    "palm_left": {
+      "parts": [
+        "palm_left",
+        "actuator_finger_index_mcp_left",
+        "actuator_finger_middle_mcp_left",
+        "actuator_finger_ring_mcp_left",
+        "actuator_finger_little_mcp_left",
+        "actuator_thumb_rotation_left",
+        "actuator_thumb_mcp_left",
+        "hand_mount_left"
+      ],
+      "mass_kg": 0.1508,
+      "parent": "wrist_link_left",
+      "joint": "wrist_yaw_left"
+    },
+    "finger_index_proximal_left": {
+      "parts": [
+        "finger_index_proximal_left"
+      ],
+      "mass_kg": 0.005,
+      "parent": "palm_left",
+      "joint": "finger_index_mcp_left"
+    },
+    "finger_index_middle_left": {
+      "parts": [
+        "finger_index_middle_left"
+      ],
+      "mass_kg": 0.003,
+      "parent": "finger_index_proximal_left",
+      "joint": "finger_index_pip_left"
+    },
+    "finger_index_distal_left": {
+      "parts": [
+        "finger_index_distal_left"
+      ],
+      "mass_kg": 0.004,
+      "parent": "finger_index_middle_left",
+      "joint": "finger_index_dip_left"
+    },
+    "finger_middle_proximal_left": {
+      "parts": [
+        "finger_middle_proximal_left"
+      ],
+      "mass_kg": 0.006,
+      "parent": "palm_left",
+      "joint": "finger_middle_mcp_left"
+    },
+    "finger_middle_middle_left": {
+      "parts": [
+        "finger_middle_middle_left"
+      ],
+      "mass_kg": 0.003,
+      "parent": "finger_middle_proximal_left",
+      "joint": "finger_middle_pip_left"
+    },
+    "finger_middle_distal_left": {
+      "parts": [
+        "finger_middle_distal_left"
+      ],
+      "mass_kg": 0.005,
+      "parent": "finger_middle_middle_left",
+      "joint": "finger_middle_dip_left"
+    },
+    "finger_ring_proximal_left": {
+      "parts": [
+        "finger_ring_proximal_left"
+      ],
+      "mass_kg": 0.005,
+      "parent": "palm_left",
+      "joint": "finger_ring_mcp_left"
+    },
+    "finger_ring_middle_left": {
+      "parts": [
+        "finger_ring_middle_left"
+      ],
+      "mass_kg": 0.003,
+      "parent": "finger_ring_proximal_left",
+      "joint": "finger_ring_pip_left"
+    },
+    "finger_ring_distal_left": {
+      "parts": [
+        "finger_ring_distal_left"
+      ],
+      "mass_kg": 0.004,
+      "parent": "finger_ring_middle_left",
+      "joint": "finger_ring_dip_left"
+    },
+    "finger_little_proximal_left": {
+      "parts": [
+        "finger_little_proximal_left"
+      ],
+      "mass_kg": 0.003,
+      "parent": "palm_left",
+      "joint": "finger_little_mcp_left"
+    },
+    "finger_little_middle_left": {
+      "parts": [
+        "finger_little_middle_left"
+      ],
+      "mass_kg": 0.002,
+      "parent": "finger_little_proximal_left",
+      "joint": "finger_little_pip_left"
+    },
+    "finger_little_distal_left": {
+      "parts": [
+        "finger_little_distal_left"
+      ],
+      "mass_kg": 0.003,
+      "parent": "finger_little_middle_left",
+      "joint": "finger_little_dip_left"
+    },
+    "finger_thumb_metacarpal_left": {
+      "parts": [
+        "finger_thumb_metacarpal_left"
+      ],
+      "mass_kg": 0.003,
+      "parent": "palm_left",
+      "joint": "thumb_rotation_left"
+    },
+    "finger_thumb_proximal_left": {
+      "parts": [
+        "finger_thumb_proximal_left"
+      ],
+      "mass_kg": 0.005,
+      "parent": "finger_thumb_metacarpal_left",
+      "joint": "thumb_mcp_left"
+    },
+    "finger_thumb_distal_left": {
+      "parts": [
+        "finger_thumb_distal_left"
+      ],
+      "mass_kg": 0.006,
+      "parent": "finger_thumb_proximal_left",
+      "joint": "thumb_ip_left"
+    },
+    "shoulder_bracket_right": {
+      "parts": [
+        "shoulder_bracket_right",
+        "actuator_shoulder_roll_right"
+      ],
+      "mass_kg": 0.9258,
+      "parent": "waist_frame",
+      "joint": "shoulder_pitch_right"
+    },
+    "link_upper_right": {
+      "parts": [
+        "link_upper_right",
+        "actuator_shoulder_yaw_right"
+      ],
+      "mass_kg": 0.5504,
+      "parent": "shoulder_bracket_right",
+      "joint": "shoulder_roll_right"
+    },
+    "elbow_bracket_right": {
+      "parts": [
+        "elbow_bracket_right",
+        "actuator_elbow_right"
+      ],
+      "mass_kg": 0.5584,
+      "parent": "link_upper_right",
+      "joint": "shoulder_yaw_right"
+    },
+    "link_forearm_right": {
+      "parts": [
+        "link_forearm_right",
+        "forearm_tube_right",
+        "actuator_wrist_roll_right"
+      ],
+      "mass_kg": 0.2704,
+      "parent": "elbow_bracket_right",
+      "joint": "elbow_right"
+    },
+    "wrist_bracket_right": {
+      "parts": [
+        "wrist_bracket_right",
+        "actuator_wrist_pitch_right",
+        "wrist_pulley_pitch_right",
+        "wrist_belt_pitch_right"
+      ],
+      "mass_kg": 0.1343,
+      "parent": "link_forearm_right",
+      "joint": "wrist_roll_right"
+    },
+    "wrist_link_right": {
+      "parts": [
+        "wrist_link_right",
+        "actuator_wrist_yaw_right",
+        "wrist_pulley_yaw_right",
+        "wrist_belt_yaw_right"
+      ],
+      "mass_kg": 0.1584,
+      "parent": "wrist_bracket_right",
+      "joint": "wrist_pitch_right"
+    },
+    "palm_right": {
+      "parts": [
+        "palm_right",
+        "actuator_finger_index_mcp_right",
+        "actuator_finger_middle_mcp_right",
+        "actuator_finger_ring_mcp_right",
+        "actuator_finger_little_mcp_right",
+        "actuator_thumb_rotation_right",
+        "actuator_thumb_mcp_right",
+        "hand_mount_right"
+      ],
+      "mass_kg": 0.1508,
+      "parent": "wrist_link_right",
+      "joint": "wrist_yaw_right"
+    },
+    "finger_index_proximal_right": {
+      "parts": [
+        "finger_index_proximal_right"
+      ],
+      "mass_kg": 0.005,
+      "parent": "palm_right",
+      "joint": "finger_index_mcp_right"
+    },
+    "finger_index_middle_right": {
+      "parts": [
+        "finger_index_middle_right"
+      ],
+      "mass_kg": 0.003,
+      "parent": "finger_index_proximal_right",
+      "joint": "finger_index_pip_right"
+    },
+    "finger_index_distal_right": {
+      "parts": [
+        "finger_index_distal_right"
+      ],
+      "mass_kg": 0.004,
+      "parent": "finger_index_middle_right",
+      "joint": "finger_index_dip_right"
+    },
+    "finger_middle_proximal_right": {
+      "parts": [
+        "finger_middle_proximal_right"
+      ],
+      "mass_kg": 0.006,
+      "parent": "palm_right",
+      "joint": "finger_middle_mcp_right"
+    },
+    "finger_middle_middle_right": {
+      "parts": [
+        "finger_middle_middle_right"
+      ],
+      "mass_kg": 0.003,
+      "parent": "finger_middle_proximal_right",
+      "joint": "finger_middle_pip_right"
+    },
+    "finger_middle_distal_right": {
+      "parts": [
+        "finger_middle_distal_right"
+      ],
+      "mass_kg": 0.005,
+      "parent": "finger_middle_middle_right",
+      "joint": "finger_middle_dip_right"
+    },
+    "finger_ring_proximal_right": {
+      "parts": [
+        "finger_ring_proximal_right"
+      ],
+      "mass_kg": 0.005,
+      "parent": "palm_right",
+      "joint": "finger_ring_mcp_right"
+    },
+    "finger_ring_middle_right": {
+      "parts": [
+        "finger_ring_middle_right"
+      ],
+      "mass_kg": 0.003,
+      "parent": "finger_ring_proximal_right",
+      "joint": "finger_ring_pip_right"
+    },
+    "finger_ring_distal_right": {
+      "parts": [
+        "finger_ring_distal_right"
+      ],
+      "mass_kg": 0.004,
+      "parent": "finger_ring_middle_right",
+      "joint": "finger_ring_dip_right"
+    },
+    "finger_little_proximal_right": {
+      "parts": [
+        "finger_little_proximal_right"
+      ],
+      "mass_kg": 0.003,
+      "parent": "palm_right",
+      "joint": "finger_little_mcp_right"
+    },
+    "finger_little_middle_right": {
+      "parts": [
+        "finger_little_middle_right"
+      ],
+      "mass_kg": 0.002,
+      "parent": "finger_little_proximal_right",
+      "joint": "finger_little_pip_right"
+    },
+    "finger_little_distal_right": {
+      "parts": [
+        "finger_little_distal_right"
+      ],
+      "mass_kg": 0.003,
+      "parent": "finger_little_middle_right",
+      "joint": "finger_little_dip_right"
+    },
+    "finger_thumb_metacarpal_right": {
+      "parts": [
+        "finger_thumb_metacarpal_right"
+      ],
+      "mass_kg": 0.003,
+      "parent": "palm_right",
+      "joint": "thumb_rotation_right"
+    },
+    "finger_thumb_proximal_right": {
+      "parts": [
+        "finger_thumb_proximal_right"
+      ],
+      "mass_kg": 0.005,
+      "parent": "finger_thumb_metacarpal_right",
+      "joint": "thumb_mcp_right"
+    },
+    "finger_thumb_distal_right": {
+      "parts": [
+        "finger_thumb_distal_right"
+      ],
+      "mass_kg": 0.006,
+      "parent": "finger_thumb_proximal_right",
+      "joint": "thumb_ip_right"
+    },
+    "neck_bracket": {
+      "parts": [
+        "neck_bracket",
+        "actuator_neck_pitch"
+      ],
+      "mass_kg": 0.155,
+      "parent": "waist_frame",
+      "joint": "neck_yaw"
+    },
+    "head": {
+      "parts": [
+        "head"
+      ],
+      "mass_kg": 0.214,
+      "parent": "neck_bracket",
+      "joint": "neck_pitch"
+    }
+  },
+  "parts": {
+    "pelvis": {
+      "mass_kg": 0.6355,
+      "source": "spec mass_kg"
+    },
+    "actuator_hip_pitch_left": {
+      "mass_kg": 1.64,
+      "source": "catalog myactuator-x10-200"
+    },
+    "hip_pitch_bracket_left": {
+      "mass_kg": 0.1854,
+      "source": "spec mass_kg"
+    },
+    "actuator_hip_roll_left": {
+      "mass_kg": 2.42,
+      "source": "catalog myactuator-rh-25"
+    },
+    "hip_roll_bracket_left": {
+      "mass_kg": 0.2258,
+      "source": "spec mass_kg"
+    },
+    "actuator_hip_yaw_left": {
+      "mass_kg": 1.4,
+      "source": "catalog myactuator-x8-120"
+    },
+    "link_thigh_left": {
+      "mass_kg": 0.2041,
+      "source": "spec mass_kg"
+    },
+    "thigh_tube_left": {
+      "mass_kg": 0.0883,
+      "source": "spec mass_kg"
+    },
+    "actuator_knee_left": {
+      "mass_kg": 1.64,
+      "source": "catalog myactuator-x10-200"
+    },
+    "link_shank_left": {
+      "mass_kg": 0.4001,
+      "source": "spec mass_kg"
+    },
+    "shank_plate_left": {
+      "mass_kg": 0.1078,
+      "source": "spec mass_kg"
+    },
+    "actuator_ankle_a_left": {
+      "mass_kg": 1.4,
+      "source": "catalog myactuator-x8-120"
+    },
+    "actuator_ankle_b_left": {
+      "mass_kg": 1.4,
+      "source": "catalog myactuator-x8-120"
+    },
+    "ankle_cross_left": {
+      "mass_kg": 0.0538,
+      "source": "spec mass_kg"
+    },
+    "foot_left": {
+      "mass_kg": 0.4373,
+      "source": "spec mass_kg"
+    },
+    "ankle_crank_a_left": {
+      "mass_kg": 0.0527,
+      "source": "spec mass_kg"
+    },
+    "ankle_rod_a_left": {
+      "mass_kg": 0.0238,
+      "source": "spec mass_kg"
+    },
+    "ankle_crank_b_left": {
+      "mass_kg": 0.0527,
+      "source": "spec mass_kg"
+    },
+    "ankle_rod_b_left": {
+      "mass_kg": 0.0106,
+      "source": "spec mass_kg"
+    },
+    "actuator_hip_pitch_right": {
+      "mass_kg": 1.64,
+      "source": "catalog myactuator-x10-200"
+    },
+    "hip_pitch_bracket_right": {
+      "mass_kg": 0.1854,
+      "source": "spec mass_kg"
+    },
+    "actuator_hip_roll_right": {
+      "mass_kg": 2.42,
+      "source": "catalog myactuator-rh-25"
+    },
+    "hip_roll_bracket_right": {
+      "mass_kg": 0.2258,
+      "source": "spec mass_kg"
+    },
+    "actuator_hip_yaw_right": {
+      "mass_kg": 1.4,
+      "source": "catalog myactuator-x8-120"
+    },
+    "link_thigh_right": {
+      "mass_kg": 0.2041,
+      "source": "spec mass_kg"
+    },
+    "thigh_tube_right": {
+      "mass_kg": 0.0883,
+      "source": "spec mass_kg"
+    },
+    "actuator_knee_right": {
+      "mass_kg": 1.64,
+      "source": "catalog myactuator-x10-200"
+    },
+    "link_shank_right": {
+      "mass_kg": 0.4001,
+      "source": "spec mass_kg"
+    },
+    "shank_plate_right": {
+      "mass_kg": 0.1078,
+      "source": "spec mass_kg"
+    },
+    "actuator_ankle_a_right": {
+      "mass_kg": 1.4,
+      "source": "catalog myactuator-x8-120"
+    },
+    "actuator_ankle_b_right": {
+      "mass_kg": 1.4,
+      "source": "catalog myactuator-x8-120"
+    },
+    "ankle_cross_right": {
+      "mass_kg": 0.0538,
+      "source": "spec mass_kg"
+    },
+    "foot_right": {
+      "mass_kg": 0.4373,
+      "source": "spec mass_kg"
+    },
+    "ankle_crank_a_right": {
+      "mass_kg": 0.0527,
+      "source": "spec mass_kg"
+    },
+    "ankle_rod_a_right": {
+      "mass_kg": 0.0238,
+      "source": "spec mass_kg"
+    },
+    "ankle_crank_b_right": {
+      "mass_kg": 0.0527,
+      "source": "spec mass_kg"
+    },
+    "ankle_rod_b_right": {
+      "mass_kg": 0.0106,
+      "source": "spec mass_kg"
+    },
+    "actuator_waist_yaw": {
+      "mass_kg": 0.82,
+      "source": "catalog myactuator-x6-60"
+    },
+    "waist_bracket": {
+      "mass_kg": 0.1836,
+      "source": "spec mass_kg"
+    },
+    "waist_cross": {
+      "mass_kg": 0.0352,
+      "source": "spec mass_kg"
+    },
+    "waist_frame": {
+      "mass_kg": 0.1438,
+      "source": "spec mass_kg"
+    },
+    "actuator_waist_a": {
+      "mass_kg": 1.4,
+      "source": "catalog myactuator-x8-120"
+    },
+    "waist_crank_a": {
+      "mass_kg": 0.0651,
+      "source": "spec mass_kg"
+    },
+    "waist_rod_a": {
+      "mass_kg": 0.0092,
+      "source": "spec mass_kg"
+    },
+    "actuator_waist_b": {
+      "mass_kg": 1.4,
+      "source": "catalog myactuator-x8-120"
+    },
+    "waist_crank_b": {
+      "mass_kg": 0.0651,
+      "source": "spec mass_kg"
+    },
+    "waist_rod_b": {
+      "mass_kg": 0.0092,
+      "source": "spec mass_kg"
+    },
+    "torso": {
+      "mass_kg": 0.47,
+      "source": "spec printed.grams"
+    },
+    "battery": {
+      "mass_kg": 1.4,
+      "source": "spec mass_kg"
+    },
+    "driver_board": {
+      "mass_kg": 0.25,
+      "source": "spec mass_kg"
+    },
+    "compute": {
+      "mass_kg": 0.35,
+      "source": "spec mass_kg"
+    },
+    "imu": {
+      "mass_kg": 0.02,
+      "source": "spec mass_kg"
+    },
+    "actuator_shoulder_pitch_left": {
+      "mass_kg": 0.82,
+      "source": "catalog myactuator-x6-60"
+    },
+    "shoulder_bracket_left": {
+      "mass_kg": 0.1058,
+      "source": "spec mass_kg"
+    },
+    "actuator_shoulder_roll_left": {
+      "mass_kg": 0.82,
+      "source": "catalog myactuator-x6-60"
+    },
+    "link_upper_left": {
+      "mass_kg": 0.1904,
+      "source": "spec mass_kg"
+    },
+    "actuator_shoulder_yaw_left": {
+      "mass_kg": 0.36,
+      "source": "catalog myactuator-x4-36-l"
+    },
+    "elbow_bracket_left": {
+      "mass_kg": 0.1984,
+      "source": "spec mass_kg"
+    },
+    "actuator_elbow_left": {
+      "mass_kg": 0.36,
+      "source": "catalog myactuator-x4-36-l"
+    },
+    "link_forearm_left": {
+      "mass_kg": 0.1596,
+      "source": "spec mass_kg"
+    },
+    "forearm_tube_left": {
+      "mass_kg": 0.0363,
+      "source": "spec mass_kg"
+    },
+    "actuator_wrist_roll_left": {
+      "mass_kg": 0.0745,
+      "source": "catalog feetech-sts3250"
+    },
+    "wrist_bracket_left": {
+      "mass_kg": 0.0523,
+      "source": "spec mass_kg"
+    },
+    "actuator_wrist_pitch_left": {
+      "mass_kg": 0.0745,
+      "source": "catalog feetech-sts3250"
+    },
+    "wrist_pulley_pitch_left": {
+      "mass_kg": 0.0045,
+      "source": "spec mass_kg"
+    },
+    "wrist_belt_pitch_left": {
+      "mass_kg": 0.003,
+      "source": "spec mass_kg"
+    },
+    "wrist_link_left": {
+      "mass_kg": 0.076,
+      "source": "spec mass_kg"
+    },
+    "actuator_wrist_yaw_left": {
+      "mass_kg": 0.0745,
+      "source": "catalog feetech-sts3250"
+    },
+    "wrist_pulley_yaw_left": {
+      "mass_kg": 0.0049,
+      "source": "spec mass_kg"
+    },
+    "wrist_belt_yaw_left": {
+      "mass_kg": 0.003,
+      "source": "spec mass_kg"
+    },
+    "palm_left": {
+      "mass_kg": 0.036,
+      "source": "spec printed.grams"
+    },
+    "actuator_finger_index_mcp_left": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "finger_index_proximal_left": {
+      "mass_kg": 0.005,
+      "source": "spec printed.grams"
+    },
+    "finger_index_middle_left": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "finger_index_distal_left": {
+      "mass_kg": 0.004,
+      "source": "spec printed.grams"
+    },
+    "actuator_finger_middle_mcp_left": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "finger_middle_proximal_left": {
+      "mass_kg": 0.006,
+      "source": "spec printed.grams"
+    },
+    "finger_middle_middle_left": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "finger_middle_distal_left": {
+      "mass_kg": 0.005,
+      "source": "spec printed.grams"
+    },
+    "actuator_finger_ring_mcp_left": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "finger_ring_proximal_left": {
+      "mass_kg": 0.005,
+      "source": "spec printed.grams"
+    },
+    "finger_ring_middle_left": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "finger_ring_distal_left": {
+      "mass_kg": 0.004,
+      "source": "spec printed.grams"
+    },
+    "actuator_finger_little_mcp_left": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "finger_little_proximal_left": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "finger_little_middle_left": {
+      "mass_kg": 0.002,
+      "source": "spec printed.grams"
+    },
+    "finger_little_distal_left": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "actuator_thumb_rotation_left": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "actuator_thumb_mcp_left": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "finger_thumb_metacarpal_left": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "finger_thumb_proximal_left": {
+      "mass_kg": 0.005,
+      "source": "spec printed.grams"
+    },
+    "finger_thumb_distal_left": {
+      "mass_kg": 0.006,
+      "source": "spec printed.grams"
+    },
+    "hand_mount_left": {
+      "mass_kg": 0.0344,
+      "source": "spec mass_kg"
+    },
+    "actuator_shoulder_pitch_right": {
+      "mass_kg": 0.82,
+      "source": "catalog myactuator-x6-60"
+    },
+    "shoulder_bracket_right": {
+      "mass_kg": 0.1058,
+      "source": "spec mass_kg"
+    },
+    "actuator_shoulder_roll_right": {
+      "mass_kg": 0.82,
+      "source": "catalog myactuator-x6-60"
+    },
+    "link_upper_right": {
+      "mass_kg": 0.1904,
+      "source": "spec mass_kg"
+    },
+    "actuator_shoulder_yaw_right": {
+      "mass_kg": 0.36,
+      "source": "catalog myactuator-x4-36-l"
+    },
+    "elbow_bracket_right": {
+      "mass_kg": 0.1984,
+      "source": "spec mass_kg"
+    },
+    "actuator_elbow_right": {
+      "mass_kg": 0.36,
+      "source": "catalog myactuator-x4-36-l"
+    },
+    "link_forearm_right": {
+      "mass_kg": 0.1596,
+      "source": "spec mass_kg"
+    },
+    "forearm_tube_right": {
+      "mass_kg": 0.0363,
+      "source": "spec mass_kg"
+    },
+    "actuator_wrist_roll_right": {
+      "mass_kg": 0.0745,
+      "source": "catalog feetech-sts3250"
+    },
+    "wrist_bracket_right": {
+      "mass_kg": 0.0523,
+      "source": "spec mass_kg"
+    },
+    "actuator_wrist_pitch_right": {
+      "mass_kg": 0.0745,
+      "source": "catalog feetech-sts3250"
+    },
+    "wrist_pulley_pitch_right": {
+      "mass_kg": 0.0045,
+      "source": "spec mass_kg"
+    },
+    "wrist_belt_pitch_right": {
+      "mass_kg": 0.003,
+      "source": "spec mass_kg"
+    },
+    "wrist_link_right": {
+      "mass_kg": 0.076,
+      "source": "spec mass_kg"
+    },
+    "actuator_wrist_yaw_right": {
+      "mass_kg": 0.0745,
+      "source": "catalog feetech-sts3250"
+    },
+    "wrist_pulley_yaw_right": {
+      "mass_kg": 0.0049,
+      "source": "spec mass_kg"
+    },
+    "wrist_belt_yaw_right": {
+      "mass_kg": 0.003,
+      "source": "spec mass_kg"
+    },
+    "palm_right": {
+      "mass_kg": 0.036,
+      "source": "spec printed.grams"
+    },
+    "actuator_finger_index_mcp_right": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "finger_index_proximal_right": {
+      "mass_kg": 0.005,
+      "source": "spec printed.grams"
+    },
+    "finger_index_middle_right": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "finger_index_distal_right": {
+      "mass_kg": 0.004,
+      "source": "spec printed.grams"
+    },
+    "actuator_finger_middle_mcp_right": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "finger_middle_proximal_right": {
+      "mass_kg": 0.006,
+      "source": "spec printed.grams"
+    },
+    "finger_middle_middle_right": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "finger_middle_distal_right": {
+      "mass_kg": 0.005,
+      "source": "spec printed.grams"
+    },
+    "actuator_finger_ring_mcp_right": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "finger_ring_proximal_right": {
+      "mass_kg": 0.005,
+      "source": "spec printed.grams"
+    },
+    "finger_ring_middle_right": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "finger_ring_distal_right": {
+      "mass_kg": 0.004,
+      "source": "spec printed.grams"
+    },
+    "actuator_finger_little_mcp_right": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "finger_little_proximal_right": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "finger_little_middle_right": {
+      "mass_kg": 0.002,
+      "source": "spec printed.grams"
+    },
+    "finger_little_distal_right": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "actuator_thumb_rotation_right": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "actuator_thumb_mcp_right": {
+      "mass_kg": 0.0134,
+      "source": "spec mass_kg"
+    },
+    "finger_thumb_metacarpal_right": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "finger_thumb_proximal_right": {
+      "mass_kg": 0.005,
+      "source": "spec printed.grams"
+    },
+    "finger_thumb_distal_right": {
+      "mass_kg": 0.006,
+      "source": "spec printed.grams"
+    },
+    "hand_mount_right": {
+      "mass_kg": 0.0344,
+      "source": "spec mass_kg"
+    },
+    "actuator_neck_yaw": {
+      "mass_kg": 0.0745,
+      "source": "catalog feetech-sts3250"
+    },
+    "neck_bracket": {
+      "mass_kg": 0.0805,
+      "source": "spec mass_kg"
+    },
+    "actuator_neck_pitch": {
+      "mass_kg": 0.0745,
+      "source": "catalog feetech-sts3250"
+    },
+    "head": {
+      "mass_kg": 0.214,
+      "source": "spec printed.grams"
+    }
+  },
+  "drives": {
+    "hip_pitch_left": {
+      "type": "revolute",
+      "actuator": "myactuator-x10-200",
+      "force_limit": 200,
+      "rated": 60,
+      "peak": 200,
+      "kp": 2000.0,
+      "kv": "dampratio 1",
+      "armature": 0.04539,
+      "damping": 1.29045,
+      "velocity": 7.7493,
+      "range": [
+        -1.91986,
+        0.69813
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "hip_roll_left": {
+      "type": "revolute",
+      "actuator": "myactuator-rh-25",
+      "force_limit": 142,
+      "rated": 108,
+      "peak": 142,
+      "kp": 1420.0,
+      "kv": "dampratio 1",
+      "armature": 1.31769,
+      "damping": 2.712,
+      "velocity": 2.618,
+      "range": [
+        -0.34907,
+        0.7854
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "hip_yaw_left": {
+      "type": "revolute",
+      "actuator": "myactuator-x8-120",
+      "force_limit": 105,
+      "rated": 43,
+      "peak": 105,
+      "kp": 1050.0,
+      "kv": "dampratio 1",
+      "armature": 0.022327,
+      "damping": 0.39475,
+      "velocity": 13.2994,
+      "range": [
+        -0.7854,
+        0.7854
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "knee_left": {
+      "type": "revolute",
+      "actuator": "myactuator-x10-200",
+      "force_limit": 200,
+      "rated": 60,
+      "peak": 200,
+      "kp": 2000.0,
+      "kv": "dampratio 1",
+      "armature": 0.04539,
+      "damping": 1.29045,
+      "velocity": 7.7493,
+      "range": [
+        0.0,
+        2.61799
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "ankle_pitch_left": {
+      "type": "revolute",
+      "actuator": "ankle_left: myactuator-x8-120 + myactuator-x8-120",
+      "force_limit": 160.335,
+      "rated": 65.6610172595392,
+      "peak": 160.33504214538638,
+      "kp": 1603.3504,
+      "kv": "dampratio 1",
+      "armature": 0.044655,
+      "damping": 0.89575,
+      "velocity": 8.9498,
+      "range": [
+        -0.69813,
+        0.69813
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "ankle_roll_left": {
+      "type": "revolute",
+      "actuator": "ankle_left: myactuator-x8-120 + myactuator-x8-120",
+      "force_limit": 173.0599,
+      "rated": 70.87213330900296,
+      "peak": 173.0598604057049,
+      "kp": 1730.5986,
+      "kv": "dampratio 1",
+      "armature": 0.033541,
+      "damping": 0.93565,
+      "velocity": 9.2481,
+      "range": [
+        -0.34907,
+        0.34907
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "hip_pitch_right": {
+      "type": "revolute",
+      "actuator": "myactuator-x10-200",
+      "force_limit": 200,
+      "rated": 60,
+      "peak": 200,
+      "kp": 2000.0,
+      "kv": "dampratio 1",
+      "armature": 0.04539,
+      "damping": 1.29045,
+      "velocity": 7.7493,
+      "range": [
+        -1.91986,
+        0.69813
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "hip_roll_right": {
+      "type": "revolute",
+      "actuator": "myactuator-rh-25",
+      "force_limit": 142,
+      "rated": 108,
+      "peak": 142,
+      "kp": 1420.0,
+      "kv": "dampratio 1",
+      "armature": 1.31769,
+      "damping": 2.712,
+      "velocity": 2.618,
+      "range": [
+        -0.7854,
+        0.34907
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "hip_yaw_right": {
+      "type": "revolute",
+      "actuator": "myactuator-x8-120",
+      "force_limit": 105,
+      "rated": 43,
+      "peak": 105,
+      "kp": 1050.0,
+      "kv": "dampratio 1",
+      "armature": 0.022327,
+      "damping": 0.39475,
+      "velocity": 13.2994,
+      "range": [
+        -0.7854,
+        0.7854
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "knee_right": {
+      "type": "revolute",
+      "actuator": "myactuator-x10-200",
+      "force_limit": 200,
+      "rated": 60,
+      "peak": 200,
+      "kp": 2000.0,
+      "kv": "dampratio 1",
+      "armature": 0.04539,
+      "damping": 1.29045,
+      "velocity": 7.7493,
+      "range": [
+        0.0,
+        2.61799
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "ankle_pitch_right": {
+      "type": "revolute",
+      "actuator": "ankle_right: myactuator-x8-120 + myactuator-x8-120",
+      "force_limit": 160.335,
+      "rated": 65.6610172595392,
+      "peak": 160.33504214538638,
+      "kp": 1603.3504,
+      "kv": "dampratio 1",
+      "armature": 0.044655,
+      "damping": 0.89575,
+      "velocity": 8.9498,
+      "range": [
+        -0.69813,
+        0.69813
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "ankle_roll_right": {
+      "type": "revolute",
+      "actuator": "ankle_right: myactuator-x8-120 + myactuator-x8-120",
+      "force_limit": 173.0599,
+      "rated": 70.87213330900296,
+      "peak": 173.0598604057049,
+      "kp": 1730.5986,
+      "kv": "dampratio 1",
+      "armature": 0.033541,
+      "damping": 0.93565,
+      "velocity": 9.2481,
+      "range": [
+        -0.34907,
+        0.34907
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "waist_yaw": {
+      "type": "revolute",
+      "actuator": "myactuator-x6-60",
+      "force_limit": 60,
+      "rated": 20,
+      "peak": 60,
+      "kp": 600.0,
+      "kv": "dampratio 1",
+      "armature": 0.009083,
+      "damping": 0.18724,
+      "velocity": 16.0221,
+      "range": [
+        -2.61799,
+        2.61799
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "waist_roll": {
+      "type": "revolute",
+      "actuator": "waist: myactuator-x8-120 + myactuator-x8-120",
+      "force_limit": 148.1952,
+      "rated": 60.68944783535782,
+      "peak": 148.195163318897,
+      "kp": 1481.9516,
+      "kv": "dampratio 1",
+      "armature": 0.039556,
+      "damping": 0.66709,
+      "velocity": 11.1076,
+      "range": [
+        -0.5236,
+        0.5236
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "waist_pitch": {
+      "type": "revolute",
+      "actuator": "waist: myactuator-x8-120 + myactuator-x8-120",
+      "force_limit": 108.4699,
+      "rated": 44.42100731465116,
+      "peak": 108.46990158228772,
+      "kp": 1084.699,
+      "kv": "dampratio 1",
+      "armature": 0.024143,
+      "damping": 0.37641,
+      "velocity": 14.4087,
+      "range": [
+        -0.5236,
+        0.69813
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "shoulder_pitch_left": {
+      "type": "revolute",
+      "actuator": "myactuator-x6-60",
+      "force_limit": 60,
+      "rated": 20,
+      "peak": 60,
+      "kp": 600.0,
+      "kv": "dampratio 1",
+      "armature": 0.009083,
+      "damping": 0.18724,
+      "velocity": 16.0221,
+      "range": [
+        -3.14159,
+        1.0472
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "shoulder_yaw_left": {
+      "type": "revolute",
+      "actuator": "myactuator-x4-36-l",
+      "force_limit": 34,
+      "rated": 10.5,
+      "peak": 34,
+      "kp": 340.0,
+      "kv": "dampratio 1",
+      "armature": 0.006351,
+      "damping": 0.19559,
+      "velocity": 8.6917,
+      "range": [
+        -1.5708,
+        1.5708
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "elbow_left": {
+      "type": "revolute",
+      "actuator": "myactuator-x4-36-l",
+      "force_limit": 34,
+      "rated": 10.5,
+      "peak": 34,
+      "kp": 340.0,
+      "kv": "dampratio 1",
+      "armature": 0.006351,
+      "damping": 0.19559,
+      "velocity": 8.6917,
+      "range": [
+        -2.0944,
+        0.0
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "wrist_roll_left": {
+      "type": "revolute",
+      "actuator": "feetech-sts3250",
+      "force_limit": 4.9,
+      "rated": 1.57,
+      "peak": 4.9,
+      "kp": 49.0,
+      "kv": "dampratio 1",
+      "armature": 0.025668,
+      "damping": 0.03119,
+      "velocity": 7.854,
+      "range": [
+        -2.61799,
+        2.61799
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "wrist_pitch_left": {
+      "type": "revolute",
+      "actuator": "feetech-sts3250",
+      "force_limit": 4.9,
+      "rated": 1.57,
+      "peak": 4.9,
+      "kp": 49.0,
+      "kv": "dampratio 1",
+      "armature": 0.025668,
+      "damping": 0.03119,
+      "velocity": 7.854,
+      "range": [
+        -1.5708,
+        1.5708
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "wrist_yaw_left": {
+      "type": "revolute",
+      "actuator": "feetech-sts3250",
+      "force_limit": 4.9,
+      "rated": 1.57,
+      "peak": 4.9,
+      "kp": 49.0,
+      "kv": "dampratio 1",
+      "armature": 0.025668,
+      "damping": 0.03119,
+      "velocity": 7.854,
+      "range": [
+        -1.5708,
+        1.5708
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "finger_index_mcp_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.61087,
+        1.0472
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "finger_index_pip_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.5236,
+        1.0472
+      ],
+      "mimic_of": "finger_index_mcp_left",
+      "mimic_ratio": 1.0,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_index_dip_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.34907,
+        1.0472
+      ],
+      "mimic_of": "finger_index_mcp_left",
+      "mimic_ratio": 0.75,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_middle_mcp_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.61087,
+        1.0472
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "finger_middle_pip_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.5236,
+        1.0472
+      ],
+      "mimic_of": "finger_middle_mcp_left",
+      "mimic_ratio": 1.0,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_middle_dip_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.34907,
+        1.0472
+      ],
+      "mimic_of": "finger_middle_mcp_left",
+      "mimic_ratio": 0.75,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_ring_mcp_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.61087,
+        1.0472
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "finger_ring_pip_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.5236,
+        1.0472
+      ],
+      "mimic_of": "finger_ring_mcp_left",
+      "mimic_ratio": 1.0,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_ring_dip_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.34907,
+        1.0472
+      ],
+      "mimic_of": "finger_ring_mcp_left",
+      "mimic_ratio": 0.75,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_little_mcp_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.61087,
+        0.7854
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "finger_little_pip_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.5236,
+        1.0472
+      ],
+      "mimic_of": "finger_little_mcp_left",
+      "mimic_ratio": 1.0,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_little_dip_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.34907,
+        1.0472
+      ],
+      "mimic_of": "finger_little_mcp_left",
+      "mimic_ratio": 0.75,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "thumb_rotation_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.69813,
+        0.87266
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "thumb_mcp_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.34907,
+        0.87266
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "thumb_ip_left": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.2618,
+        0.87266
+      ],
+      "mimic_of": "thumb_mcp_left",
+      "mimic_ratio": 1.0,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "shoulder_roll_left": {
+      "type": "revolute",
+      "actuator": "myactuator-x6-60",
+      "force_limit": 60,
+      "rated": 20,
+      "peak": 60,
+      "kp": 600.0,
+      "kv": "dampratio 1",
+      "armature": 0.009083,
+      "damping": 0.18724,
+      "velocity": 16.0221,
+      "range": [
+        0.0,
+        1.5708
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "shoulder_pitch_right": {
+      "type": "revolute",
+      "actuator": "myactuator-x6-60",
+      "force_limit": 60,
+      "rated": 20,
+      "peak": 60,
+      "kp": 600.0,
+      "kv": "dampratio 1",
+      "armature": 0.009083,
+      "damping": 0.18724,
+      "velocity": 16.0221,
+      "range": [
+        -3.14159,
+        1.0472
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "shoulder_yaw_right": {
+      "type": "revolute",
+      "actuator": "myactuator-x4-36-l",
+      "force_limit": 34,
+      "rated": 10.5,
+      "peak": 34,
+      "kp": 340.0,
+      "kv": "dampratio 1",
+      "armature": 0.006351,
+      "damping": 0.19559,
+      "velocity": 8.6917,
+      "range": [
+        -1.5708,
+        1.5708
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "elbow_right": {
+      "type": "revolute",
+      "actuator": "myactuator-x4-36-l",
+      "force_limit": 34,
+      "rated": 10.5,
+      "peak": 34,
+      "kp": 340.0,
+      "kv": "dampratio 1",
+      "armature": 0.006351,
+      "damping": 0.19559,
+      "velocity": 8.6917,
+      "range": [
+        -2.0944,
+        0.0
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "wrist_roll_right": {
+      "type": "revolute",
+      "actuator": "feetech-sts3250",
+      "force_limit": 4.9,
+      "rated": 1.57,
+      "peak": 4.9,
+      "kp": 49.0,
+      "kv": "dampratio 1",
+      "armature": 0.025668,
+      "damping": 0.03119,
+      "velocity": 7.854,
+      "range": [
+        -2.61799,
+        2.61799
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "wrist_pitch_right": {
+      "type": "revolute",
+      "actuator": "feetech-sts3250",
+      "force_limit": 4.9,
+      "rated": 1.57,
+      "peak": 4.9,
+      "kp": 49.0,
+      "kv": "dampratio 1",
+      "armature": 0.025668,
+      "damping": 0.03119,
+      "velocity": 7.854,
+      "range": [
+        -1.5708,
+        1.5708
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "wrist_yaw_right": {
+      "type": "revolute",
+      "actuator": "feetech-sts3250",
+      "force_limit": 4.9,
+      "rated": 1.57,
+      "peak": 4.9,
+      "kp": 49.0,
+      "kv": "dampratio 1",
+      "armature": 0.025668,
+      "damping": 0.03119,
+      "velocity": 7.854,
+      "range": [
+        -1.5708,
+        1.5708
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "finger_index_mcp_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.61087,
+        1.0472
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "finger_index_pip_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.5236,
+        1.0472
+      ],
+      "mimic_of": "finger_index_mcp_right",
+      "mimic_ratio": 1.0,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_index_dip_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.34907,
+        1.0472
+      ],
+      "mimic_of": "finger_index_mcp_right",
+      "mimic_ratio": 0.75,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_middle_mcp_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.61087,
+        1.0472
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "finger_middle_pip_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.5236,
+        1.0472
+      ],
+      "mimic_of": "finger_middle_mcp_right",
+      "mimic_ratio": 1.0,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_middle_dip_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.34907,
+        1.0472
+      ],
+      "mimic_of": "finger_middle_mcp_right",
+      "mimic_ratio": 0.75,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_ring_mcp_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.61087,
+        1.0472
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "finger_ring_pip_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.5236,
+        1.0472
+      ],
+      "mimic_of": "finger_ring_mcp_right",
+      "mimic_ratio": 1.0,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_ring_dip_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.34907,
+        1.0472
+      ],
+      "mimic_of": "finger_ring_mcp_right",
+      "mimic_ratio": 0.75,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_little_mcp_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.61087,
+        0.7854
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "finger_little_pip_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.5236,
+        1.0472
+      ],
+      "mimic_of": "finger_little_mcp_right",
+      "mimic_ratio": 1.0,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "finger_little_dip_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.34907,
+        1.0472
+      ],
+      "mimic_of": "finger_little_mcp_right",
+      "mimic_ratio": 0.75,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "thumb_rotation_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.69813,
+        0.87266
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "thumb_mcp_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.34907,
+        0.87266
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "thumb_ip_right": {
+      "type": "revolute",
+      "actuator": null,
+      "force_limit": 0.0,
+      "rated": null,
+      "peak": null,
+      "kp": 0.0,
+      "kv": "dampratio 1",
+      "armature": 0.001,
+      "damping": 0.01,
+      "velocity": 0.0,
+      "range": [
+        -0.2618,
+        0.87266
+      ],
+      "mimic_of": "thumb_mcp_right",
+      "mimic_ratio": 1.0,
+      "mimic_offset": 0.0,
+      "mimic_source": "spec"
+    },
+    "shoulder_roll_right": {
+      "type": "revolute",
+      "actuator": "myactuator-x6-60",
+      "force_limit": 60,
+      "rated": 20,
+      "peak": 60,
+      "kp": 600.0,
+      "kv": "dampratio 1",
+      "armature": 0.009083,
+      "damping": 0.18724,
+      "velocity": 16.0221,
+      "range": [
+        -1.5708,
+        0.0
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "neck_yaw": {
+      "type": "revolute",
+      "actuator": "feetech-sts3250",
+      "force_limit": 4.9,
+      "rated": 1.57,
+      "peak": 4.9,
+      "kp": 49.0,
+      "kv": "dampratio 1",
+      "armature": 0.025668,
+      "damping": 0.03119,
+      "velocity": 7.854,
+      "range": [
+        -1.39626,
+        1.39626
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    },
+    "neck_pitch": {
+      "type": "revolute",
+      "actuator": "feetech-sts3250",
+      "force_limit": 4.9,
+      "rated": 1.57,
+      "peak": 4.9,
+      "kp": 49.0,
+      "kv": "dampratio 1",
+      "armature": 0.025668,
+      "damping": 0.03119,
+      "velocity": 7.854,
+      "range": [
+        -0.5236,
+        0.5236
+      ],
+      "mimic_of": null,
+      "mimic_ratio": null,
+      "mimic_offset": null,
+      "mimic_source": null
+    }
+  },
+  "collision_meshes": {
+    "pelvis": 12,
+    "actuator_hip_pitch_left": 1,
+    "hip_pitch_bracket_left": 12,
+    "actuator_hip_roll_left": 1,
+    "hip_roll_bracket_left": 12,
+    "actuator_hip_yaw_left": 1,
+    "link_thigh_left": 12,
+    "thigh_tube_left": 11,
+    "actuator_knee_left": 1,
+    "link_shank_left": 32,
+    "shank_plate_left": 3,
+    "actuator_ankle_a_left": 1,
+    "actuator_ankle_b_left": 1,
+    "ankle_cross_left": 5,
+    "foot_left": 32,
+    "ankle_crank_a_left": 9,
+    "ankle_rod_a_left": 1,
+    "ankle_crank_b_left": 9,
+    "ankle_rod_b_left": 1,
+    "actuator_hip_pitch_right": 1,
+    "hip_pitch_bracket_right": 12,
+    "actuator_hip_roll_right": 1,
+    "hip_roll_bracket_right": 12,
+    "actuator_hip_yaw_right": 1,
+    "link_thigh_right": 12,
+    "thigh_tube_right": 11,
+    "actuator_knee_right": 1,
+    "link_shank_right": 32,
+    "shank_plate_right": 3,
+    "actuator_ankle_a_right": 1,
+    "actuator_ankle_b_right": 1,
+    "ankle_cross_right": 5,
+    "foot_right": 32,
+    "ankle_crank_a_right": 9,
+    "ankle_rod_a_right": 1,
+    "ankle_crank_b_right": 9,
+    "ankle_rod_b_right": 1,
+    "actuator_waist_yaw": 1,
+    "waist_bracket": 32,
+    "waist_cross": 7,
+    "waist_frame": 32,
+    "actuator_waist_a": 1,
+    "waist_crank_a": 4,
+    "waist_rod_a": 1,
+    "actuator_waist_b": 1,
+    "waist_crank_b": 5,
+    "waist_rod_b": 1,
+    "torso": 32,
+    "battery": 1,
+    "driver_board": 1,
+    "compute": 1,
+    "imu": 1,
+    "actuator_shoulder_pitch_left": 1,
+    "shoulder_bracket_left": 8,
+    "actuator_shoulder_roll_left": 1,
+    "link_upper_left": 7,
+    "actuator_shoulder_yaw_left": 1,
+    "elbow_bracket_left": 12,
+    "actuator_elbow_left": 1,
+    "link_forearm_left": 12,
+    "forearm_tube_left": 10,
+    "actuator_wrist_roll_left": 1,
+    "wrist_bracket_left": 12,
+    "actuator_wrist_pitch_left": 1,
+    "wrist_pulley_pitch_left": 1,
+    "wrist_belt_pitch_left": 10,
+    "wrist_link_left": 12,
+    "actuator_wrist_yaw_left": 1,
+    "wrist_pulley_yaw_left": 1,
+    "wrist_belt_yaw_left": 9,
+    "palm_left": 9,
+    "actuator_finger_index_mcp_left": 1,
+    "finger_index_proximal_left": 1,
+    "finger_index_middle_left": 1,
+    "finger_index_distal_left": 1,
+    "actuator_finger_middle_mcp_left": 1,
+    "finger_middle_proximal_left": 1,
+    "finger_middle_middle_left": 1,
+    "finger_middle_distal_left": 1,
+    "actuator_finger_ring_mcp_left": 1,
+    "finger_ring_proximal_left": 1,
+    "finger_ring_middle_left": 1,
+    "finger_ring_distal_left": 1,
+    "actuator_finger_little_mcp_left": 1,
+    "finger_little_proximal_left": 1,
+    "finger_little_middle_left": 1,
+    "finger_little_distal_left": 1,
+    "actuator_thumb_rotation_left": 1,
+    "actuator_thumb_mcp_left": 1,
+    "finger_thumb_metacarpal_left": 1,
+    "finger_thumb_proximal_left": 1,
+    "finger_thumb_distal_left": 1,
+    "hand_mount_left": 12,
+    "actuator_shoulder_pitch_right": 1,
+    "shoulder_bracket_right": 6,
+    "actuator_shoulder_roll_right": 1,
+    "link_upper_right": 8,
+    "actuator_shoulder_yaw_right": 1,
+    "elbow_bracket_right": 12,
+    "actuator_elbow_right": 1,
+    "link_forearm_right": 12,
+    "forearm_tube_right": 8,
+    "actuator_wrist_roll_right": 1,
+    "wrist_bracket_right": 12,
+    "actuator_wrist_pitch_right": 1,
+    "wrist_pulley_pitch_right": 1,
+    "wrist_belt_pitch_right": 10,
+    "wrist_link_right": 12,
+    "actuator_wrist_yaw_right": 1,
+    "wrist_pulley_yaw_right": 1,
+    "wrist_belt_yaw_right": 10,
+    "palm_right": 7,
+    "actuator_finger_index_mcp_right": 1,
+    "finger_index_proximal_right": 1,
+    "finger_index_middle_right": 1,
+    "finger_index_distal_right": 1,
+    "actuator_finger_middle_mcp_right": 1,
+    "finger_middle_proximal_right": 1,
+    "finger_middle_middle_right": 1,
+    "finger_middle_distal_right": 1,
+    "actuator_finger_ring_mcp_right": 1,
+    "finger_ring_proximal_right": 1,
+    "finger_ring_middle_right": 1,
+    "finger_ring_distal_right": 1,
+    "actuator_finger_little_mcp_right": 1,
+    "finger_little_proximal_right": 1,
+    "finger_little_middle_right": 1,
+    "finger_little_distal_right": 1,
+    "actuator_thumb_rotation_right": 1,
+    "actuator_thumb_mcp_right": 1,
+    "finger_thumb_metacarpal_right": 1,
+    "finger_thumb_proximal_right": 1,
+    "finger_thumb_distal_right": 1,
+    "hand_mount_right": 12,
+    "actuator_neck_yaw": 1,
+    "neck_bracket": 12,
+    "actuator_neck_pitch": 1,
+    "head": 12
+  },
+  "coacd_refined": {
+    "link_shank_left": 0.02,
+    "shank_plate_left": 0.02,
+    "foot_left": 0.02,
+    "ankle_crank_a_left": 0.02,
+    "ankle_crank_b_left": 0.02,
+    "link_shank_right": 0.02,
+    "shank_plate_right": 0.02,
+    "foot_right": 0.02,
+    "ankle_crank_a_right": 0.02,
+    "ankle_crank_b_right": 0.02,
+    "waist_bracket": 0.02,
+    "waist_frame": 0.02,
+    "waist_crank_a": 0.02,
+    "waist_crank_b": 0.02,
+    "torso": 0.02
+  },
+  "contact_excludes": [
+    [
+      "foot_left",
+      "link_shank_left"
+    ],
+    [
+      "foot_right",
+      "link_shank_right"
+    ],
+    [
+      "waist_bracket",
+      "waist_frame"
+    ]
+  ],
+  "warnings": []
+}
