@@ -9,9 +9,9 @@
     "meshes": "sim/humanoid_streamlined/meshes"
   },
   "mass": {
-    "total_kg": 39.4733,
+    "total_kg": 40.3443,
     "actuator_kg": 28.736,
-    "spec_estimate_total_kg": 45.4,
+    "spec_estimate_total_kg": 46.4,
     "spec_estimate_actuator_kg": 28.98,
     "spec_mass_budget_kg": 38
   },
@@ -26,7 +26,7 @@
         "actuator_waist_yaw",
         "waist_yaw_cup"
       ],
-      "mass_kg": 4.9429,
+      "mass_kg": 4.9426,
       "parent": null,
       "joint": null
     },
@@ -35,17 +35,18 @@
         "hip_pitch_bracket_left",
         "actuator_hip_roll_left"
       ],
-      "mass_kg": 2.6335,
+      "mass_kg": 2.7042,
       "parent": "pelvis",
       "joint": "hip_pitch_left"
     },
     "hip_roll_bracket_left": {
       "parts": [
         "hip_roll_bracket_left",
+        "bearing_hip_roll_left",
         "actuator_hip_yaw_left",
         "hip_yaw_cup_left"
       ],
-      "mass_kg": 1.7604,
+      "mass_kg": 1.778,
       "parent": "hip_pitch_bracket_left",
       "joint": "hip_roll_left"
     },
@@ -55,13 +56,14 @@
         "thigh_tube_left",
         "actuator_knee_left"
       ],
-      "mass_kg": 1.9645,
+      "mass_kg": 2.0241,
       "parent": "hip_roll_bracket_left",
       "joint": "hip_yaw_left"
     },
     "link_shank_left": {
       "parts": [
         "link_shank_left",
+        "bearing_knee_left",
         "shank_plate_left",
         "actuator_ankle_a_left",
         "actuator_ankle_b_left",
@@ -70,7 +72,7 @@
         "ankle_crank_b_left",
         "ankle_rod_b_left"
       ],
-      "mass_kg": 3.5472,
+      "mass_kg": 3.7213,
       "parent": "link_thigh_left",
       "joint": "knee_left"
     },
@@ -95,17 +97,18 @@
         "hip_pitch_bracket_right",
         "actuator_hip_roll_right"
       ],
-      "mass_kg": 2.6335,
+      "mass_kg": 2.7042,
       "parent": "pelvis",
       "joint": "hip_pitch_right"
     },
     "hip_roll_bracket_right": {
       "parts": [
         "hip_roll_bracket_right",
+        "bearing_hip_roll_right",
         "actuator_hip_yaw_right",
         "hip_yaw_cup_right"
       ],
-      "mass_kg": 1.7604,
+      "mass_kg": 1.778,
       "parent": "hip_pitch_bracket_right",
       "joint": "hip_roll_right"
     },
@@ -115,13 +118,14 @@
         "thigh_tube_right",
         "actuator_knee_right"
       ],
-      "mass_kg": 1.9645,
+      "mass_kg": 2.0241,
       "parent": "hip_roll_bracket_right",
       "joint": "hip_yaw_right"
     },
     "link_shank_right": {
       "parts": [
         "link_shank_right",
+        "bearing_knee_right",
         "shank_plate_right",
         "actuator_ankle_a_right",
         "actuator_ankle_b_right",
@@ -130,7 +134,7 @@
         "ankle_crank_b_right",
         "ankle_rod_b_right"
       ],
-      "mass_kg": 3.5472,
+      "mass_kg": 3.7213,
       "parent": "link_thigh_right",
       "joint": "knee_right"
     },
@@ -186,7 +190,7 @@
         "shoulder_ring_right",
         "actuator_neck_yaw"
       ],
-      "mass_kg": 7.5668,
+      "mass_kg": 7.6491,
       "parent": "waist_cross",
       "joint": "waist_pitch"
     },
@@ -195,17 +199,18 @@
         "shoulder_bracket_left",
         "actuator_shoulder_roll_left"
       ],
-      "mass_kg": 0.965,
+      "mass_kg": 0.9948,
       "parent": "waist_frame",
       "joint": "shoulder_pitch_left"
     },
     "link_upper_left": {
       "parts": [
         "link_upper_left",
+        "bearing_shoulder_roll_left",
         "actuator_shoulder_yaw_left",
         "shoulder_yaw_cup_left"
       ],
-      "mass_kg": 0.5628,
+      "mass_kg": 0.5727,
       "parent": "shoulder_bracket_left",
       "joint": "shoulder_roll_left"
     },
@@ -214,7 +219,7 @@
         "elbow_bracket_left",
         "actuator_elbow_left"
       ],
-      "mass_kg": 0.5324,
+      "mass_kg": 0.5488,
       "parent": "link_upper_left",
       "joint": "shoulder_yaw_left"
     },
@@ -222,9 +227,10 @@
       "parts": [
         "link_forearm_left",
         "forearm_tube_left",
+        "bearing_elbow_left",
         "actuator_wrist_roll_left"
       ],
-      "mass_kg": 0.2213,
+      "mass_kg": 0.2377,
       "parent": "elbow_bracket_left",
       "joint": "elbow_left"
     },
@@ -394,17 +400,18 @@
         "shoulder_bracket_right",
         "actuator_shoulder_roll_right"
       ],
-      "mass_kg": 0.965,
+      "mass_kg": 0.9948,
       "parent": "waist_frame",
       "joint": "shoulder_pitch_right"
     },
     "link_upper_right": {
       "parts": [
         "link_upper_right",
+        "bearing_shoulder_roll_right",
         "actuator_shoulder_yaw_right",
         "shoulder_yaw_cup_right"
       ],
-      "mass_kg": 0.5628,
+      "mass_kg": 0.5727,
       "parent": "shoulder_bracket_right",
       "joint": "shoulder_roll_right"
     },
@@ -413,7 +420,7 @@
         "elbow_bracket_right",
         "actuator_elbow_right"
       ],
-      "mass_kg": 0.5324,
+      "mass_kg": 0.5488,
       "parent": "link_upper_right",
       "joint": "shoulder_yaw_right"
     },
@@ -421,9 +428,10 @@
       "parts": [
         "link_forearm_right",
         "forearm_tube_right",
+        "bearing_elbow_right",
         "actuator_wrist_roll_right"
       ],
-      "mass_kg": 0.2213,
+      "mass_kg": 0.2377,
       "parent": "elbow_bracket_right",
       "joint": "elbow_right"
     },
@@ -620,7 +628,7 @@
       "source": "spec mass_kg"
     },
     "hip_pitch_bracket_left": {
-      "mass_kg": 0.2135,
+      "mass_kg": 0.2842,
       "source": "spec mass_kg"
     },
     "actuator_hip_roll_left": {
@@ -628,7 +636,11 @@
       "source": "catalog myactuator-rh-25"
     },
     "hip_roll_bracket_left": {
-      "mass_kg": 0.2287,
+      "mass_kg": 0.2306,
+      "source": "spec mass_kg"
+    },
+    "bearing_hip_roll_left": {
+      "mass_kg": 0.016,
       "source": "spec mass_kg"
     },
     "actuator_hip_yaw_left": {
@@ -636,11 +648,11 @@
       "source": "catalog myactuator-x8-120"
     },
     "hip_yaw_cup_left": {
-      "mass_kg": 0.1317,
+      "mass_kg": 0.1314,
       "source": "spec mass_kg"
     },
     "link_thigh_left": {
-      "mass_kg": 0.2362,
+      "mass_kg": 0.2958,
       "source": "spec mass_kg"
     },
     "thigh_tube_left": {
@@ -652,11 +664,15 @@
       "source": "catalog myactuator-x10-200"
     },
     "link_shank_left": {
-      "mass_kg": 0.4614,
+      "mass_kg": 0.5849,
+      "source": "spec mass_kg"
+    },
+    "bearing_knee_left": {
+      "mass_kg": 0.016,
       "source": "spec mass_kg"
     },
     "shank_plate_left": {
-      "mass_kg": 0.1074,
+      "mass_kg": 0.142,
       "source": "spec mass_kg"
     },
     "actuator_ankle_a_left": {
@@ -700,7 +716,7 @@
       "source": "spec mass_kg"
     },
     "hip_pitch_bracket_right": {
-      "mass_kg": 0.2135,
+      "mass_kg": 0.2842,
       "source": "spec mass_kg"
     },
     "actuator_hip_roll_right": {
@@ -708,7 +724,11 @@
       "source": "catalog myactuator-rh-25"
     },
     "hip_roll_bracket_right": {
-      "mass_kg": 0.2287,
+      "mass_kg": 0.2306,
+      "source": "spec mass_kg"
+    },
+    "bearing_hip_roll_right": {
+      "mass_kg": 0.016,
       "source": "spec mass_kg"
     },
     "actuator_hip_yaw_right": {
@@ -716,11 +736,11 @@
       "source": "catalog myactuator-x8-120"
     },
     "hip_yaw_cup_right": {
-      "mass_kg": 0.1317,
+      "mass_kg": 0.1314,
       "source": "spec mass_kg"
     },
     "link_thigh_right": {
-      "mass_kg": 0.2362,
+      "mass_kg": 0.2958,
       "source": "spec mass_kg"
     },
     "thigh_tube_right": {
@@ -732,11 +752,15 @@
       "source": "catalog myactuator-x10-200"
     },
     "link_shank_right": {
-      "mass_kg": 0.4614,
+      "mass_kg": 0.5849,
+      "source": "spec mass_kg"
+    },
+    "bearing_knee_right": {
+      "mass_kg": 0.016,
       "source": "spec mass_kg"
     },
     "shank_plate_right": {
-      "mass_kg": 0.1074,
+      "mass_kg": 0.142,
       "source": "spec mass_kg"
     },
     "actuator_ankle_a_right": {
@@ -776,7 +800,7 @@
       "source": "catalog myactuator-x6-60"
     },
     "waist_yaw_cup": {
-      "mass_kg": 0.144,
+      "mass_kg": 0.1437,
       "source": "spec mass_kg"
     },
     "waist_bracket": {
@@ -788,7 +812,7 @@
       "source": "spec mass_kg"
     },
     "waist_frame": {
-      "mass_kg": 0.3125,
+      "mass_kg": 0.3956,
       "source": "spec mass_kg"
     },
     "actuator_waist_a": {
@@ -840,11 +864,11 @@
       "source": "catalog myactuator-x6-60"
     },
     "shoulder_ring_left": {
-      "mass_kg": 0.0466,
+      "mass_kg": 0.0462,
       "source": "spec mass_kg"
     },
     "shoulder_bracket_left": {
-      "mass_kg": 0.145,
+      "mass_kg": 0.1748,
       "source": "spec mass_kg"
     },
     "actuator_shoulder_roll_left": {
@@ -852,7 +876,11 @@
       "source": "catalog myactuator-x6-60"
     },
     "link_upper_left": {
-      "mass_kg": 0.1318,
+      "mass_kg": 0.1307,
+      "source": "spec mass_kg"
+    },
+    "bearing_shoulder_roll_left": {
+      "mass_kg": 0.011,
       "source": "spec mass_kg"
     },
     "actuator_shoulder_yaw_left": {
@@ -864,7 +892,7 @@
       "source": "spec mass_kg"
     },
     "elbow_bracket_left": {
-      "mass_kg": 0.1724,
+      "mass_kg": 0.1888,
       "source": "spec mass_kg"
     },
     "actuator_elbow_left": {
@@ -872,11 +900,15 @@
       "source": "catalog myactuator-x4-36-l"
     },
     "link_forearm_left": {
-      "mass_kg": 0.1095,
+      "mass_kg": 0.1135,
       "source": "spec mass_kg"
     },
     "forearm_tube_left": {
-      "mass_kg": 0.0373,
+      "mass_kg": 0.0387,
+      "source": "spec mass_kg"
+    },
+    "bearing_elbow_left": {
+      "mass_kg": 0.011,
       "source": "spec mass_kg"
     },
     "actuator_wrist_roll_left": {
@@ -1028,11 +1060,11 @@
       "source": "catalog myactuator-x6-60"
     },
     "shoulder_ring_right": {
-      "mass_kg": 0.0466,
+      "mass_kg": 0.0462,
       "source": "spec mass_kg"
     },
     "shoulder_bracket_right": {
-      "mass_kg": 0.145,
+      "mass_kg": 0.1748,
       "source": "spec mass_kg"
     },
     "actuator_shoulder_roll_right": {
@@ -1040,7 +1072,11 @@
       "source": "catalog myactuator-x6-60"
     },
     "link_upper_right": {
-      "mass_kg": 0.1318,
+      "mass_kg": 0.1307,
+      "source": "spec mass_kg"
+    },
+    "bearing_shoulder_roll_right": {
+      "mass_kg": 0.011,
       "source": "spec mass_kg"
     },
     "actuator_shoulder_yaw_right": {
@@ -1052,7 +1088,7 @@
       "source": "spec mass_kg"
     },
     "elbow_bracket_right": {
-      "mass_kg": 0.1724,
+      "mass_kg": 0.1888,
       "source": "spec mass_kg"
     },
     "actuator_elbow_right": {
@@ -1060,11 +1096,15 @@
       "source": "catalog myactuator-x4-36-l"
     },
     "link_forearm_right": {
-      "mass_kg": 0.1095,
+      "mass_kg": 0.1135,
       "source": "spec mass_kg"
     },
     "forearm_tube_right": {
-      "mass_kg": 0.0373,
+      "mass_kg": 0.0387,
+      "source": "spec mass_kg"
+    },
+    "bearing_elbow_right": {
+      "mass_kg": 0.011,
       "source": "spec mass_kg"
     },
     "actuator_wrist_roll_right": {
@@ -2457,12 +2497,14 @@
     "hip_pitch_bracket_left": 12,
     "actuator_hip_roll_left": 1,
     "hip_roll_bracket_left": 12,
+    "bearing_hip_roll_left": 1,
     "actuator_hip_yaw_left": 1,
     "hip_yaw_cup_left": 12,
     "link_thigh_left": 12,
-    "thigh_tube_left": 11,
+    "thigh_tube_left": 12,
     "actuator_knee_left": 1,
     "link_shank_left": 32,
+    "bearing_knee_left": 1,
     "shank_plate_left": 3,
     "actuator_ankle_a_left": 1,
     "actuator_ankle_b_left": 1,
@@ -2477,12 +2519,14 @@
     "hip_pitch_bracket_right": 12,
     "actuator_hip_roll_right": 1,
     "hip_roll_bracket_right": 12,
+    "bearing_hip_roll_right": 1,
     "actuator_hip_yaw_right": 1,
     "hip_yaw_cup_right": 12,
     "link_thigh_right": 12,
-    "thigh_tube_right": 11,
+    "thigh_tube_right": 12,
     "actuator_knee_right": 1,
     "link_shank_right": 32,
+    "bearing_knee_right": 1,
     "shank_plate_right": 3,
     "actuator_ankle_a_right": 1,
     "actuator_ankle_b_right": 1,
@@ -2509,16 +2553,18 @@
     "compute": 1,
     "imu": 1,
     "actuator_shoulder_pitch_left": 1,
-    "shoulder_ring_left": 1,
+    "shoulder_ring_left": 32,
     "shoulder_bracket_left": 12,
     "actuator_shoulder_roll_left": 1,
     "link_upper_left": 12,
+    "bearing_shoulder_roll_left": 1,
     "actuator_shoulder_yaw_left": 1,
     "shoulder_yaw_cup_left": 12,
     "elbow_bracket_left": 12,
     "actuator_elbow_left": 1,
     "link_forearm_left": 12,
-    "forearm_tube_left": 11,
+    "forearm_tube_left": 8,
+    "bearing_elbow_left": 1,
     "actuator_wrist_roll_left": 1,
     "wrist_bracket_left": 12,
     "actuator_wrist_pitch_left": 1,
@@ -2556,27 +2602,29 @@
     "hand_mount_front_left": 12,
     "wrist_yaw_pin_left": 1,
     "actuator_shoulder_pitch_right": 1,
-    "shoulder_ring_right": 1,
+    "shoulder_ring_right": 32,
     "shoulder_bracket_right": 12,
     "actuator_shoulder_roll_right": 1,
     "link_upper_right": 12,
+    "bearing_shoulder_roll_right": 1,
     "actuator_shoulder_yaw_right": 1,
     "shoulder_yaw_cup_right": 12,
     "elbow_bracket_right": 12,
     "actuator_elbow_right": 1,
     "link_forearm_right": 12,
     "forearm_tube_right": 8,
+    "bearing_elbow_right": 1,
     "actuator_wrist_roll_right": 1,
-    "wrist_bracket_right": 12,
+    "wrist_bracket_right": 11,
     "actuator_wrist_pitch_right": 1,
     "wrist_pulley_pitch_right": 1,
-    "wrist_belt_pitch_right": 8,
-    "wrist_link_right": 12,
+    "wrist_belt_pitch_right": 9,
+    "wrist_link_right": 11,
     "actuator_wrist_yaw_right": 1,
     "wrist_pitch_pulley_right": 1,
     "wrist_pitch_pin_right": 1,
     "wrist_pulley_yaw_right": 1,
-    "wrist_belt_yaw_right": 9,
+    "wrist_belt_yaw_right": 10,
     "palm_right": 12,
     "actuator_finger_index_mcp_right": 1,
     "finger_index_proximal_right": 1,
@@ -2622,7 +2670,9 @@
     "waist_frame": 0.02,
     "waist_crank_a": 0.02,
     "waist_crank_b": 0.02,
-    "torso": 0.02
+    "torso": 0.02,
+    "shoulder_ring_left": 0.02,
+    "shoulder_ring_right": 0.02
   },
   "contact_excludes": [
     [
