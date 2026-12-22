@@ -21,7 +21,8 @@ done
 
 manager_gone() {  # wait until no controller_manager is on the graph (a previous launch has exited)
   for i in $(seq 1 30); do
-    ros2 node list 2>/dev/null | grep -q '^/controller_manager$' || return 0
+    # --no-daemon: the ros2 daemon's graph cache can list a node for a while after it exits
+    ros2 node list --no-daemon 2>/dev/null | grep -q '^/controller_manager$' || return 0
     sleep 1
   done
   echo "a controller_manager from an earlier launch is still running"; return 1
@@ -32,13 +33,16 @@ bringup() {  # bringup <label> <launch args...>
   local log=/tmp/launch_$label.log
   manager_gone
   echo "== $label: ros2 launch icarus_bringup bringup.launch.py $*"
-  ros2 launch icarus_bringup bringup.launch.py "$@" > "$log" 2>&1 &
+  # own process group, so stopping it stops every node it started
+  setsid ros2 launch icarus_bringup bringup.launch.py "$@" > "$log" 2>&1 &
   local pid=$!
-  fail() { echo "$1"; echo "--- launch log ($log), last 60 lines:"; grep -v '#[0-9]* *Object' "$log" | tail -60; kill -INT $pid 2>/dev/null; return 1; }
+  stop() { kill -INT -- -$pid 2>/dev/null; for i in $(seq 1 15); do kill -0 $pid 2>/dev/null || break; sleep 1; done
+           kill -KILL -- -$pid 2>/dev/null || true; wait $pid 2>/dev/null || true; }
+  fail() { echo "$1"; echo "--- launch log ($log), last 60 lines:"; grep -v '#[0-9]* *Object' "$log" | tail -60; stop; return 1; }
   local up=0
   for i in $(seq 1 60); do
     if ! kill -0 $pid 2>/dev/null || grep -q "process has died" "$log"; then
-      echo "launch failed:"; grep -v '^\[ros2_control_node-2\] #' "$log" | tail -40; return 1
+      echo "launch failed:"; grep -v "#[0-9]* *Object" "$log" | tail -40; stop; return 1
     fi
     if ros2 control list_controllers 2>/dev/null | grep -E "^motor_position_controller .* inactive" >/dev/null; then
       up=1; break
@@ -92,7 +96,7 @@ assert max(err.values()) < 2e-3, f"did not reach the goal: errors {err}"
 print("motor_trajectory_controller moved ankle_a_left by 0.2 rad and knee_left to 0.5 rad")
 PY
   [ $? = 0 ] || { fail "motion check failed"; return 1; }
-  kill -INT $pid; sleep 3; kill $pid 2>/dev/null || true; wait $pid 2>/dev/null || true
+  stop
   manager_gone
   echo "== $label passed"
 }
