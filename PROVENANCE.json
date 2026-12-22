@@ -25,5 +25,11 @@
   "spec_total_mass_kg": 46.5,
   "model_mass_kg": 40.3443,
   "model_built_against_spec_mass_kg": 46.4,
-  "regenerate_in_daedalus": "uv run sim/build_fast.py humanoid_streamlined 8"
+  "regenerate_in_daedalus": "uv run sim/build_fast.py humanoid_streamlined 8",
+  "kokalos": {
+    "source_repo": "https://github.com/rj2910/kokalos",
+    "source_commit": "df0184b2d2242da689def64b9b963870187fb50e",
+    "path": "urdf/humanoid_streamlined.ros2_control.xml",
+    "copied_to": "icarus_description/ros2_control/kokalos/humanoid_streamlined.ros2_control.xml"
+  }
 }

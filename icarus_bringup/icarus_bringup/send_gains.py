@@ -1,9 +1,8 @@
 """Send kp, kd and zero feedforward torque to the body joints once, then exit.
 
-The MIT-mode interfaces start at zero, so the robot is limp until this runs. gain_scale (default
-0.3 for first power-on; use 1.0 in simulation) multiplies the sim gains from
-config/humanoid_streamlined_gains.yaml. iapyx will own the real gains; these are not tuned on
-hardware.
+hardware:=mujoco only (joint space, talos's MIT interfaces): they start at zero, so the simulated
+robot is limp until this runs. gain_scale multiplies the sim gains from
+config/humanoid_streamlined_gains.yaml. On mock and real, kokalos holds the motor gains instead.
 """
 import sys
 
@@ -21,7 +20,7 @@ class SendGains(Node):
         default = get_package_share_directory('icarus_bringup') + \
             '/config/humanoid_streamlined_gains.yaml'
         self.declare_parameter('gains_file', default)
-        self.declare_parameter('gain_scale', 0.3)
+        self.declare_parameter('gain_scale', 1.0)
         self.declare_parameter('timeout_s', 30.0)
 
     def run(self) -> bool:

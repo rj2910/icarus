@@ -11,8 +11,11 @@ Checks, in order:
                with the spec's limits and the URDF's effort; matches checks.json's load counts
   ros2 mjcf    the ros2_control model, its scene and the gantry scene load; <joint>_motor and IMU
   gantry       hung at 0.9 m with the sim gains, the pelvis stays put and the feet stay clear
-  xacro        expands for mock, mujoco and real; ros2_control joints are the spec's, in its order
-  yaml         controller and gain joint lists are the spec's body joints, in its order
+  xacro        expands for mock, mujoco and real; crank joints are in the URDF; mock is motor space
+               in spec order with kokalos's interfaces; real is kokalos's block; mujoco is joint space
+  kokalos      the copied kokalos block drives exactly the spec's 31 body actuators + 12 fingers
+  yaml         controller joint lists: motor space (mock/real) or joint space (sim), spec order,
+               500 Hz; gains warn where they exceed the MyActuator MIT range
   generated    tools/generate.py --check: nothing is stale
   provenance   PROVENANCE.json names the Daedalus commit, and the mesh count matches
 """
@@ -27,10 +30,11 @@ import xml.etree.ElementTree as ET
 import numpy as np
 import yaml
 
-from icarus_lib import (CHECKS, CONTROLLERS_YAML, GAINS_YAML, GANTRY_PELVIS_HEIGHT, MESHES, MJCF,
-                        MJCF_ROS2, PROVENANCE, ROBOT, ROOT, SCENE, SCENE_GANTRY, SCENE_ROS2, URDF,
-                        URDF_XACRO, actuator_of, body_joints, bus_of, hand_joints, limits_rad,
-                        load_spec, movable_joints)
+from icarus_lib import (CHECKS, CONTROLLERS_YAML, GAINS_YAML, GANTRY_PELVIS_HEIGHT, KOKALOS_BLOCK,
+                        MESHES, MIT_KD_MAX, MIT_KP_MAX, MJCF, MJCF_ROS2, PROVENANCE, ROBOT, ROOT,
+                        SCENE, SCENE_GANTRY, SCENE_ROS2, SIM_CONTROLLERS_YAML, UPDATE_RATE_HZ, URDF,
+                        URDF_XACRO, actuator_of, body_joints, bus_of, crank_motors, hand_joints,
+                        limits_rad, load_spec, motor_order, movable_joints)
 
 TOL = 1e-5
 # xacro from PyPI or from ROS; both have xacro.main(), neither is guaranteed to have `python -m xacro`.
@@ -221,36 +225,81 @@ def check_gantry(spec: dict):
 
 
 # ----------------------------------------------------------------------------------------- xacro
+def expand(*args: str) -> tuple[int, str, str]:
+    r = subprocess.run([*XACRO, str(URDF_XACRO), *args], capture_output=True, text=True)
+    return r.returncode, r.stdout, r.stderr
+
+
+def interfaces(j: ET.Element) -> tuple[list[str], list[str]]:
+    return ([c.get("name") for c in j.findall("command_interface")],
+            [c.get("name") for c in j.findall("state_interface")])
+
+
 def check_xacro(spec: dict):
     done = section("xacro")
     body = [j["name"] for j in body_joints(spec)]
+    motors = motor_order(spec)
     hands = [j["name"] for j in hand_joints(spec)]
+    kj = {j.get("name"): j for j in ET.fromstring(
+        KOKALOS_BLOCK.read_text()[KOKALOS_BLOCK.read_text().index("<ros2_control"):]).findall("joint")}
     for hw in ("mock", "mujoco", "real"):
         for with_hands in ("false", "true"):
-            r = subprocess.run([*XACRO, str(URDF_XACRO), f"hardware:={hw}",
-                                f"with_hands:={with_hands}", "scene_file:=/tmp/scene.xml"],
-                               capture_output=True, text=True)
             tag = f"xacro hardware:={hw} with_hands:={with_hands}"
-            if not check(r.returncode == 0, f"{tag} failed: {r.stderr.strip()[-300:]}"):
+            rc, out, err = expand(f"hardware:={hw}", f"with_hands:={with_hands}", "scene_file:=/tmp/scene.xml")
+            if not check(rc == 0, f"{tag} failed: {err.strip()[-300:]}"):
                 continue
-            root = ET.fromstring(r.stdout)
-            systems = root.findall("ros2_control")
-            got_body = [j.get("name") for j in systems[0].findall("joint")]
-            same_list(f"{tag} body system", got_body, body)
-            want_systems = 2 if (with_hands == "true" and hw != "mujoco") else 1
-            check(len(systems) == want_systems, f"{tag}: {len(systems)} ros2_control systems, expected {want_systems}")
-            if len(systems) == 2:
-                same_list(f"{tag} hand system", [j.get("name") for j in systems[1].findall("joint")], hands)
+            root = ET.fromstring(out)
             urdf_joints = {j.get("name") for j in root.findall("joint")}
-            check(set(got_body) <= urdf_joints, f"{tag}: ros2_control names joints not in the URDF")
-            for j in systems[0].findall("joint"):
-                cis = [c.get("name") for c in j.findall("command_interface")]
-                check(cis == ["position", "feedforward", "proportional", "derivative"],
-                      f"{tag}: {j.get('name')} command interfaces {cis}")
-            check(systems[0].find("sensor[@name='imu']") is not None, f"{tag}: no imu sensor")
-    bad = subprocess.run([*XACRO, str(URDF_XACRO), "hardware:=typo"],
-                         capture_output=True, text=True)
-    check(bad.returncode != 0, "xacro accepted hardware:=typo")
+            check({c["name"] for c in crank_motors(spec)} <= urdf_joints, f"{tag}: crank joints missing")
+            systems = root.findall("ros2_control")
+            names = [[j.get("name") for j in s.findall("joint")] for s in systems]
+            for s, ns in zip(systems, names):
+                check(set(ns) <= urdf_joints, f"{tag}: {s.get('name')} names joints that are not URDF joints")
+            if hw == "mujoco":
+                check(len(systems) == 1, f"{tag}: expected one system")
+                same_list(f"{tag} (joint space)", names[0], body)
+                for j in systems[0].findall("joint"):
+                    check(interfaces(j)[0] == ["position", "feedforward", "proportional", "derivative"],
+                          f"{tag}: {j.get('name')} command interfaces {interfaces(j)[0]}")
+                check(systems[0].find("sensor[@name='imu']") is not None, f"{tag}: no imu sensor")
+            elif hw == "mock":
+                want = 2 if with_hands == "true" else 1
+                check(len(systems) == want, f"{tag}: {len(systems)} systems, expected {want}")
+                same_list(f"{tag} (motor space)", names[0], motors)
+                if len(systems) == 2:
+                    same_list(f"{tag} hands", names[1], hands)
+                for s in systems:
+                    for j in s.findall("joint"):
+                        k = kj.get(j.get("name"))
+                        check(k is not None and interfaces(j) == interfaces(k),
+                              f"{tag}: {j.get('name')} interfaces differ from kokalos's")
+            else:
+                check(len(systems) == 1, f"{tag}: expected kokalos's one system")
+                same_list(f"{tag} (kokalos)", names[0], motors + hands, ordered=False)
+                plugin = systems[0].find("hardware/plugin").text
+                check(plugin == "kokalos_hardware/KokalosSystem", f"{tag}: plugin {plugin}")
+    rc, out, _ = expand("hardware:=real", "kokalos_mock:=true")
+    use_mock = [p.text for p in ET.fromstring(out).iter("param") if p.get("name") == "use_mock"]
+    check(use_mock == ["true"], f"kokalos_mock:=true did not set use_mock ({use_mock})")
+    check(expand("hardware:=typo")[0] != 0, "xacro accepted hardware:=typo")
+    done()
+
+
+def check_kokalos(spec: dict):
+    done = section("kokalos")
+    text = KOKALOS_BLOCK.read_text()
+    block = ET.fromstring(text[text.index("<ros2_control"):])
+    names = [j.get("name") for j in block.findall("joint")]
+    motors = motor_order(spec)
+    same_list("kokalos block", names, motors + [j["name"] for j in hand_joints(spec)], ordered=False)
+    tx_motors = [c["name"] for c in crank_motors(spec)]
+    check(all(m in names for m in tx_motors), "kokalos block lacks an RSU crank motor of the spec")
+    prov = json.loads(PROVENANCE.read_text()).get("kokalos", {})
+    check(len(prov.get("source_commit", "")) == 40, "PROVENANCE.json: no kokalos commit")
+    can = [j.get("name") for j in block.findall("joint")
+           if j.find("param[@name='type']").text == "myactuator"]
+    check(len(can) == 23, f"kokalos block has {len(can)} MyActuator motors, expected 23")
+    print(f"   kokalos {prov.get('source_commit', '?')[:10]}: {len(names)} actuators, {len(can)} on CAN")
     done()
 
 
@@ -258,24 +307,30 @@ def check_xacro(spec: dict):
 def check_yaml(spec: dict):
     done = section("yaml")
     body = [j["name"] for j in body_joints(spec)]
+    motors = motor_order(spec)
     hands = [j["name"] for j in hand_joints(spec)]
-    for path in (CONTROLLERS_YAML, GAINS_YAML):
+    for path in (CONTROLLERS_YAML, SIM_CONTROLLERS_YAML, GAINS_YAML):
         events = yaml.parse(path.read_text())
         check(not any(getattr(e, "anchor", None) for e in events),
               f"{path.name}: uses YAML anchors/aliases, which ROS params files refuse")
-    c = yaml.safe_load(CONTROLLERS_YAML.read_text())
-    cm = c["controller_manager"]["ros__parameters"]
-    for name, params in c.items():
-        if name == "controller_manager":
-            continue
-        check(name in cm, f"controllers yaml: {name} has parameters but no type")
-        joints = params["ros__parameters"].get("joints")
-        if joints is not None:
-            same_list(f"controllers yaml {name}", joints, hands if name.startswith("hand") else body)
+    for path, want in ((CONTROLLERS_YAML, motors), (SIM_CONTROLLERS_YAML, body)):
+        c = yaml.safe_load(path.read_text())
+        cm = c["controller_manager"]["ros__parameters"]
+        check(cm["update_rate"] == UPDATE_RATE_HZ, f"{path.name}: update_rate {cm['update_rate']}")
+        for name, params in c.items():
+            if name == "controller_manager":
+                continue
+            check(name in cm, f"{path.name}: {name} has parameters but no type")
+            joints = params["ros__parameters"].get("joints")
+            if joints is not None:
+                same_list(f"{path.name} {name}", joints, hands if name.startswith("hand") else want)
     g = yaml.safe_load(GAINS_YAML.read_text())
     same_list("gains yaml", g["joints"], body)
     check(len(g["kp"]) == len(g["kd"]) == len(body), "gains yaml: kp/kd length != 31")
     check(all(k > 0 for k in g["kp"] + g["kd"]), "gains yaml: a gain is not positive")
+    over = g.get("exceed_mit_range", [])
+    print(f"   warning: {len(over)} joints' sim gains exceed the MIT range "
+          f"(kp <= {MIT_KP_MAX:g}, kd <= {MIT_KD_MAX:g}); see gains yaml")
     done()
 
 
@@ -315,6 +370,7 @@ def main() -> int:
     run(check_ros2_mjcf, spec)
     run(check_gantry, spec)
     run(check_xacro, spec)
+    run(check_kokalos, spec)
     run(check_yaml, spec)
     run(check_generated)
     run(check_provenance)
