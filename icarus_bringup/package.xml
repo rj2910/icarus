@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>icarus_bringup</name>
+  <version>0.1.0</version>
+  <description>
+    Bringup for humanoid_streamlined: one launch file for mock hardware, MuJoCo and the real robot,
+    controller configuration in the spec's joint order, and first-power-on gains.
+  </description>
+  <maintainer email="44278385+rj2910@users.noreply.github.com">rj2910</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>icarus_description</exec_depend>
+  <exec_depend>controller_manager</exec_depend>
+  <exec_depend>mock_components</exec_depend>
+  <exec_depend>joint_state_broadcaster</exec_depend>
+  <exec_depend>imu_sensor_broadcaster</exec_depend>
+  <exec_depend>forward_command_controller</exec_depend>
+  <exec_depend>joint_trajectory_controller</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <!-- hardware:=mujoco also needs mujoco_hardware_interface (talos); hardware:=real needs
+       kokalos_hardware. Neither is released, so they are not listed here. -->
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

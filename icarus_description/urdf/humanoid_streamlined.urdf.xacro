@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!-- humanoid_streamlined for ROS 2: the generated URDF plus its ros2_control description.
+     xacro humanoid_streamlined.urdf.xacro hardware:=mock|mujoco|real [with_hands:=true]
+     Relative includes only (no $(find)), so it also expands outside a ROS workspace for CI. -->
+<robot name="humanoid_streamlined" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="hardware" default="mock"/>
+  <xacro:arg name="with_hands" default="false"/>
+  <xacro:arg name="scene_file" default=""/>
+  <xacro:arg name="viewer" default="false"/>
+  <xacro:arg name="gantry" default="true"/>
+  <xacro:arg name="can_interface" default="can0"/>
+  <xacro:arg name="mock_sensor_commands" default="false"/>
+
+  <!-- Generated from the CAD in Daedalus (see PROVENANCE.json); never edited here. -->
+  <xacro:include filename="humanoid_streamlined.urdf"/>
+  <xacro:include filename="../ros2_control/humanoid_streamlined.ros2_control.xacro"/>
+
+  <xacro:humanoid_streamlined_ros2_control
+      hardware="$(arg hardware)"
+      with_hands="$(arg with_hands)"
+      scene_file="$(arg scene_file)"
+      viewer="$(arg viewer)"
+      gantry="$(arg gantry)"
+      can_interface="$(arg can_interface)"
+      mock_sensor_commands="$(arg mock_sensor_commands)"/>
+</robot>
