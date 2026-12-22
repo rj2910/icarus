@@ -30,7 +30,9 @@ Part of the Daedalus repo family. The map is [rj2910/ariadne](https://github.com
 icarus_description/                 ROS 2 package (ament_cmake)
   urdf/humanoid_streamlined.urdf          generated from the CAD in Daedalus; never edited here
   urdf/humanoid_streamlined.urdf.xacro    the URDF plus ros2_control (hardware:=mock|mujoco|real)
-  ros2_control/*.ros2_control.xacro       generated: 31 body joints in the spec's order, IMU, hands
+  urdf/humanoid_streamlined_cranks.xacro  generated: the 6 RSU crank motors as joints
+  ros2_control/*.ros2_control.xacro       generated: mock and real (motor space), mujoco (joint space)
+  ros2_control/kokalos/                   kokalos's ros2_control block, copied (see PROVENANCE.json)
   mujoco/humanoid_streamlined.xml         generated MJCF (MuJoCo 4.2), scene.xml, checks.json, build_report.json
   mujoco/humanoid_streamlined_ros2_control.xml   generated: the MJCF + IMU site/sensors + <joint>_motor torque motors
   mujoco/scene_ros2_control.xml, scene_gantry.xml generated: floor scene; robot hung from a weld at 0.9 m
@@ -40,15 +42,17 @@ icarus_description/                 ROS 2 package (ament_cmake)
   launch/display.launch.py                RViz with joint sliders
 icarus_bringup/                     ROS 2 package (ament_python)
   launch/bringup.launch.py                one launch for every hardware; mock/sim/real.launch.py are shortcuts
-  config/humanoid_streamlined_controllers.yaml   generated: controllers at 1 kHz, joints in spec order
-  config/humanoid_streamlined_gains.yaml  generated: sim kp/kd from the MJCF (not tuned on hardware)
-  icarus_bringup/send_gains.py            sends kp/kd once after the controllers start
+  config/humanoid_streamlined_controllers.yaml      generated: mock + real, motor space, 500 Hz
+  config/humanoid_streamlined_sim_controllers.yaml  generated: mujoco, joint space, 500 Hz
+  config/humanoid_streamlined_gains.yaml  generated: sim kp/kd from the MJCF, MIT-range warnings
+  icarus_bringup/send_gains.py            mujoco only: sends kp/kd to the MIT interfaces
 tools/
   sync_from_daedalus.py   re-import the generated models from a Daedalus commit
+  sync_from_kokalos.py    re-copy kokalos's ros2_control block from a kokalos commit
   generate.py             regenerate everything marked "generated" (--check for CI)
   check_models.py         the CI check: URDF and MJCF load and match the spec (no ROS needed)
-  ros_smoke_test.sh       ROS 2 Jazzy: build, check_urdf, mock launch, move a joint
-  ros_docker_test.sh      run the ROS smoke test locally in Docker
+  ros_smoke_test.sh       ROS 2 Jazzy: build, check_urdf, bring up mock (and kokalos), move motors
+  ros_docker_test.sh      run the ROS smoke test locally in Docker (KOKALOS=path adds kokalos)
 PROVENANCE.json           the Daedalus commit the models came from
 ```
 
@@ -66,6 +70,7 @@ ROS 2 Jazzy, in a colcon workspace with this repo under `src/`:
 colcon build && source install/setup.bash
 ros2 launch icarus_description display.launch.py        # look at it
 ros2 launch icarus_bringup mock.launch.py               # mock hardware: controllers, no robot
+ros2 launch icarus_bringup real.launch.py kokalos_mock:=true   # kokalos's plugin, simulated buses
 ros2 launch icarus_bringup sim.launch.py viewer:=true   # MuJoCo, hung on the gantry
 ```
 
@@ -75,22 +80,35 @@ Or run the ROS smoke test in Docker, with no ROS install:
 tools/ros_docker_test.sh
 ```
 
-**Same code in sim, mock and real.** Only the ros2_control hardware plugin changes:
+**Same code on mock and real.** `mock` and `real` are both in **motor space**, as kokalos and theseus
+are. They use the spec's body joints, except that each RSU pair (ankle pitch and roll, waist roll and
+pitch) is replaced by its two crank motors, `ankle_a/b_*` and `waist_a/b`. The joints and interfaces
+are the same in both modes, so the same controllers (and theseus) can't tell them apart:
 
-| `hardware:=` | Plugin | Status |
-|---|---|---|
-| `mock` | `mock_components/GenericSystem` | works; tested in CI |
-| `mujoco` | `mujoco_hardware_interface/MujocoSystem` from K1's [talos](https://github.com/mkchoithani/talos) | the model and gantry scene follow its conventions (`<joint>_motor`, `imu_quat/gyro/acc`, `gantry` + `gantry_weld`); not run here, since it needs talos built alongside |
-| `real` | `kokalos_hardware/KokalosSystem` (+ `FeetechSystem` for the hands) | placeholder names: kokalos is being written |
+| `hardware:=` | Space | Plugin | Status |
+|---|---|---|---|
+| `mock` | motor | `mock_components/GenericSystem`, with kokalos's joints and interfaces | works; tested in CI |
+| `real` | motor | kokalos's `<ros2_control>` block, copied from [rj2910/kokalos](https://github.com/rj2910/kokalos) (`kokalos_hardware/KokalosSystem`) | `kokalos_mock:=true` (kokalos's simulated buses) passes the same test; no hardware yet |
+| `mujoco` | joint | `mujoco_hardware_interface/MujocoSystem` from K1's [talos](https://github.com/mkchoithani/talos) | the MJCF has no crank motors, so sim stays in joint space; it has not been run here |
 
-Every body joint takes MIT-mode commands (`position`, `feedforward`, `proportional`, `derivative`), as the
-MyActuator motors do, and reports `position`, `velocity`, `effort`. Each joint carries its `actuator`, its
-`bus` (`can`, `feetech_12v`, `feetech_6v`) and, for the ankles and the waist roll and pitch, its RSU
-`transmission` and role. The hardware plugin (kokalos, or theseus) maps those joints to the two motors.
-The hands are off unless you pass `with_hands:=true`, because the finger drive is not designed yet.
+- **Motors** (MyActuator, CAN) take `position`, `velocity` and `effort` (MIT mode: p, v, feedforward
+  torque). kokalos holds kp and kd as hardware parameters (start-up kp 20, kd 1) and ramps them in when
+  it enables. **Servos** (Feetech) take `position`.
+- **Crank joints:** `urdf/humanoid_streamlined_cranks.xacro` (generated) adds the six crank motors as
+  continuous joints on the shank and torso links, at the motor shafts from the spec. Jazzy refuses
+  ros2_control joints that aren't URDF joints. The generated URDF itself is not touched.
+- **Joint table:** `config/joints.yaml` lists the joints, the motor order and kokalos's proposed bus and
+  id for every motor.
+- **Rate:** the controller manager runs at 500 Hz. Six MIT motors on one 1 Mbit/s CAN line need 1.33–1.62
+  ms a cycle, so 1 kHz doesn't fit.
+- **Sim gains:** `config/humanoid_streamlined_gains.yaml` holds joint-space sim gains for `mujoco`. Of the
+  sim gains on CAN-motor joints, 19 exceed the MyActuator MIT range (kp ≤ 500, kd ≤ 5), so they can't be
+  sent to a motor as they are: a bench item for iapyx.
+- **Hands:** off on `mock` unless you pass `with_hands:=true`, because the finger drive isn't designed
+  yet. kokalos's block always includes them.
 
-**First power-on:** use `gantry:=true` and a hoist rated for at least 60 kg, keep `gain_scale` low (the
-default for mock and real is 0.3), and start with torque off.
+**First power-on:** hang the robot from a hoist rated for at least 60 kg (in sim: `gantry:=true`), and
+start with torque off.
 
 ## Updating the models
 
@@ -111,8 +129,11 @@ history of these files before the split was copied from Daedalus with `git filte
 - The model was built when the spec said 46.4 kg. The spec now says 46.5 kg (the assembly-guide CAD is
   46.5 to 47 kg), so rebuild once that CAD is final.
 - Finger joints have effort 0 in the generated URDF, and there are no finger motors in the MJCF.
-- The sim gains come from the MJCF's position actuators. iapyx will own real gains.
-- The `real` plugin does not exist yet (kokalos). The `mujoco` plugin is talos's and has not been run here.
+- The sim gains come from the MJCF's position actuators, and 19 exceed the MIT range. iapyx will own real gains.
+- `mujoco` mode is joint space while `mock` and `real` are motor space, so a controller written for one
+  doesn't run on the other. theseus does the RSU mapping. The `mujoco` plugin is talos's and has not been
+  run here.
+- The crank joints have no limits (continuous), because their motor-space limits aren't known yet.
 
 ## Licence
 

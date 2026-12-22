@@ -24,9 +24,18 @@ jobs:
           apt-get update
           apt-get install -y --no-install-recommends ros-jazzy-ros2-control ros-jazzy-ros2-controllers \
             ros-jazzy-xacro ros-jazzy-robot-state-publisher liburdfdom-tools python3-yaml
-      - name: Build and smoke-test
+      - name: Build and smoke-test (mock, and kokalos on simulated buses)
         shell: bash
         run: |
           mkdir -p /ws/src
           cp -r icarus_description icarus_bringup /ws/src/
+          # kokalos at the commit icarus's copy of its ros2_control block came from (PROVENANCE.json).
+          # If that commit is not on GitHub yet, the hardware:=real run is skipped, not failed.
+          SHA=$(python3 -c "import json; print(json.load(open('PROVENANCE.json'))['kokalos']['source_commit'])")
+          if git clone -q https://github.com/rj2910/kokalos /ws/src/kokalos && git -C /ws/src/kokalos checkout -q "$SHA"; then
+            echo "kokalos at $SHA"
+          else
+            echo "::warning::kokalos $SHA is not on GitHub; skipping the hardware:=real test"
+            rm -rf /ws/src/kokalos
+          fi
           WS=/ws bash tools/ros_smoke_test.sh
