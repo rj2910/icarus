@@ -1,7 +1,7 @@
 {
   "kokalos": {
     "source_repo": "https://github.com/rj2910/kokalos",
-    "source_commit": "f5180d7133f3282b96d9cb5b5f5215796f6f2b50",
+    "source_commit": "36dfae4fca51762fb1733b273fc5d49de5958575",
     "path": "urdf/humanoid_streamlined.ros2_control.xml",
     "copied_to": "icarus_description/ros2_control/kokalos/humanoid_streamlined.ros2_control.xml"
   },
