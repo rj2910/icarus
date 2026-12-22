@@ -9,9 +9,9 @@
     "meshes": "sim/humanoid_streamlined/meshes"
   },
   "mass": {
-    "total_kg": 40.3443,
+    "total_kg": 41.1804,
     "actuator_kg": 28.736,
-    "spec_estimate_total_kg": 46.4,
+    "spec_estimate_total_kg": 45.3,
     "spec_estimate_actuator_kg": 28.98,
     "spec_mass_budget_kg": 38
   },
@@ -33,9 +33,11 @@
     "hip_pitch_bracket_left": {
       "parts": [
         "hip_pitch_bracket_left",
-        "actuator_hip_roll_left"
+        "hip_strap_left",
+        "actuator_hip_roll_left",
+        "pin_hip_roll_left"
       ],
-      "mass_kg": 2.7042,
+      "mass_kg": 2.7323,
       "parent": "pelvis",
       "joint": "hip_pitch_left"
     },
@@ -46,17 +48,19 @@
         "actuator_hip_yaw_left",
         "hip_yaw_cup_left"
       ],
-      "mass_kg": 1.778,
+      "mass_kg": 1.7826,
       "parent": "hip_pitch_bracket_left",
       "joint": "hip_roll_left"
     },
     "link_thigh_left": {
       "parts": [
         "link_thigh_left",
+        "knee_strap_left",
         "thigh_tube_left",
-        "actuator_knee_left"
+        "actuator_knee_left",
+        "pin_knee_left"
       ],
-      "mass_kg": 2.0241,
+      "mass_kg": 2.0464,
       "parent": "hip_roll_bracket_left",
       "joint": "hip_yaw_left"
     },
@@ -67,37 +71,47 @@
         "shank_plate_left",
         "actuator_ankle_a_left",
         "actuator_ankle_b_left",
+        "bushing_ankle_a_left",
+        "bushing_ankle_b_left",
         "ankle_crank_a_left",
         "ankle_rod_a_left",
         "ankle_crank_b_left",
         "ankle_rod_b_left"
       ],
-      "mass_kg": 3.7213,
+      "mass_kg": 3.7273,
       "parent": "link_thigh_left",
       "joint": "knee_left"
     },
     "ankle_cross_left": {
       "parts": [
-        "ankle_cross_left"
+        "ankle_cross_left",
+        "pin_ankle_shaft_left",
+        "clip_ankle_left",
+        "pin_ankle_a_left",
+        "pin_ankle_b_left"
       ],
-      "mass_kg": 0.0538,
+      "mass_kg": 0.1262,
       "parent": "link_shank_left",
       "joint": "ankle_pitch_left"
     },
     "foot_left": {
       "parts": [
-        "foot_left"
+        "foot_left",
+        "bushing_ankle_front_left",
+        "bushing_ankle_rear_left"
       ],
-      "mass_kg": 0.4373,
+      "mass_kg": 0.436,
       "parent": "ankle_cross_left",
       "joint": "ankle_roll_left"
     },
     "hip_pitch_bracket_right": {
       "parts": [
         "hip_pitch_bracket_right",
-        "actuator_hip_roll_right"
+        "hip_strap_right",
+        "actuator_hip_roll_right",
+        "pin_hip_roll_right"
       ],
-      "mass_kg": 2.7042,
+      "mass_kg": 2.7323,
       "parent": "pelvis",
       "joint": "hip_pitch_right"
     },
@@ -108,17 +122,19 @@
         "actuator_hip_yaw_right",
         "hip_yaw_cup_right"
       ],
-      "mass_kg": 1.778,
+      "mass_kg": 1.7826,
       "parent": "hip_pitch_bracket_right",
       "joint": "hip_roll_right"
     },
     "link_thigh_right": {
       "parts": [
         "link_thigh_right",
+        "knee_strap_right",
         "thigh_tube_right",
-        "actuator_knee_right"
+        "actuator_knee_right",
+        "pin_knee_right"
       ],
-      "mass_kg": 2.0241,
+      "mass_kg": 2.0464,
       "parent": "hip_roll_bracket_right",
       "joint": "hip_yaw_right"
     },
@@ -129,50 +145,67 @@
         "shank_plate_right",
         "actuator_ankle_a_right",
         "actuator_ankle_b_right",
+        "bushing_ankle_b_right",
+        "bushing_ankle_a_right",
         "ankle_crank_a_right",
         "ankle_rod_a_right",
         "ankle_crank_b_right",
         "ankle_rod_b_right"
       ],
-      "mass_kg": 3.7213,
+      "mass_kg": 3.7273,
       "parent": "link_thigh_right",
       "joint": "knee_right"
     },
     "ankle_cross_right": {
       "parts": [
-        "ankle_cross_right"
+        "ankle_cross_right",
+        "pin_ankle_shaft_right",
+        "clip_ankle_right",
+        "pin_ankle_b_right",
+        "pin_ankle_a_right"
       ],
-      "mass_kg": 0.0538,
+      "mass_kg": 0.1262,
       "parent": "link_shank_right",
       "joint": "ankle_pitch_right"
     },
     "foot_right": {
       "parts": [
-        "foot_right"
+        "foot_right",
+        "bushing_ankle_front_right",
+        "bushing_ankle_rear_right"
       ],
-      "mass_kg": 0.4373,
+      "mass_kg": 0.436,
       "parent": "ankle_cross_right",
       "joint": "ankle_roll_right"
     },
     "waist_bracket": {
       "parts": [
-        "waist_bracket"
+        "waist_bracket",
+        "bushing_waist_front",
+        "bushing_waist_rear"
       ],
-      "mass_kg": 0.1816,
+      "mass_kg": 0.1865,
       "parent": "pelvis",
       "joint": "waist_yaw"
     },
     "waist_cross": {
       "parts": [
-        "waist_cross"
+        "waist_cross",
+        "pin_waist_shaft",
+        "clip_waist",
+        "pin_waist_a",
+        "pin_waist_b"
       ],
-      "mass_kg": 0.0352,
+      "mass_kg": 0.084,
       "parent": "waist_bracket",
       "joint": "waist_roll"
     },
     "waist_frame": {
       "parts": [
         "waist_frame",
+        "bushing_waist_a",
+        "bushing_waist_b",
+        "waist_ring_b",
         "actuator_waist_a",
         "waist_crank_a",
         "waist_rod_a",
@@ -180,26 +213,35 @@
         "waist_crank_b",
         "waist_rod_b",
         "torso",
+        "torso_back",
+        "electronics_tray",
         "battery",
         "driver_board",
         "compute",
         "imu",
+        "converter_bracket",
+        "converter_rail",
+        "converter_12v",
+        "relay_mount",
+        "contactor",
         "actuator_shoulder_pitch_left",
         "shoulder_ring_left",
         "actuator_shoulder_pitch_right",
         "shoulder_ring_right",
         "actuator_neck_yaw"
       ],
-      "mass_kg": 7.6491,
+      "mass_kg": 8.0795,
       "parent": "waist_cross",
       "joint": "waist_pitch"
     },
     "shoulder_bracket_left": {
       "parts": [
         "shoulder_bracket_left",
-        "actuator_shoulder_roll_left"
+        "shoulder_strap_left",
+        "actuator_shoulder_roll_left",
+        "pin_shoulder_roll_left"
       ],
-      "mass_kg": 0.9948,
+      "mass_kg": 1.0033,
       "parent": "waist_frame",
       "joint": "shoulder_pitch_left"
     },
@@ -210,16 +252,18 @@
         "actuator_shoulder_yaw_left",
         "shoulder_yaw_cup_left"
       ],
-      "mass_kg": 0.5727,
+      "mass_kg": 0.5754,
       "parent": "shoulder_bracket_left",
       "joint": "shoulder_roll_left"
     },
     "elbow_bracket_left": {
       "parts": [
         "elbow_bracket_left",
-        "actuator_elbow_left"
+        "elbow_strap_left",
+        "actuator_elbow_left",
+        "pin_elbow_left"
       ],
-      "mass_kg": 0.5488,
+      "mass_kg": 0.5682,
       "parent": "link_upper_left",
       "joint": "shoulder_yaw_left"
     },
@@ -227,10 +271,11 @@
       "parts": [
         "link_forearm_left",
         "forearm_tube_left",
+        "forearm_end_left",
         "bearing_elbow_left",
         "actuator_wrist_roll_left"
       ],
-      "mass_kg": 0.2377,
+      "mass_kg": 0.2432,
       "parent": "elbow_bracket_left",
       "joint": "elbow_left"
     },
@@ -241,7 +286,7 @@
         "wrist_pulley_pitch_left",
         "wrist_belt_pitch_left"
       ],
-      "mass_kg": 0.1248,
+      "mass_kg": 0.125,
       "parent": "link_forearm_left",
       "joint": "wrist_roll_left"
     },
@@ -254,7 +299,7 @@
         "wrist_pulley_yaw_left",
         "wrist_belt_yaw_left"
       ],
-      "mass_kg": 0.1383,
+      "mass_kg": 0.1385,
       "parent": "wrist_bracket_left",
       "joint": "wrist_pitch_left"
     },
@@ -267,11 +312,24 @@
         "actuator_finger_little_mcp_left",
         "actuator_thumb_rotation_left",
         "actuator_thumb_mcp_left",
+        "spool_finger_index_left",
+        "pin_finger_idler_index_a_left",
+        "pin_finger_idler_index_b_left",
+        "spool_finger_middle_left",
+        "pin_finger_idler_middle_a_left",
+        "pin_finger_idler_middle_b_left",
+        "spool_finger_ring_left",
+        "pin_finger_idler_ring_a_left",
+        "pin_finger_idler_ring_b_left",
+        "spool_finger_little_left",
+        "pin_finger_idler_little_a_left",
+        "pin_finger_idler_little_b_left",
+        "palm_back_left",
         "hand_mount_left",
         "hand_mount_front_left",
         "wrist_yaw_pin_left"
       ],
-      "mass_kg": 0.211,
+      "mass_kg": 0.2192,
       "parent": "wrist_link_left",
       "joint": "wrist_yaw_left"
     },
@@ -303,7 +361,7 @@
       "parts": [
         "finger_middle_proximal_left"
       ],
-      "mass_kg": 0.006,
+      "mass_kg": 0.005,
       "parent": "palm_left",
       "joint": "finger_middle_mcp_left"
     },
@@ -398,9 +456,11 @@
     "shoulder_bracket_right": {
       "parts": [
         "shoulder_bracket_right",
-        "actuator_shoulder_roll_right"
+        "shoulder_strap_right",
+        "actuator_shoulder_roll_right",
+        "pin_shoulder_roll_right"
       ],
-      "mass_kg": 0.9948,
+      "mass_kg": 1.0033,
       "parent": "waist_frame",
       "joint": "shoulder_pitch_right"
     },
@@ -411,16 +471,18 @@
         "actuator_shoulder_yaw_right",
         "shoulder_yaw_cup_right"
       ],
-      "mass_kg": 0.5727,
+      "mass_kg": 0.5754,
       "parent": "shoulder_bracket_right",
       "joint": "shoulder_roll_right"
     },
     "elbow_bracket_right": {
       "parts": [
         "elbow_bracket_right",
-        "actuator_elbow_right"
+        "elbow_strap_right",
+        "actuator_elbow_right",
+        "pin_elbow_right"
       ],
-      "mass_kg": 0.5488,
+      "mass_kg": 0.5682,
       "parent": "link_upper_right",
       "joint": "shoulder_yaw_right"
     },
@@ -428,10 +490,11 @@
       "parts": [
         "link_forearm_right",
         "forearm_tube_right",
+        "forearm_end_right",
         "bearing_elbow_right",
         "actuator_wrist_roll_right"
       ],
-      "mass_kg": 0.2377,
+      "mass_kg": 0.2432,
       "parent": "elbow_bracket_right",
       "joint": "elbow_right"
     },
@@ -442,7 +505,7 @@
         "wrist_pulley_pitch_right",
         "wrist_belt_pitch_right"
       ],
-      "mass_kg": 0.1248,
+      "mass_kg": 0.125,
       "parent": "link_forearm_right",
       "joint": "wrist_roll_right"
     },
@@ -455,7 +518,7 @@
         "wrist_pulley_yaw_right",
         "wrist_belt_yaw_right"
       ],
-      "mass_kg": 0.1383,
+      "mass_kg": 0.1385,
       "parent": "wrist_bracket_right",
       "joint": "wrist_pitch_right"
     },
@@ -468,11 +531,24 @@
         "actuator_finger_little_mcp_right",
         "actuator_thumb_rotation_right",
         "actuator_thumb_mcp_right",
+        "spool_finger_index_right",
+        "pin_finger_idler_index_a_right",
+        "pin_finger_idler_index_b_right",
+        "spool_finger_middle_right",
+        "pin_finger_idler_middle_a_right",
+        "pin_finger_idler_middle_b_right",
+        "spool_finger_ring_right",
+        "pin_finger_idler_ring_a_right",
+        "pin_finger_idler_ring_b_right",
+        "spool_finger_little_right",
+        "pin_finger_idler_little_a_right",
+        "pin_finger_idler_little_b_right",
+        "palm_back_right",
         "hand_mount_right",
         "hand_mount_front_right",
         "wrist_yaw_pin_right"
       ],
-      "mass_kg": 0.211,
+      "mass_kg": 0.2192,
       "parent": "wrist_link_right",
       "joint": "wrist_yaw_right"
     },
@@ -504,7 +580,7 @@
       "parts": [
         "finger_middle_proximal_right"
       ],
-      "mass_kg": 0.006,
+      "mass_kg": 0.005,
       "parent": "palm_right",
       "joint": "finger_middle_mcp_right"
     },
@@ -601,15 +677,16 @@
         "neck_bracket",
         "actuator_neck_pitch"
       ],
-      "mass_kg": 0.1122,
+      "mass_kg": 0.1119,
       "parent": "waist_frame",
       "joint": "neck_yaw"
     },
     "head": {
       "parts": [
-        "head"
+        "head",
+        "horn_neck_pitch"
       ],
-      "mass_kg": 0.21,
+      "mass_kg": 0.2107,
       "parent": "neck_bracket",
       "joint": "neck_pitch"
     }
@@ -628,7 +705,11 @@
       "source": "spec mass_kg"
     },
     "hip_pitch_bracket_left": {
-      "mass_kg": 0.2842,
+      "mass_kg": 0.2482,
+      "source": "spec mass_kg"
+    },
+    "hip_strap_left": {
+      "mass_kg": 0.0456,
       "source": "spec mass_kg"
     },
     "actuator_hip_roll_left": {
@@ -636,11 +717,15 @@
       "source": "catalog myactuator-rh-25"
     },
     "hip_roll_bracket_left": {
-      "mass_kg": 0.2306,
+      "mass_kg": 0.2352,
       "source": "spec mass_kg"
     },
     "bearing_hip_roll_left": {
       "mass_kg": 0.016,
+      "source": "spec mass_kg"
+    },
+    "pin_hip_roll_left": {
+      "mass_kg": 0.0185,
       "source": "spec mass_kg"
     },
     "actuator_hip_yaw_left": {
@@ -652,7 +737,11 @@
       "source": "spec mass_kg"
     },
     "link_thigh_left": {
-      "mass_kg": 0.2958,
+      "mass_kg": 0.2691,
+      "source": "spec mass_kg"
+    },
+    "knee_strap_left": {
+      "mass_kg": 0.0323,
       "source": "spec mass_kg"
     },
     "thigh_tube_left": {
@@ -664,11 +753,15 @@
       "source": "catalog myactuator-x10-200"
     },
     "link_shank_left": {
-      "mass_kg": 0.5849,
+      "mass_kg": 0.5883,
       "source": "spec mass_kg"
     },
     "bearing_knee_left": {
       "mass_kg": 0.016,
+      "source": "spec mass_kg"
+    },
+    "pin_knee_left": {
+      "mass_kg": 0.0167,
       "source": "spec mass_kg"
     },
     "shank_plate_left": {
@@ -683,16 +776,48 @@
       "mass_kg": 1.4,
       "source": "catalog myactuator-x8-120"
     },
-    "ankle_cross_left": {
-      "mass_kg": 0.0538,
+    "foot_left": {
+      "mass_kg": 0.4344,
       "source": "spec mass_kg"
     },
-    "foot_left": {
-      "mass_kg": 0.4373,
+    "ankle_cross_left": {
+      "mass_kg": 0.0528,
+      "source": "spec mass_kg"
+    },
+    "pin_ankle_shaft_left": {
+      "mass_kg": 0.0337,
+      "source": "spec mass_kg"
+    },
+    "clip_ankle_left": {
+      "mass_kg": 0.0011,
+      "source": "spec mass_kg"
+    },
+    "pin_ankle_a_left": {
+      "mass_kg": 0.0193,
+      "source": "spec mass_kg"
+    },
+    "bushing_ankle_front_left": {
+      "mass_kg": 0.0008,
+      "source": "spec mass_kg"
+    },
+    "bushing_ankle_a_left": {
+      "mass_kg": 0.0008,
+      "source": "spec mass_kg"
+    },
+    "pin_ankle_b_left": {
+      "mass_kg": 0.0193,
+      "source": "spec mass_kg"
+    },
+    "bushing_ankle_rear_left": {
+      "mass_kg": 0.0008,
+      "source": "spec mass_kg"
+    },
+    "bushing_ankle_b_left": {
+      "mass_kg": 0.0008,
       "source": "spec mass_kg"
     },
     "ankle_crank_a_left": {
-      "mass_kg": 0.072,
+      "mass_kg": 0.0725,
       "source": "spec mass_kg"
     },
     "ankle_rod_a_left": {
@@ -700,7 +825,7 @@
       "source": "spec mass_kg"
     },
     "ankle_crank_b_left": {
-      "mass_kg": 0.072,
+      "mass_kg": 0.0725,
       "source": "spec mass_kg"
     },
     "ankle_rod_b_left": {
@@ -716,7 +841,11 @@
       "source": "spec mass_kg"
     },
     "hip_pitch_bracket_right": {
-      "mass_kg": 0.2842,
+      "mass_kg": 0.2482,
+      "source": "spec mass_kg"
+    },
+    "hip_strap_right": {
+      "mass_kg": 0.0456,
       "source": "spec mass_kg"
     },
     "actuator_hip_roll_right": {
@@ -724,11 +853,15 @@
       "source": "catalog myactuator-rh-25"
     },
     "hip_roll_bracket_right": {
-      "mass_kg": 0.2306,
+      "mass_kg": 0.2352,
       "source": "spec mass_kg"
     },
     "bearing_hip_roll_right": {
       "mass_kg": 0.016,
+      "source": "spec mass_kg"
+    },
+    "pin_hip_roll_right": {
+      "mass_kg": 0.0185,
       "source": "spec mass_kg"
     },
     "actuator_hip_yaw_right": {
@@ -740,7 +873,11 @@
       "source": "spec mass_kg"
     },
     "link_thigh_right": {
-      "mass_kg": 0.2958,
+      "mass_kg": 0.2691,
+      "source": "spec mass_kg"
+    },
+    "knee_strap_right": {
+      "mass_kg": 0.0323,
       "source": "spec mass_kg"
     },
     "thigh_tube_right": {
@@ -752,11 +889,15 @@
       "source": "catalog myactuator-x10-200"
     },
     "link_shank_right": {
-      "mass_kg": 0.5849,
+      "mass_kg": 0.5883,
       "source": "spec mass_kg"
     },
     "bearing_knee_right": {
       "mass_kg": 0.016,
+      "source": "spec mass_kg"
+    },
+    "pin_knee_right": {
+      "mass_kg": 0.0167,
       "source": "spec mass_kg"
     },
     "shank_plate_right": {
@@ -771,16 +912,48 @@
       "mass_kg": 1.4,
       "source": "catalog myactuator-x8-120"
     },
-    "ankle_cross_right": {
-      "mass_kg": 0.0538,
+    "foot_right": {
+      "mass_kg": 0.4344,
       "source": "spec mass_kg"
     },
-    "foot_right": {
-      "mass_kg": 0.4373,
+    "ankle_cross_right": {
+      "mass_kg": 0.0528,
+      "source": "spec mass_kg"
+    },
+    "pin_ankle_shaft_right": {
+      "mass_kg": 0.0337,
+      "source": "spec mass_kg"
+    },
+    "clip_ankle_right": {
+      "mass_kg": 0.0011,
+      "source": "spec mass_kg"
+    },
+    "pin_ankle_b_right": {
+      "mass_kg": 0.0193,
+      "source": "spec mass_kg"
+    },
+    "bushing_ankle_front_right": {
+      "mass_kg": 0.0008,
+      "source": "spec mass_kg"
+    },
+    "bushing_ankle_b_right": {
+      "mass_kg": 0.0008,
+      "source": "spec mass_kg"
+    },
+    "pin_ankle_a_right": {
+      "mass_kg": 0.0193,
+      "source": "spec mass_kg"
+    },
+    "bushing_ankle_rear_right": {
+      "mass_kg": 0.0008,
+      "source": "spec mass_kg"
+    },
+    "bushing_ankle_a_right": {
+      "mass_kg": 0.0008,
       "source": "spec mass_kg"
     },
     "ankle_crank_a_right": {
-      "mass_kg": 0.072,
+      "mass_kg": 0.0725,
       "source": "spec mass_kg"
     },
     "ankle_rod_a_right": {
@@ -788,7 +961,7 @@
       "source": "spec mass_kg"
     },
     "ankle_crank_b_right": {
-      "mass_kg": 0.072,
+      "mass_kg": 0.0725,
       "source": "spec mass_kg"
     },
     "ankle_rod_b_right": {
@@ -804,15 +977,51 @@
       "source": "spec mass_kg"
     },
     "waist_bracket": {
-      "mass_kg": 0.1816,
-      "source": "spec mass_kg"
-    },
-    "waist_cross": {
-      "mass_kg": 0.0352,
+      "mass_kg": 0.1853,
       "source": "spec mass_kg"
     },
     "waist_frame": {
-      "mass_kg": 0.3956,
+      "mass_kg": 0.3357,
+      "source": "spec mass_kg"
+    },
+    "waist_cross": {
+      "mass_kg": 0.0381,
+      "source": "spec mass_kg"
+    },
+    "pin_waist_shaft": {
+      "mass_kg": 0.0233,
+      "source": "spec mass_kg"
+    },
+    "clip_waist": {
+      "mass_kg": 0.001,
+      "source": "spec mass_kg"
+    },
+    "pin_waist_a": {
+      "mass_kg": 0.0108,
+      "source": "spec mass_kg"
+    },
+    "bushing_waist_front": {
+      "mass_kg": 0.0006,
+      "source": "spec mass_kg"
+    },
+    "bushing_waist_a": {
+      "mass_kg": 0.0005,
+      "source": "spec mass_kg"
+    },
+    "pin_waist_b": {
+      "mass_kg": 0.0108,
+      "source": "spec mass_kg"
+    },
+    "bushing_waist_rear": {
+      "mass_kg": 0.0006,
+      "source": "spec mass_kg"
+    },
+    "bushing_waist_b": {
+      "mass_kg": 0.0005,
+      "source": "spec mass_kg"
+    },
+    "waist_ring_b": {
+      "mass_kg": 0.0998,
       "source": "spec mass_kg"
     },
     "actuator_waist_a": {
@@ -820,11 +1029,11 @@
       "source": "catalog myactuator-x8-120"
     },
     "waist_crank_a": {
-      "mass_kg": 0.0616,
+      "mass_kg": 0.0622,
       "source": "spec mass_kg"
     },
     "waist_rod_a": {
-      "mass_kg": 0.0092,
+      "mass_kg": 0.0091,
       "source": "spec mass_kg"
     },
     "actuator_waist_b": {
@@ -832,16 +1041,24 @@
       "source": "catalog myactuator-x8-120"
     },
     "waist_crank_b": {
-      "mass_kg": 0.0616,
+      "mass_kg": 0.0622,
       "source": "spec mass_kg"
     },
     "waist_rod_b": {
-      "mass_kg": 0.0092,
+      "mass_kg": 0.0091,
       "source": "spec mass_kg"
     },
     "torso": {
-      "mass_kg": 0.485,
+      "mass_kg": 0.442,
       "source": "spec printed.grams"
+    },
+    "torso_back": {
+      "mass_kg": 0.103,
+      "source": "spec printed.grams"
+    },
+    "electronics_tray": {
+      "mass_kg": 0.0398,
+      "source": "spec mass_kg"
     },
     "battery": {
       "mass_kg": 1.4,
@@ -859,6 +1076,26 @@
       "mass_kg": 0.02,
       "source": "spec mass_kg"
     },
+    "converter_bracket": {
+      "mass_kg": 0.006,
+      "source": "spec printed.grams"
+    },
+    "converter_rail": {
+      "mass_kg": 0.0067,
+      "source": "spec mass_kg"
+    },
+    "converter_12v": {
+      "mass_kg": 0.068,
+      "source": "spec mass_kg"
+    },
+    "relay_mount": {
+      "mass_kg": 0.018,
+      "source": "spec printed.grams"
+    },
+    "contactor": {
+      "mass_kg": 0.19,
+      "source": "spec mass_kg"
+    },
     "actuator_shoulder_pitch_left": {
       "mass_kg": 0.82,
       "source": "catalog myactuator-x6-60"
@@ -868,7 +1105,11 @@
       "source": "spec mass_kg"
     },
     "shoulder_bracket_left": {
-      "mass_kg": 0.1748,
+      "mass_kg": 0.1502,
+      "source": "spec mass_kg"
+    },
+    "shoulder_strap_left": {
+      "mass_kg": 0.0233,
       "source": "spec mass_kg"
     },
     "actuator_shoulder_roll_left": {
@@ -876,11 +1117,15 @@
       "source": "catalog myactuator-x6-60"
     },
     "link_upper_left": {
-      "mass_kg": 0.1307,
+      "mass_kg": 0.1334,
       "source": "spec mass_kg"
     },
     "bearing_shoulder_roll_left": {
       "mass_kg": 0.011,
+      "source": "spec mass_kg"
+    },
+    "pin_shoulder_roll_left": {
+      "mass_kg": 0.0098,
       "source": "spec mass_kg"
     },
     "actuator_shoulder_yaw_left": {
@@ -892,7 +1137,11 @@
       "source": "spec mass_kg"
     },
     "elbow_bracket_left": {
-      "mass_kg": 0.1888,
+      "mass_kg": 0.1831,
+      "source": "spec mass_kg"
+    },
+    "elbow_strap_left": {
+      "mass_kg": 0.0153,
       "source": "spec mass_kg"
     },
     "actuator_elbow_left": {
@@ -900,15 +1149,23 @@
       "source": "catalog myactuator-x4-36-l"
     },
     "link_forearm_left": {
-      "mass_kg": 0.1135,
+      "mass_kg": 0.0925,
       "source": "spec mass_kg"
     },
     "forearm_tube_left": {
-      "mass_kg": 0.0387,
+      "mass_kg": 0.0386,
+      "source": "spec mass_kg"
+    },
+    "forearm_end_left": {
+      "mass_kg": 0.0266,
       "source": "spec mass_kg"
     },
     "bearing_elbow_left": {
       "mass_kg": 0.011,
+      "source": "spec mass_kg"
+    },
+    "pin_elbow_left": {
+      "mass_kg": 0.0098,
       "source": "spec mass_kg"
     },
     "actuator_wrist_roll_left": {
@@ -916,7 +1173,7 @@
       "source": "catalog feetech-sts3250"
     },
     "wrist_bracket_left": {
-      "mass_kg": 0.043,
+      "mass_kg": 0.0436,
       "source": "spec mass_kg"
     },
     "actuator_wrist_pitch_left": {
@@ -924,7 +1181,7 @@
       "source": "catalog feetech-sts3250"
     },
     "wrist_pulley_pitch_left": {
-      "mass_kg": 0.0043,
+      "mass_kg": 0.0039,
       "source": "spec mass_kg"
     },
     "wrist_belt_pitch_left": {
@@ -944,11 +1201,11 @@
       "source": "spec mass_kg"
     },
     "wrist_pitch_pin_left": {
-      "mass_kg": 0.0021,
+      "mass_kg": 0.0026,
       "source": "spec mass_kg"
     },
     "wrist_pulley_yaw_left": {
-      "mass_kg": 0.0046,
+      "mass_kg": 0.0043,
       "source": "spec mass_kg"
     },
     "wrist_belt_yaw_left": {
@@ -956,7 +1213,7 @@
       "source": "spec mass_kg"
     },
     "palm_left": {
-      "mass_kg": 0.039,
+      "mass_kg": 0.025,
       "source": "spec printed.grams"
     },
     "actuator_finger_index_mcp_left": {
@@ -980,7 +1237,7 @@
       "source": "spec mass_kg"
     },
     "finger_middle_proximal_left": {
-      "mass_kg": 0.006,
+      "mass_kg": 0.005,
       "source": "spec printed.grams"
     },
     "finger_middle_middle_left": {
@@ -1043,6 +1300,58 @@
       "mass_kg": 0.006,
       "source": "spec printed.grams"
     },
+    "spool_finger_index_left": {
+      "mass_kg": 0.0005,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_index_a_left": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_index_b_left": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "spool_finger_middle_left": {
+      "mass_kg": 0.0005,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_middle_a_left": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_middle_b_left": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "spool_finger_ring_left": {
+      "mass_kg": 0.0005,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_ring_a_left": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_ring_b_left": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "spool_finger_little_left": {
+      "mass_kg": 0.0005,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_little_a_left": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_little_b_left": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "palm_back_left": {
+      "mass_kg": 0.017,
+      "source": "spec printed.grams"
+    },
     "hand_mount_left": {
       "mass_kg": 0.0209,
       "source": "spec mass_kg"
@@ -1064,7 +1373,11 @@
       "source": "spec mass_kg"
     },
     "shoulder_bracket_right": {
-      "mass_kg": 0.1748,
+      "mass_kg": 0.1502,
+      "source": "spec mass_kg"
+    },
+    "shoulder_strap_right": {
+      "mass_kg": 0.0233,
       "source": "spec mass_kg"
     },
     "actuator_shoulder_roll_right": {
@@ -1072,11 +1385,15 @@
       "source": "catalog myactuator-x6-60"
     },
     "link_upper_right": {
-      "mass_kg": 0.1307,
+      "mass_kg": 0.1334,
       "source": "spec mass_kg"
     },
     "bearing_shoulder_roll_right": {
       "mass_kg": 0.011,
+      "source": "spec mass_kg"
+    },
+    "pin_shoulder_roll_right": {
+      "mass_kg": 0.0098,
       "source": "spec mass_kg"
     },
     "actuator_shoulder_yaw_right": {
@@ -1088,7 +1405,11 @@
       "source": "spec mass_kg"
     },
     "elbow_bracket_right": {
-      "mass_kg": 0.1888,
+      "mass_kg": 0.1831,
+      "source": "spec mass_kg"
+    },
+    "elbow_strap_right": {
+      "mass_kg": 0.0153,
       "source": "spec mass_kg"
     },
     "actuator_elbow_right": {
@@ -1096,15 +1417,23 @@
       "source": "catalog myactuator-x4-36-l"
     },
     "link_forearm_right": {
-      "mass_kg": 0.1135,
+      "mass_kg": 0.0925,
       "source": "spec mass_kg"
     },
     "forearm_tube_right": {
-      "mass_kg": 0.0387,
+      "mass_kg": 0.0386,
+      "source": "spec mass_kg"
+    },
+    "forearm_end_right": {
+      "mass_kg": 0.0266,
       "source": "spec mass_kg"
     },
     "bearing_elbow_right": {
       "mass_kg": 0.011,
+      "source": "spec mass_kg"
+    },
+    "pin_elbow_right": {
+      "mass_kg": 0.0098,
       "source": "spec mass_kg"
     },
     "actuator_wrist_roll_right": {
@@ -1112,7 +1441,7 @@
       "source": "catalog feetech-sts3250"
     },
     "wrist_bracket_right": {
-      "mass_kg": 0.043,
+      "mass_kg": 0.0436,
       "source": "spec mass_kg"
     },
     "actuator_wrist_pitch_right": {
@@ -1120,7 +1449,7 @@
       "source": "catalog feetech-sts3250"
     },
     "wrist_pulley_pitch_right": {
-      "mass_kg": 0.0043,
+      "mass_kg": 0.0039,
       "source": "spec mass_kg"
     },
     "wrist_belt_pitch_right": {
@@ -1140,11 +1469,11 @@
       "source": "spec mass_kg"
     },
     "wrist_pitch_pin_right": {
-      "mass_kg": 0.0021,
+      "mass_kg": 0.0026,
       "source": "spec mass_kg"
     },
     "wrist_pulley_yaw_right": {
-      "mass_kg": 0.0046,
+      "mass_kg": 0.0043,
       "source": "spec mass_kg"
     },
     "wrist_belt_yaw_right": {
@@ -1152,7 +1481,7 @@
       "source": "spec mass_kg"
     },
     "palm_right": {
-      "mass_kg": 0.039,
+      "mass_kg": 0.025,
       "source": "spec printed.grams"
     },
     "actuator_finger_index_mcp_right": {
@@ -1176,7 +1505,7 @@
       "source": "spec mass_kg"
     },
     "finger_middle_proximal_right": {
-      "mass_kg": 0.006,
+      "mass_kg": 0.005,
       "source": "spec printed.grams"
     },
     "finger_middle_middle_right": {
@@ -1239,6 +1568,58 @@
       "mass_kg": 0.006,
       "source": "spec printed.grams"
     },
+    "spool_finger_index_right": {
+      "mass_kg": 0.0005,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_index_a_right": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_index_b_right": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "spool_finger_middle_right": {
+      "mass_kg": 0.0005,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_middle_a_right": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_middle_b_right": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "spool_finger_ring_right": {
+      "mass_kg": 0.0005,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_ring_a_right": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_ring_b_right": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "spool_finger_little_right": {
+      "mass_kg": 0.0005,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_little_a_right": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "pin_finger_idler_little_b_right": {
+      "mass_kg": 0.0004,
+      "source": "spec mass_kg"
+    },
+    "palm_back_right": {
+      "mass_kg": 0.017,
+      "source": "spec printed.grams"
+    },
     "hand_mount_right": {
       "mass_kg": 0.0209,
       "source": "spec mass_kg"
@@ -1256,7 +1637,7 @@
       "source": "catalog feetech-sts3250"
     },
     "neck_bracket": {
-      "mass_kg": 0.0377,
+      "mass_kg": 0.0374,
       "source": "spec mass_kg"
     },
     "actuator_neck_pitch": {
@@ -1266,19 +1647,23 @@
     "head": {
       "mass_kg": 0.21,
       "source": "spec printed.grams"
+    },
+    "horn_neck_pitch": {
+      "mass_kg": 0.0007,
+      "source": "spec mass_kg"
     }
   },
   "drives": {
     "hip_pitch_left": {
       "type": "revolute",
       "actuator": "myactuator-x10-200",
-      "force_limit": 200,
+      "force_limit": 170,
       "rated": 60,
-      "peak": 200,
-      "kp": 2000.0,
+      "peak": 170,
+      "kp": 1700.0,
       "kv": "dampratio 1",
       "armature": 0.04539,
-      "damping": 1.29045,
+      "damping": 1.09688,
       "velocity": 7.7493,
       "range": [
         -1.91986,
@@ -1292,13 +1677,13 @@
     "hip_roll_left": {
       "type": "revolute",
       "actuator": "myactuator-rh-25",
-      "force_limit": 142,
+      "force_limit": 157,
       "rated": 108,
-      "peak": 142,
-      "kp": 1420.0,
+      "peak": 157,
+      "kp": 1570.0,
       "kv": "dampratio 1",
       "armature": 1.31769,
-      "damping": 2.712,
+      "damping": 2.99848,
       "velocity": 2.618,
       "range": [
         -0.34907,
@@ -1312,13 +1697,13 @@
     "hip_yaw_left": {
       "type": "revolute",
       "actuator": "myactuator-x8-120",
-      "force_limit": 105,
+      "force_limit": 120,
       "rated": 43,
-      "peak": 105,
-      "kp": 1050.0,
+      "peak": 120,
+      "kp": 1200.0,
       "kv": "dampratio 1",
       "armature": 0.022327,
-      "damping": 0.39475,
+      "damping": 0.45115,
       "velocity": 13.2994,
       "range": [
         -0.7854,
@@ -1332,13 +1717,13 @@
     "knee_left": {
       "type": "revolute",
       "actuator": "myactuator-x10-200",
-      "force_limit": 200,
+      "force_limit": 170,
       "rated": 60,
-      "peak": 200,
-      "kp": 2000.0,
+      "peak": 170,
+      "kp": 1700.0,
       "kv": "dampratio 1",
       "armature": 0.04539,
-      "damping": 1.29045,
+      "damping": 1.09688,
       "velocity": 7.7493,
       "range": [
         0.0,
@@ -1352,13 +1737,13 @@
     "ankle_pitch_left": {
       "type": "revolute",
       "actuator": "ankle_left: myactuator-x8-120 + myactuator-x8-120",
-      "force_limit": 160.335,
+      "force_limit": 183.24,
       "rated": 65.6610172595392,
-      "peak": 160.33504214538638,
-      "kp": 1603.3504,
+      "peak": 183.24004816615587,
+      "kp": 1832.4005,
       "kv": "dampratio 1",
       "armature": 0.044655,
-      "damping": 0.89575,
+      "damping": 1.02371,
       "velocity": 8.9498,
       "range": [
         -0.69813,
@@ -1372,13 +1757,13 @@
     "ankle_roll_left": {
       "type": "revolute",
       "actuator": "ankle_left: myactuator-x8-120 + myactuator-x8-120",
-      "force_limit": 173.0599,
+      "force_limit": 197.7827,
       "rated": 70.87213330900296,
-      "peak": 173.0598604057049,
-      "kp": 1730.5986,
+      "peak": 197.7826976065199,
+      "kp": 1977.827,
       "kv": "dampratio 1",
       "armature": 0.033541,
-      "damping": 0.93565,
+      "damping": 1.06932,
       "velocity": 9.2481,
       "range": [
         -0.34907,
@@ -1392,13 +1777,13 @@
     "hip_pitch_right": {
       "type": "revolute",
       "actuator": "myactuator-x10-200",
-      "force_limit": 200,
+      "force_limit": 170,
       "rated": 60,
-      "peak": 200,
-      "kp": 2000.0,
+      "peak": 170,
+      "kp": 1700.0,
       "kv": "dampratio 1",
       "armature": 0.04539,
-      "damping": 1.29045,
+      "damping": 1.09688,
       "velocity": 7.7493,
       "range": [
         -1.91986,
@@ -1412,13 +1797,13 @@
     "hip_roll_right": {
       "type": "revolute",
       "actuator": "myactuator-rh-25",
-      "force_limit": 142,
+      "force_limit": 157,
       "rated": 108,
-      "peak": 142,
-      "kp": 1420.0,
+      "peak": 157,
+      "kp": 1570.0,
       "kv": "dampratio 1",
       "armature": 1.31769,
-      "damping": 2.712,
+      "damping": 2.99848,
       "velocity": 2.618,
       "range": [
         -0.7854,
@@ -1432,13 +1817,13 @@
     "hip_yaw_right": {
       "type": "revolute",
       "actuator": "myactuator-x8-120",
-      "force_limit": 105,
+      "force_limit": 120,
       "rated": 43,
-      "peak": 105,
-      "kp": 1050.0,
+      "peak": 120,
+      "kp": 1200.0,
       "kv": "dampratio 1",
       "armature": 0.022327,
-      "damping": 0.39475,
+      "damping": 0.45115,
       "velocity": 13.2994,
       "range": [
         -0.7854,
@@ -1452,13 +1837,13 @@
     "knee_right": {
       "type": "revolute",
       "actuator": "myactuator-x10-200",
-      "force_limit": 200,
+      "force_limit": 170,
       "rated": 60,
-      "peak": 200,
-      "kp": 2000.0,
+      "peak": 170,
+      "kp": 1700.0,
       "kv": "dampratio 1",
       "armature": 0.04539,
-      "damping": 1.29045,
+      "damping": 1.09688,
       "velocity": 7.7493,
       "range": [
         0.0,
@@ -1472,13 +1857,13 @@
     "ankle_pitch_right": {
       "type": "revolute",
       "actuator": "ankle_right: myactuator-x8-120 + myactuator-x8-120",
-      "force_limit": 160.335,
+      "force_limit": 183.24,
       "rated": 65.6610172595392,
-      "peak": 160.33504214538638,
-      "kp": 1603.3504,
+      "peak": 183.24004816615587,
+      "kp": 1832.4005,
       "kv": "dampratio 1",
       "armature": 0.044655,
-      "damping": 0.89575,
+      "damping": 1.02371,
       "velocity": 8.9498,
       "range": [
         -0.69813,
@@ -1492,13 +1877,13 @@
     "ankle_roll_right": {
       "type": "revolute",
       "actuator": "ankle_right: myactuator-x8-120 + myactuator-x8-120",
-      "force_limit": 173.0599,
+      "force_limit": 197.7827,
       "rated": 70.87213330900296,
-      "peak": 173.0598604057049,
-      "kp": 1730.5986,
+      "peak": 197.7826976065199,
+      "kp": 1977.827,
       "kv": "dampratio 1",
       "armature": 0.033541,
-      "damping": 0.93565,
+      "damping": 1.06932,
       "velocity": 9.2481,
       "range": [
         -0.34907,
@@ -1532,13 +1917,13 @@
     "waist_roll": {
       "type": "revolute",
       "actuator": "waist: myactuator-x8-120 + myactuator-x8-120",
-      "force_limit": 148.1952,
+      "force_limit": 169.3659,
       "rated": 60.68944783535782,
-      "peak": 148.195163318897,
-      "kp": 1481.9516,
+      "peak": 169.36590093588228,
+      "kp": 1693.659,
       "kv": "dampratio 1",
       "armature": 0.039556,
-      "damping": 0.66709,
+      "damping": 0.76239,
       "velocity": 11.1076,
       "range": [
         -0.5236,
@@ -1552,13 +1937,13 @@
     "waist_pitch": {
       "type": "revolute",
       "actuator": "waist: myactuator-x8-120 + myactuator-x8-120",
-      "force_limit": 108.4699,
+      "force_limit": 123.9656,
       "rated": 44.42100731465116,
-      "peak": 108.46990158228772,
-      "kp": 1084.699,
+      "peak": 123.96560180832883,
+      "kp": 1239.656,
       "kv": "dampratio 1",
       "armature": 0.024143,
-      "damping": 0.37641,
+      "damping": 0.43018,
       "velocity": 14.4087,
       "range": [
         -0.5236,
@@ -1592,13 +1977,13 @@
     "shoulder_yaw_left": {
       "type": "revolute",
       "actuator": "myactuator-x4-36-l",
-      "force_limit": 34,
+      "force_limit": 30,
       "rated": 10.5,
-      "peak": 34,
-      "kp": 340.0,
+      "peak": 30,
+      "kp": 300.0,
       "kv": "dampratio 1",
       "armature": 0.006351,
-      "damping": 0.19559,
+      "damping": 0.17258,
       "velocity": 8.6917,
       "range": [
         -1.5708,
@@ -1612,13 +1997,13 @@
     "elbow_left": {
       "type": "revolute",
       "actuator": "myactuator-x4-36-l",
-      "force_limit": 34,
+      "force_limit": 30,
       "rated": 10.5,
-      "peak": 34,
-      "kp": 340.0,
+      "peak": 30,
+      "kp": 300.0,
       "kv": "dampratio 1",
       "armature": 0.006351,
-      "damping": 0.19559,
+      "damping": 0.17258,
       "velocity": 8.6917,
       "range": [
         -2.0944,
@@ -2032,13 +2417,13 @@
     "shoulder_yaw_right": {
       "type": "revolute",
       "actuator": "myactuator-x4-36-l",
-      "force_limit": 34,
+      "force_limit": 30,
       "rated": 10.5,
-      "peak": 34,
-      "kp": 340.0,
+      "peak": 30,
+      "kp": 300.0,
       "kv": "dampratio 1",
       "armature": 0.006351,
-      "damping": 0.19559,
+      "damping": 0.17258,
       "velocity": 8.6917,
       "range": [
         -1.5708,
@@ -2052,13 +2437,13 @@
     "elbow_right": {
       "type": "revolute",
       "actuator": "myactuator-x4-36-l",
-      "force_limit": 34,
+      "force_limit": 30,
       "rated": 10.5,
-      "peak": 34,
-      "kp": 340.0,
+      "peak": 30,
+      "kp": 300.0,
       "kv": "dampratio 1",
       "armature": 0.006351,
-      "damping": 0.19559,
+      "damping": 0.17258,
       "velocity": 8.6917,
       "range": [
         -2.0944,
@@ -2495,21 +2880,33 @@
     "actuator_hip_pitch_left": 1,
     "hip_pitch_ring_left": 12,
     "hip_pitch_bracket_left": 12,
+    "hip_strap_left": 1,
     "actuator_hip_roll_left": 1,
     "hip_roll_bracket_left": 12,
     "bearing_hip_roll_left": 1,
+    "pin_hip_roll_left": 1,
     "actuator_hip_yaw_left": 1,
     "hip_yaw_cup_left": 12,
     "link_thigh_left": 12,
+    "knee_strap_left": 12,
     "thigh_tube_left": 12,
     "actuator_knee_left": 1,
     "link_shank_left": 32,
     "bearing_knee_left": 1,
+    "pin_knee_left": 1,
     "shank_plate_left": 3,
     "actuator_ankle_a_left": 1,
     "actuator_ankle_b_left": 1,
-    "ankle_cross_left": 5,
     "foot_left": 32,
+    "ankle_cross_left": 1,
+    "pin_ankle_shaft_left": 12,
+    "clip_ankle_left": 12,
+    "pin_ankle_a_left": 1,
+    "bushing_ankle_front_left": 32,
+    "bushing_ankle_a_left": 32,
+    "pin_ankle_b_left": 1,
+    "bushing_ankle_rear_left": 32,
+    "bushing_ankle_b_left": 32,
     "ankle_crank_a_left": 32,
     "ankle_rod_a_left": 1,
     "ankle_crank_b_left": 32,
@@ -2517,21 +2914,33 @@
     "actuator_hip_pitch_right": 1,
     "hip_pitch_ring_right": 12,
     "hip_pitch_bracket_right": 12,
+    "hip_strap_right": 1,
     "actuator_hip_roll_right": 1,
     "hip_roll_bracket_right": 12,
     "bearing_hip_roll_right": 1,
+    "pin_hip_roll_right": 1,
     "actuator_hip_yaw_right": 1,
     "hip_yaw_cup_right": 12,
     "link_thigh_right": 12,
+    "knee_strap_right": 12,
     "thigh_tube_right": 12,
     "actuator_knee_right": 1,
     "link_shank_right": 32,
     "bearing_knee_right": 1,
+    "pin_knee_right": 1,
     "shank_plate_right": 3,
     "actuator_ankle_a_right": 1,
     "actuator_ankle_b_right": 1,
-    "ankle_cross_right": 5,
     "foot_right": 32,
+    "ankle_cross_right": 1,
+    "pin_ankle_shaft_right": 12,
+    "clip_ankle_right": 12,
+    "pin_ankle_b_right": 1,
+    "bushing_ankle_front_right": 32,
+    "bushing_ankle_b_right": 32,
+    "pin_ankle_a_right": 1,
+    "bushing_ankle_rear_right": 32,
+    "bushing_ankle_a_right": 32,
     "ankle_crank_a_right": 32,
     "ankle_rod_a_right": 1,
     "ankle_crank_b_right": 32,
@@ -2539,32 +2948,53 @@
     "actuator_waist_yaw": 1,
     "waist_yaw_cup": 12,
     "waist_bracket": 32,
-    "waist_cross": 7,
     "waist_frame": 32,
+    "waist_cross": 1,
+    "pin_waist_shaft": 11,
+    "clip_waist": 10,
+    "pin_waist_a": 1,
+    "bushing_waist_front": 32,
+    "bushing_waist_a": 32,
+    "pin_waist_b": 1,
+    "bushing_waist_rear": 32,
+    "bushing_waist_b": 32,
+    "waist_ring_b": 32,
     "actuator_waist_a": 1,
-    "waist_crank_a": 31,
+    "waist_crank_a": 32,
     "waist_rod_a": 1,
     "actuator_waist_b": 1,
-    "waist_crank_b": 31,
+    "waist_crank_b": 32,
     "waist_rod_b": 1,
     "torso": 32,
+    "torso_back": 17,
+    "electronics_tray": 32,
     "battery": 1,
     "driver_board": 1,
     "compute": 1,
     "imu": 1,
+    "converter_bracket": 32,
+    "converter_rail": 19,
+    "converter_12v": 1,
+    "relay_mount": 32,
+    "contactor": 1,
     "actuator_shoulder_pitch_left": 1,
     "shoulder_ring_left": 32,
     "shoulder_bracket_left": 12,
+    "shoulder_strap_left": 1,
     "actuator_shoulder_roll_left": 1,
     "link_upper_left": 12,
     "bearing_shoulder_roll_left": 1,
+    "pin_shoulder_roll_left": 1,
     "actuator_shoulder_yaw_left": 1,
     "shoulder_yaw_cup_left": 12,
     "elbow_bracket_left": 12,
+    "elbow_strap_left": 1,
     "actuator_elbow_left": 1,
     "link_forearm_left": 12,
-    "forearm_tube_left": 8,
+    "forearm_tube_left": 11,
+    "forearm_end_left": 12,
     "bearing_elbow_left": 1,
+    "pin_elbow_left": 1,
     "actuator_wrist_roll_left": 1,
     "wrist_bracket_left": 12,
     "actuator_wrist_pitch_left": 1,
@@ -2598,28 +3028,46 @@
     "finger_thumb_metacarpal_left": 1,
     "finger_thumb_proximal_left": 1,
     "finger_thumb_distal_left": 1,
+    "spool_finger_index_left": 12,
+    "pin_finger_idler_index_a_left": 1,
+    "pin_finger_idler_index_b_left": 1,
+    "spool_finger_middle_left": 12,
+    "pin_finger_idler_middle_a_left": 1,
+    "pin_finger_idler_middle_b_left": 1,
+    "spool_finger_ring_left": 12,
+    "pin_finger_idler_ring_a_left": 1,
+    "pin_finger_idler_ring_b_left": 1,
+    "spool_finger_little_left": 12,
+    "pin_finger_idler_little_a_left": 1,
+    "pin_finger_idler_little_b_left": 1,
+    "palm_back_left": 12,
     "hand_mount_left": 12,
     "hand_mount_front_left": 12,
     "wrist_yaw_pin_left": 1,
     "actuator_shoulder_pitch_right": 1,
     "shoulder_ring_right": 32,
     "shoulder_bracket_right": 12,
+    "shoulder_strap_right": 1,
     "actuator_shoulder_roll_right": 1,
     "link_upper_right": 12,
     "bearing_shoulder_roll_right": 1,
+    "pin_shoulder_roll_right": 1,
     "actuator_shoulder_yaw_right": 1,
     "shoulder_yaw_cup_right": 12,
     "elbow_bracket_right": 12,
+    "elbow_strap_right": 1,
     "actuator_elbow_right": 1,
     "link_forearm_right": 12,
     "forearm_tube_right": 8,
+    "forearm_end_right": 12,
     "bearing_elbow_right": 1,
+    "pin_elbow_right": 1,
     "actuator_wrist_roll_right": 1,
     "wrist_bracket_right": 11,
     "actuator_wrist_pitch_right": 1,
     "wrist_pulley_pitch_right": 1,
     "wrist_belt_pitch_right": 9,
-    "wrist_link_right": 11,
+    "wrist_link_right": 12,
     "actuator_wrist_yaw_right": 1,
     "wrist_pitch_pulley_right": 1,
     "wrist_pitch_pin_right": 1,
@@ -2647,30 +3095,62 @@
     "finger_thumb_metacarpal_right": 1,
     "finger_thumb_proximal_right": 1,
     "finger_thumb_distal_right": 1,
+    "spool_finger_index_right": 12,
+    "pin_finger_idler_index_a_right": 1,
+    "pin_finger_idler_index_b_right": 1,
+    "spool_finger_middle_right": 12,
+    "pin_finger_idler_middle_a_right": 1,
+    "pin_finger_idler_middle_b_right": 1,
+    "spool_finger_ring_right": 12,
+    "pin_finger_idler_ring_a_right": 1,
+    "pin_finger_idler_ring_b_right": 1,
+    "spool_finger_little_right": 12,
+    "pin_finger_idler_little_a_right": 1,
+    "pin_finger_idler_little_b_right": 1,
+    "palm_back_right": 12,
     "hand_mount_right": 12,
     "hand_mount_front_right": 12,
     "wrist_yaw_pin_right": 1,
     "actuator_neck_yaw": 1,
     "neck_bracket": 12,
     "actuator_neck_pitch": 1,
-    "head": 12
+    "head": 12,
+    "horn_neck_pitch": 1
   },
   "coacd_refined": {
     "link_shank_left": 0.02,
     "shank_plate_left": 0.02,
     "foot_left": 0.02,
+    "bushing_ankle_front_left": 0.02,
+    "bushing_ankle_a_left": 0.02,
+    "bushing_ankle_rear_left": 0.02,
+    "bushing_ankle_b_left": 0.02,
     "ankle_crank_a_left": 0.02,
     "ankle_crank_b_left": 0.02,
     "link_shank_right": 0.02,
     "shank_plate_right": 0.02,
     "foot_right": 0.02,
+    "bushing_ankle_front_right": 0.02,
+    "bushing_ankle_b_right": 0.02,
+    "bushing_ankle_rear_right": 0.02,
+    "bushing_ankle_a_right": 0.02,
     "ankle_crank_a_right": 0.02,
     "ankle_crank_b_right": 0.02,
     "waist_bracket": 0.02,
     "waist_frame": 0.02,
+    "bushing_waist_front": 0.02,
+    "bushing_waist_a": 0.02,
+    "bushing_waist_rear": 0.02,
+    "bushing_waist_b": 0.02,
+    "waist_ring_b": 0.02,
     "waist_crank_a": 0.02,
     "waist_crank_b": 0.02,
     "torso": 0.02,
+    "torso_back": 0.02,
+    "electronics_tray": 0.02,
+    "converter_bracket": 0.02,
+    "converter_rail": 0.02,
+    "relay_mount": 0.02,
     "shoulder_ring_left": 0.02,
     "shoulder_ring_right": 0.02
   },
