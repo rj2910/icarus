@@ -293,6 +293,20 @@ def check_kokalos(spec: dict):
     motors = motor_order(spec)
     same_list("kokalos block", names, motors + [j["name"] for j in hand_joints(spec)], ordered=False)
     tx_motors = [c["name"] for c in crank_motors(spec)]
+    rc, out, err = expand("hardware:=mock")
+    urdf = {j.get("name"): j for j in ET.fromstring(out).findall("joint")} if rc == 0 else {}
+    for j in block.findall("joint"):
+        p = {e.get("name"): e.text for e in j.findall("param")}
+        u = urdf.get(j.get("name"))
+        if u is None or "position_min" not in p:
+            continue
+        lim = u.find("limit")
+        check(lim is not None and lim.get("lower") is not None
+              and abs(float(lim.get("lower")) - float(p["position_min"])) < 1e-6
+              and abs(float(lim.get("upper")) - float(p["position_max"])) < 1e-6,
+              f"URDF limits of {j.get('name')} differ from kokalos's position_min/max")
+        check(float(p["position_min"]) <= 0.0 <= float(p["position_max"]),
+              f"{j.get('name')}: mock starts at 0 rad, outside kokalos's range")
     check(all(m in names for m in tx_motors), "kokalos block lacks an RSU crank motor of the spec")
     prov = json.loads(PROVENANCE.read_text()).get("kokalos", {})
     check(len(prov.get("source_commit", "")) == 40, "PROVENANCE.json: no kokalos commit")

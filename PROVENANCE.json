@@ -28,7 +28,7 @@
   "regenerate_in_daedalus": "uv run sim/build_fast.py humanoid_streamlined 8",
   "kokalos": {
     "source_repo": "https://github.com/rj2910/kokalos",
-    "source_commit": "df0184b2d2242da689def64b9b963870187fb50e",
+    "source_commit": "e7a586b86c64153474f1e38dbcd13f13086c2973",
     "path": "urdf/humanoid_streamlined.ros2_control.xml",
     "copied_to": "icarus_description/ros2_control/kokalos/humanoid_streamlined.ros2_control.xml"
   }

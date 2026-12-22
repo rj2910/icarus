@@ -268,23 +268,30 @@ def joints_yaml(spec: dict) -> str:
 
 def cranks_xacro(spec: dict) -> str:
     """The six RSU crank motors as joints, so the motor-space ros2_control joints exist in the URDF
-    (Jazzy refuses ros2_control joints that are not URDF joints). Continuous, because their
-    motor-space limits are not known yet (kokalos has none either); massless links."""
+    (Jazzy refuses ros2_control joints that are not URDF joints). Massless links. Limits are
+    kokalos's position_min/max (theseus's crank limits); continuous if kokalos gives none."""
+    kj = kokalos_joints()
     parts = []
     for c in crank_rows(spec):
+        p = {e.get("name"): e.text for e in kj[c["name"]].findall("param")}
+        if "position_min" in p and "position_max" in p:
+            kind = "revolute"
+            lim = f'lower="{p["position_min"]}" upper="{p["position_max"]}" '
+        else:
+            kind, lim = "continuous", ""
         parts.append(f"""  <link name="{c['name']}_crank"/>
-  <joint name="{c['name']}" type="continuous">
+  <joint name="{c['name']}" type="{kind}">
     <parent link="{c['link']}"/>
     <child link="{c['name']}_crank"/>
     <origin xyz="{' '.join(fmt(v) for v in c['pos'])}" rpy="0 0 0"/>
     <axis xyz="{' '.join(fmt(v) for v in c['axis'])}"/>
-    <limit effort="{fmt(EFFORT_PEAK[c['actuator']])}" velocity="{fmt(VELOCITY[c['actuator']])}"/>
+    <limit {lim}effort="{fmt(EFFORT_PEAK[c['actuator']])}" velocity="{fmt(VELOCITY[c['actuator']])}"/>
   </joint>""")
     body = "\n".join(parts)
     return f"""<?xml version="1.0"?>
 <!-- {HEADER.format(ROBOT)}
-     RSU crank motors (ankle_a/b, waist_a/b) as continuous joints on the links that carry them,
-     at the motor shafts from the spec. They exist so kokalos's motor-space ros2_control joints
+     RSU crank motors (ankle_a/b, waist_a/b) as joints on the links that carry them, at the motor
+     shafts from the spec, with kokalos's motor-space limits (from theseus's crank limits). They exist so kokalos's motor-space ros2_control joints
      are URDF joints. Kinematics only: the rods and the ankle and waist roll/pitch joints are not
      coupled to them here; theseus runs the RSU kinematics. -->
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
