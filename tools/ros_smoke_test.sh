@@ -19,28 +19,42 @@ for hw in mock mujoco real; do
   echo "xacro + check_urdf ok: $hw ($(grep -c '<joint name' /tmp/$hw.urdf) joint tags)"
 done
 
+manager_gone() {  # wait until no controller_manager is on the graph (a previous launch has exited)
+  for i in $(seq 1 30); do
+    # --no-daemon: the ros2 daemon's graph cache can list a node for a while after it exits
+    ros2 node list --no-daemon 2>/dev/null | grep -q '^/controller_manager$' || return 0
+    sleep 1
+  done
+  echo "a controller_manager from an earlier launch is still running"; return 1
+}
+
 bringup() {  # bringup <label> <launch args...>
   local label=$1; shift
   local log=/tmp/launch_$label.log
+  manager_gone
   echo "== $label: ros2 launch icarus_bringup bringup.launch.py $*"
-  ros2 launch icarus_bringup bringup.launch.py "$@" > "$log" 2>&1 &
+  # own process group, so stopping it stops every node it started
+  setsid ros2 launch icarus_bringup bringup.launch.py "$@" > "$log" 2>&1 &
   local pid=$!
+  stop() { kill -INT -- -$pid 2>/dev/null; for i in $(seq 1 15); do kill -0 $pid 2>/dev/null || break; sleep 1; done
+           kill -KILL -- -$pid 2>/dev/null || true; wait $pid 2>/dev/null || true; }
+  fail() { echo "$1"; echo "--- launch log ($log), last 60 lines:"; grep -v '#[0-9]* *Object' "$log" | tail -60; stop; return 1; }
   local up=0
   for i in $(seq 1 60); do
     if ! kill -0 $pid 2>/dev/null || grep -q "process has died" "$log"; then
-      echo "launch failed:"; grep -v '^\[ros2_control_node-2\] #' "$log" | tail -40; return 1
+      echo "launch failed:"; grep -v "#[0-9]* *Object" "$log" | tail -40; stop; return 1
     fi
     if ros2 control list_controllers 2>/dev/null | grep -E "^motor_position_controller .* inactive" >/dev/null; then
       up=1; break
     fi
     sleep 1
   done
-  [ $up = 1 ] || { echo "controllers did not come up"; tail -60 "$log"; kill -INT $pid; return 1; }
+  [ $up = 1 ] || { fail "controllers did not come up"; return 1; }
   ros2 control list_controllers | tee /tmp/controllers_$label.txt
   for c in joint_state_broadcaster motor_trajectory_controller hand_position_controller; do
-    grep -E "^$c .* active" /tmp/controllers_$label.txt > /dev/null || { echo "$c is not active"; kill -INT $pid; return 1; }
+    grep -E "^$c .* active" /tmp/controllers_$label.txt > /dev/null || { fail "$c is not active"; return 1; }
   done
-  python3 - "$SHARE" <<'PY' || { kill -INT $pid; return 1; }
+  python3 - "$SHARE" <<'PY' || { fail "motion check failed"; return 1; }
 import sys, time, yaml, rclpy
 from sensor_msgs.msg import JointState
 from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
@@ -81,7 +95,9 @@ while time.time() < end:
 assert max(err.values()) < 2e-3, f"did not reach the goal: errors {err}"
 print("motor_trajectory_controller moved ankle_a_left by 0.2 rad and knee_left to 0.5 rad")
 PY
-  kill -INT $pid; sleep 3; kill $pid 2>/dev/null || true; wait $pid 2>/dev/null || true
+  [ $? = 0 ] || { fail "motion check failed"; return 1; }
+  stop
+  manager_gone
   echo "== $label passed"
 }
 

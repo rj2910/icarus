@@ -95,7 +95,8 @@ are the same in both modes, so the same controllers (and theseus) can't tell the
   torque). kokalos holds kp and kd as hardware parameters (start-up kp 20, kd 1) and ramps them in when
   it enables. **Servos** (Feetech) take `position`.
 - **Crank joints:** `urdf/humanoid_streamlined_cranks.xacro` (generated) adds the six crank motors as
-  continuous joints on the shank and torso links, at the motor shafts from the spec. Jazzy refuses
+  revolute joints on the shank and torso links, at the motor shafts from the spec, with kokalos's
+  motor-space limits (theseus's crank limits). Jazzy refuses
   ros2_control joints that aren't URDF joints. The generated URDF itself is not touched.
 - **Joint table:** `config/joints.yaml` lists the joints, the motor order and kokalos's proposed bus and
   id for every motor.
@@ -133,7 +134,6 @@ history of these files before the split was copied from Daedalus with `git filte
 - `mujoco` mode is joint space while `mock` and `real` are motor space, so a controller written for one
   doesn't run on the other. theseus does the RSU mapping. The `mujoco` plugin is talos's and has not been
   run here.
-- The crank joints have no limits (continuous), because their motor-space limits aren't known yet.
 
 ## Licence
 

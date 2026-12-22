@@ -519,6 +519,8 @@
           <param name="id">5</param>
           <param name="kp">20</param>
           <param name="kd">1.0</param>
+          <param name="position_min">-0.9725</param>
+          <param name="position_max">1.1345</param>
         </joint>
         <joint name="ankle_b_left">
           <command_interface name="position" />
@@ -533,6 +535,8 @@
           <param name="id">6</param>
           <param name="kp">20</param>
           <param name="kd">1.0</param>
+          <param name="position_min">-0.978</param>
+          <param name="position_max">1.1156</param>
         </joint>
         <joint name="hip_pitch_right">
           <command_interface name="position" />
@@ -611,6 +615,8 @@
           <param name="id">5</param>
           <param name="kp">20</param>
           <param name="kd">1.0</param>
+          <param name="position_min">-0.9725</param>
+          <param name="position_max">1.1345</param>
         </joint>
         <joint name="ankle_b_right">
           <command_interface name="position" />
@@ -625,6 +631,8 @@
           <param name="id">6</param>
           <param name="kp">20</param>
           <param name="kd">1.0</param>
+          <param name="position_min">-0.978</param>
+          <param name="position_max">1.1156</param>
         </joint>
         <joint name="waist_yaw">
           <command_interface name="position" />
@@ -655,6 +663,8 @@
           <param name="id">2</param>
           <param name="kp">20</param>
           <param name="kd">1.0</param>
+          <param name="position_min">-0.9358</param>
+          <param name="position_max">0.9418</param>
         </joint>
         <joint name="waist_b">
           <command_interface name="position" />
@@ -669,6 +679,8 @@
           <param name="id">3</param>
           <param name="kp">20</param>
           <param name="kd">1.0</param>
+          <param name="position_min">-0.9358</param>
+          <param name="position_max">0.9418</param>
         </joint>
         <joint name="shoulder_pitch_left">
           <command_interface name="position" />
