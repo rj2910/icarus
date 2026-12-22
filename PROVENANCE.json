@@ -1,0 +1,29 @@
+{
+  "source_repo": "https://github.com/rj2910/Daedalus",
+  "source_commit": "60ce1dc8ae56453ad6a06b0e49211df936e4333e",
+  "source_commit_date": "2026-12-21T23:03:44-05:00",
+  "last_commit_touching_models": {
+    "sha": "e9f66e2f615c63f74cba28ada239207ad7ebbd0b",
+    "date": "2026-12-19",
+    "subject": "Publish the streamlined humanoid's assembly guide"
+  },
+  "imported_on": "2026-12-21",
+  "paths": {
+    "icarus_description/urdf/humanoid_streamlined.urdf": "sim/humanoid_streamlined/humanoid_streamlined.urdf",
+    "icarus_description/mujoco/humanoid_streamlined.xml": "sim/humanoid_streamlined/humanoid_streamlined.xml",
+    "icarus_description/mujoco/scene.xml": "sim/humanoid_streamlined/scene.xml",
+    "icarus_description/mujoco/checks.json": "sim/humanoid_streamlined/checks.json",
+    "icarus_description/mujoco/build_report.json": "sim/humanoid_streamlined/build_report.json",
+    "icarus_description/spec/humanoid_streamlined.robot.json": "spec/examples/humanoid_streamlined.robot.json",
+    "icarus_description/meshes/": "sim/humanoid_streamlined/meshes/"
+  },
+  "mesh_files": 1250,
+  "rewrites": [
+    "URDF filename=\"meshes/ -> filename=\"package://icarus_description/meshes/",
+    "MJCF meshdir=\"meshes\" -> meshdir=\"../meshes\""
+  ],
+  "spec_total_mass_kg": 46.5,
+  "model_mass_kg": 40.3443,
+  "model_built_against_spec_mass_kg": 46.4,
+  "regenerate_in_daedalus": "uv run sim/build_fast.py humanoid_streamlined 8"
+}
