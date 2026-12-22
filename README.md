@@ -20,7 +20,7 @@ Part of the Daedalus repo family. The map is [rj2910/ariadne](https://github.com
 
 | | |
 |---|---|
-| Height, mass | 1320 mm; 46.5 kg estimated in the spec (48.4 kg with every allowance). The model's links sum to 40.34 kg (modelled parts, no fasteners or wiring). |
+| Height, mass | 1320 mm; 45.3 kg estimated in the spec: 41.18 kg of drawn parts (what the model's links sum to), +10 % for fasteners, bearings and wiring, +0.5 kg for covers |
 | Joints | 31 motorised body joints, plus 12 driven finger joints and 18 coupled ones: 61 revolute joints in the model |
 | Motors | 23 MyActuator on CAN at 1 Mbit/s and 48 V (RSU ankles and waist: two motors drive each roll/pitch pair); 8 Feetech STS3250 at 12 V (wrists, neck); 12 Feetech STS3032 at 6 V (fingers) |
 
@@ -36,7 +36,7 @@ icarus_description/                 ROS 2 package (ament_cmake)
   mujoco/humanoid_streamlined.xml         generated MJCF (MuJoCo 4.2), scene.xml, checks.json, build_report.json
   mujoco/humanoid_streamlined_ros2_control.xml   generated: the MJCF + IMU site/sensors + <joint>_motor torque motors
   mujoco/scene_ros2_control.xml, scene_gantry.xml generated: floor scene; robot hung from a weld at 0.9 m
-  meshes/                                 1250 STL files (visual and collision)
+  meshes/                                 2143 STL files (visual and collision)
   spec/humanoid_streamlined.robot.json    the robot spec: the source of truth for joint names and order
   config/joints.yaml                      generated joint table: limits, effort, actuator, bus, RSU transmission
   launch/display.launch.py                RViz with joint sliders
@@ -105,8 +105,9 @@ are the same in both modes, so the same controllers (and theseus) can't tell the
 - **Sim gains:** `config/humanoid_streamlined_gains.yaml` holds joint-space sim gains for `mujoco`. Of the
   sim gains on CAN-motor joints, 19 exceed the MyActuator MIT range (kp ≤ 500, kd ≤ 5), so they can't be
   sent to a motor as they are: a bench item for iapyx.
-- **Hands:** off on `mock` unless you pass `with_hands:=true`, because the finger drive isn't designed
-  yet. kokalos's block always includes them.
+- **Hands:** off on `mock` unless you pass `with_hands:=true`. The finger drive is now drawn in the CAD
+  for four fingers, but the generated model still has no finger motors. kokalos's block always includes
+  them.
 
 **First power-on:** hang the robot from a hoist rated for at least 60 kg (in sim: `gantry:=true`), and
 start with torque off.
@@ -127,9 +128,8 @@ history of these files before the split was copied from Daedalus with `git filte
 
 ## Known gaps
 
-- The model was built when the spec said 46.4 kg. The spec now says 46.5 kg (the assembly-guide CAD is
-  46.5 to 47 kg), so rebuild once that CAD is final.
-- Finger joints have effort 0 in the generated URDF, and there are no finger motors in the MJCF.
+- Finger joints have effort 0 in the generated URDF, and there are no finger motors in the MJCF, though the
+  four-finger drive is now drawn in the CAD.
 - The sim gains come from the MJCF's position actuators, and 19 exceed the MIT range. iapyx will own real gains.
 - `mujoco` mode is joint space while `mock` and `real` are motor space, so a controller written for one
   doesn't run on the other. theseus does the RSU mapping. The `mujoco` plugin is talos's and has not been

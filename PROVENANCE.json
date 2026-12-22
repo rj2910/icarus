@@ -1,13 +1,19 @@
 {
-  "source_repo": "https://github.com/rj2910/Daedalus",
-  "source_commit": "60ce1dc8ae56453ad6a06b0e49211df936e4333e",
-  "source_commit_date": "2026-12-21T23:03:44-05:00",
-  "last_commit_touching_models": {
-    "sha": "e9f66e2f615c63f74cba28ada239207ad7ebbd0b",
-    "date": "2026-12-19",
-    "subject": "Publish the streamlined humanoid's assembly guide"
+  "kokalos": {
+    "source_repo": "https://github.com/rj2910/kokalos",
+    "source_commit": "f5180d7133f3282b96d9cb5b5f5215796f6f2b50",
+    "path": "urdf/humanoid_streamlined.ros2_control.xml",
+    "copied_to": "icarus_description/ros2_control/kokalos/humanoid_streamlined.ros2_control.xml"
   },
-  "imported_on": "2026-12-21",
+  "source_repo": "https://github.com/rj2910/Daedalus",
+  "source_commit": "f5e5b5f1420f061a8e6542ff6821ee4ef6a6c231",
+  "source_commit_date": "2026-12-22T11:46:38-05:00",
+  "last_commit_touching_models": {
+    "sha": "f5e5b5f1420f061a8e6542ff6821ee4ef6a6c231",
+    "date": "2026-12-22",
+    "subject": "Motor peaks from MyActuator's parameter sheets; all six robots rebuilt (#33)"
+  },
+  "imported_on": "2026-12-22",
   "paths": {
     "icarus_description/urdf/humanoid_streamlined.urdf": "sim/humanoid_streamlined/humanoid_streamlined.urdf",
     "icarus_description/mujoco/humanoid_streamlined.xml": "sim/humanoid_streamlined/humanoid_streamlined.xml",
@@ -17,19 +23,13 @@
     "icarus_description/spec/humanoid_streamlined.robot.json": "spec/examples/humanoid_streamlined.robot.json",
     "icarus_description/meshes/": "sim/humanoid_streamlined/meshes/"
   },
-  "mesh_files": 1250,
+  "mesh_files": 2143,
   "rewrites": [
     "URDF filename=\"meshes/ -> filename=\"package://icarus_description/meshes/",
     "MJCF meshdir=\"meshes\" -> meshdir=\"../meshes\""
   ],
-  "spec_total_mass_kg": 46.5,
-  "model_mass_kg": 40.3443,
-  "model_built_against_spec_mass_kg": 46.4,
-  "regenerate_in_daedalus": "uv run sim/build_fast.py humanoid_streamlined 8",
-  "kokalos": {
-    "source_repo": "https://github.com/rj2910/kokalos",
-    "source_commit": "f5180d7133f3282b96d9cb5b5f5215796f6f2b50",
-    "path": "urdf/humanoid_streamlined.ros2_control.xml",
-    "copied_to": "icarus_description/ros2_control/kokalos/humanoid_streamlined.ros2_control.xml"
-  }
+  "spec_total_mass_kg": 45.3,
+  "model_mass_kg": 41.1804,
+  "model_built_against_spec_mass_kg": 45.3,
+  "regenerate_in_daedalus": "uv run sim/build_fast.py humanoid_streamlined 8"
 }

@@ -1133,7 +1133,7 @@
         </hardware>
         <joint name="hip_pitch_left">
           <command_interface name="position"><param name="min">-1.91986</param><param name="max">0.698132</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-200</param><param name="max">200</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-170</param><param name="max">170</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1142,7 +1142,7 @@
         </joint>
         <joint name="hip_roll_left">
           <command_interface name="position"><param name="min">-0.349066</param><param name="max">0.785398</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-142</param><param name="max">142</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-157</param><param name="max">157</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1151,7 +1151,7 @@
         </joint>
         <joint name="hip_yaw_left">
           <command_interface name="position"><param name="min">-0.785398</param><param name="max">0.785398</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-105</param><param name="max">105</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-120</param><param name="max">120</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1160,7 +1160,7 @@
         </joint>
         <joint name="knee_left">
           <command_interface name="position"><param name="min">0</param><param name="max">2.61799</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-200</param><param name="max">200</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-170</param><param name="max">170</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1169,7 +1169,7 @@
         </joint>
         <joint name="ankle_pitch_left">
           <command_interface name="position"><param name="min">-0.698132</param><param name="max">0.698132</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-160.335</param><param name="max">160.335</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-183.24</param><param name="max">183.24</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1178,7 +1178,7 @@
         </joint>
         <joint name="ankle_roll_left">
           <command_interface name="position"><param name="min">-0.349066</param><param name="max">0.349066</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-173.06</param><param name="max">173.06</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-197.783</param><param name="max">197.783</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1187,7 +1187,7 @@
         </joint>
         <joint name="hip_pitch_right">
           <command_interface name="position"><param name="min">-1.91986</param><param name="max">0.698132</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-200</param><param name="max">200</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-170</param><param name="max">170</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1196,7 +1196,7 @@
         </joint>
         <joint name="hip_roll_right">
           <command_interface name="position"><param name="min">-0.785398</param><param name="max">0.349066</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-142</param><param name="max">142</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-157</param><param name="max">157</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1205,7 +1205,7 @@
         </joint>
         <joint name="hip_yaw_right">
           <command_interface name="position"><param name="min">-0.785398</param><param name="max">0.785398</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-105</param><param name="max">105</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-120</param><param name="max">120</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1214,7 +1214,7 @@
         </joint>
         <joint name="knee_right">
           <command_interface name="position"><param name="min">0</param><param name="max">2.61799</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-200</param><param name="max">200</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-170</param><param name="max">170</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1223,7 +1223,7 @@
         </joint>
         <joint name="ankle_pitch_right">
           <command_interface name="position"><param name="min">-0.698132</param><param name="max">0.698132</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-160.335</param><param name="max">160.335</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-183.24</param><param name="max">183.24</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1232,7 +1232,7 @@
         </joint>
         <joint name="ankle_roll_right">
           <command_interface name="position"><param name="min">-0.349066</param><param name="max">0.349066</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-173.06</param><param name="max">173.06</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-197.783</param><param name="max">197.783</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1250,7 +1250,7 @@
         </joint>
         <joint name="waist_roll">
           <command_interface name="position"><param name="min">-0.523599</param><param name="max">0.523599</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-148.195</param><param name="max">148.195</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-169.366</param><param name="max">169.366</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1259,7 +1259,7 @@
         </joint>
         <joint name="waist_pitch">
           <command_interface name="position"><param name="min">-0.523599</param><param name="max">0.698132</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-108.47</param><param name="max">108.47</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-123.966</param><param name="max">123.966</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1277,7 +1277,7 @@
         </joint>
         <joint name="shoulder_yaw_left">
           <command_interface name="position"><param name="min">-1.5708</param><param name="max">1.5708</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-34</param><param name="max">34</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-30</param><param name="max">30</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1286,7 +1286,7 @@
         </joint>
         <joint name="elbow_left">
           <command_interface name="position"><param name="min">-2.0944</param><param name="max">0</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-34</param><param name="max">34</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-30</param><param name="max">30</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1340,7 +1340,7 @@
         </joint>
         <joint name="shoulder_yaw_right">
           <command_interface name="position"><param name="min">-1.5708</param><param name="max">1.5708</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-34</param><param name="max">34</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-30</param><param name="max">30</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>
@@ -1349,7 +1349,7 @@
         </joint>
         <joint name="elbow_right">
           <command_interface name="position"><param name="min">-2.0944</param><param name="max">0</param></command_interface>
-          <command_interface name="feedforward"><param name="min">-34</param><param name="max">34</param></command_interface>
+          <command_interface name="feedforward"><param name="min">-30</param><param name="max">30</param></command_interface>
           <command_interface name="proportional"/>
           <command_interface name="derivative"/>
           <state_interface name="position"/>

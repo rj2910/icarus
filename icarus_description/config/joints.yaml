@@ -156,7 +156,7 @@ joints:
     group: body
     lower: -1.919862
     upper: 0.698132
-    effort: 200.0
+    effort: 170.0
     velocity: 7.74926
     actuator: myactuator-x10-200
     bus: can
@@ -164,7 +164,7 @@ joints:
     group: body
     lower: -0.349066
     upper: 0.785398
-    effort: 142.0
+    effort: 157.0
     velocity: 2.61799
     actuator: myactuator-rh-25
     bus: can
@@ -172,7 +172,7 @@ joints:
     group: body
     lower: -0.785398
     upper: 0.785398
-    effort: 105.0
+    effort: 120.0
     velocity: 13.2994
     actuator: myactuator-x8-120
     bus: can
@@ -180,7 +180,7 @@ joints:
     group: body
     lower: 0.0
     upper: 2.617994
-    effort: 200.0
+    effort: 170.0
     velocity: 7.74926
     actuator: myactuator-x10-200
     bus: can
@@ -188,7 +188,7 @@ joints:
     group: body
     lower: -0.698132
     upper: 0.698132
-    effort: 160.335
+    effort: 183.24
     velocity: 8.94978
     actuator: myactuator-x8-120
     bus: can
@@ -201,7 +201,7 @@ joints:
     group: body
     lower: -0.349066
     upper: 0.349066
-    effort: 173.06
+    effort: 197.783
     velocity: 9.24807
     actuator: myactuator-x8-120
     bus: can
@@ -214,7 +214,7 @@ joints:
     group: body
     lower: -1.919862
     upper: 0.698132
-    effort: 200.0
+    effort: 170.0
     velocity: 7.74926
     actuator: myactuator-x10-200
     bus: can
@@ -222,7 +222,7 @@ joints:
     group: body
     lower: -0.785398
     upper: 0.349066
-    effort: 142.0
+    effort: 157.0
     velocity: 2.61799
     actuator: myactuator-rh-25
     bus: can
@@ -230,7 +230,7 @@ joints:
     group: body
     lower: -0.785398
     upper: 0.785398
-    effort: 105.0
+    effort: 120.0
     velocity: 13.2994
     actuator: myactuator-x8-120
     bus: can
@@ -238,7 +238,7 @@ joints:
     group: body
     lower: 0.0
     upper: 2.617994
-    effort: 200.0
+    effort: 170.0
     velocity: 7.74926
     actuator: myactuator-x10-200
     bus: can
@@ -246,7 +246,7 @@ joints:
     group: body
     lower: -0.698132
     upper: 0.698132
-    effort: 160.335
+    effort: 183.24
     velocity: 8.94978
     actuator: myactuator-x8-120
     bus: can
@@ -259,7 +259,7 @@ joints:
     group: body
     lower: -0.349066
     upper: 0.349066
-    effort: 173.06
+    effort: 197.783
     velocity: 9.24807
     actuator: myactuator-x8-120
     bus: can
@@ -280,7 +280,7 @@ joints:
     group: body
     lower: -0.523599
     upper: 0.523599
-    effort: 148.195
+    effort: 169.366
     velocity: 11.1076
     actuator: myactuator-x8-120
     bus: can
@@ -293,7 +293,7 @@ joints:
     group: body
     lower: -0.523599
     upper: 0.698132
-    effort: 108.47
+    effort: 123.966
     velocity: 14.4087
     actuator: myactuator-x8-120
     bus: can
@@ -314,7 +314,7 @@ joints:
     group: body
     lower: -1.570796
     upper: 1.570796
-    effort: 34.0
+    effort: 30.0
     velocity: 8.69174
     actuator: myactuator-x4-36-l
     bus: can
@@ -322,7 +322,7 @@ joints:
     group: body
     lower: -2.094395
     upper: 0.0
-    effort: 34.0
+    effort: 30.0
     velocity: 8.69174
     actuator: myactuator-x4-36-l
     bus: can
@@ -370,7 +370,7 @@ joints:
     group: body
     lower: -1.570796
     upper: 1.570796
-    effort: 34.0
+    effort: 30.0
     velocity: 8.69174
     actuator: myactuator-x4-36-l
     bus: can
@@ -378,7 +378,7 @@ joints:
     group: body
     lower: -2.094395
     upper: 0.0
-    effort: 34.0
+    effort: 30.0
     velocity: 8.69174
     actuator: myactuator-x4-36-l
     bus: can

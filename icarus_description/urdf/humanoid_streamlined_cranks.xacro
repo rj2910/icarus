@@ -11,7 +11,7 @@
     <child link="ankle_a_left_crank"/>
     <origin xyz="0 0 -0.121" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
-    <limit lower="-0.9725" upper="1.1345" effort="105" velocity="13.2994"/>
+    <limit lower="-0.9725" upper="1.1345" effort="120" velocity="13.2994"/>
   </joint>
   <link name="ankle_b_left_crank"/>
   <joint name="ankle_b_left" type="revolute">
@@ -19,7 +19,7 @@
     <child link="ankle_b_left_crank"/>
     <origin xyz="0 0 -0.218" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
-    <limit lower="-0.978" upper="1.1156" effort="105" velocity="13.2994"/>
+    <limit lower="-0.978" upper="1.1156" effort="120" velocity="13.2994"/>
   </joint>
   <link name="ankle_a_right_crank"/>
   <joint name="ankle_a_right" type="revolute">
@@ -27,7 +27,7 @@
     <child link="ankle_a_right_crank"/>
     <origin xyz="0 0 -0.121" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
-    <limit lower="-0.9725" upper="1.1345" effort="105" velocity="13.2994"/>
+    <limit lower="-0.9725" upper="1.1345" effort="120" velocity="13.2994"/>
   </joint>
   <link name="ankle_b_right_crank"/>
   <joint name="ankle_b_right" type="revolute">
@@ -35,7 +35,7 @@
     <child link="ankle_b_right_crank"/>
     <origin xyz="0 0 -0.218" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
-    <limit lower="-0.978" upper="1.1156" effort="105" velocity="13.2994"/>
+    <limit lower="-0.978" upper="1.1156" effort="120" velocity="13.2994"/>
   </joint>
   <link name="waist_a_crank"/>
   <joint name="waist_a" type="revolute">
@@ -43,7 +43,7 @@
     <child link="waist_a_crank"/>
     <origin xyz="0.018 0.039 0.0688" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
-    <limit lower="-0.9358" upper="0.9418" effort="105" velocity="13.2994"/>
+    <limit lower="-0.9358" upper="0.9418" effort="120" velocity="13.2994"/>
   </joint>
   <link name="waist_b_crank"/>
   <joint name="waist_b" type="revolute">
@@ -51,6 +51,6 @@
     <child link="waist_b_crank"/>
     <origin xyz="0.018 -0.039 0.0688" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
-    <limit lower="-0.9358" upper="0.9418" effort="105" velocity="13.2994"/>
+    <limit lower="-0.9358" upper="0.9418" effort="120" velocity="13.2994"/>
   </joint>
 </robot>

@@ -100,6 +100,9 @@ def main() -> None:
         "model_built_against_spec_mass_kg": report["mass"].get("spec_estimate_total_kg"),
         "regenerate_in_daedalus": f"uv run sim/build_fast.py {ROBOT} 8",
     }
+    # keep sections other tools own (e.g. "kokalos" from sync_from_kokalos.py)
+    if PROVENANCE.exists():
+        prov = {**{k: v for k, v in json.loads(PROVENANCE.read_text()).items() if k not in prov}, **prov}
     PROVENANCE.write_text(json.dumps(prov, indent=2) + "\n")
     print(f"Imported {len(SRC)} files and {n} meshes from Daedalus {commit[:10]}.")
 
