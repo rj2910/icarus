@@ -2,7 +2,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>icarus_description</name>
-  <version>0.1.0</version>
+  <version>0.3.0</version>
   <description>
     humanoid_streamlined robot description: URDF, MuJoCo models (plain, ros2_control and gantry
     scenes), meshes, the robot spec and the ros2_control xacro. The URDF, MJCF and meshes are

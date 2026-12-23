@@ -200,6 +200,12 @@
     <mesh name="shank_plate_left_c0" file="shank_plate_left_c0.stl"/>
     <mesh name="shank_plate_left_c1" file="shank_plate_left_c1.stl"/>
     <mesh name="shank_plate_left_c2" file="shank_plate_left_c2.stl"/>
+    <mesh name="cover_shank_left" file="cover_shank_left.stl"/>
+    <mesh name="cover_shank_left_c0" file="cover_shank_left_c0.stl"/>
+    <mesh name="cover_shank_left_c1" file="cover_shank_left_c1.stl"/>
+    <mesh name="cover_shank_left_c2" file="cover_shank_left_c2.stl"/>
+    <mesh name="cover_shank_left_c3" file="cover_shank_left_c3.stl"/>
+    <mesh name="cover_shank_left_c4" file="cover_shank_left_c4.stl"/>
     <mesh name="actuator_ankle_a_left" file="actuator_ankle_a_left.stl"/>
     <mesh name="actuator_ankle_a_left_hull" file="actuator_ankle_a_left_hull.stl"/>
     <mesh name="actuator_ankle_b_left" file="actuator_ankle_b_left.stl"/>
@@ -602,6 +608,12 @@
     <mesh name="shank_plate_right_c0" file="shank_plate_right_c0.stl"/>
     <mesh name="shank_plate_right_c1" file="shank_plate_right_c1.stl"/>
     <mesh name="shank_plate_right_c2" file="shank_plate_right_c2.stl"/>
+    <mesh name="cover_shank_right" file="cover_shank_right.stl"/>
+    <mesh name="cover_shank_right_c0" file="cover_shank_right_c0.stl"/>
+    <mesh name="cover_shank_right_c1" file="cover_shank_right_c1.stl"/>
+    <mesh name="cover_shank_right_c2" file="cover_shank_right_c2.stl"/>
+    <mesh name="cover_shank_right_c3" file="cover_shank_right_c3.stl"/>
+    <mesh name="cover_shank_right_c4" file="cover_shank_right_c4.stl"/>
     <mesh name="actuator_ankle_a_right" file="actuator_ankle_a_right.stl"/>
     <mesh name="actuator_ankle_a_right_hull" file="actuator_ankle_a_right_hull.stl"/>
     <mesh name="actuator_ankle_b_right" file="actuator_ankle_b_right.stl"/>
@@ -1291,6 +1303,27 @@
     <mesh name="electronics_tray_c29" file="electronics_tray_c29.stl"/>
     <mesh name="electronics_tray_c30" file="electronics_tray_c30.stl"/>
     <mesh name="electronics_tray_c31" file="electronics_tray_c31.stl"/>
+    <mesh name="board_spacers" file="board_spacers.stl"/>
+    <mesh name="board_spacers_c0" file="board_spacers_c0.stl"/>
+    <mesh name="board_spacers_c1" file="board_spacers_c1.stl"/>
+    <mesh name="board_spacers_c2" file="board_spacers_c2.stl"/>
+    <mesh name="board_spacers_c3" file="board_spacers_c3.stl"/>
+    <mesh name="board_spacers_c4" file="board_spacers_c4.stl"/>
+    <mesh name="board_spacers_c5" file="board_spacers_c5.stl"/>
+    <mesh name="board_spacers_c6" file="board_spacers_c6.stl"/>
+    <mesh name="board_spacers_c7" file="board_spacers_c7.stl"/>
+    <mesh name="battery_strap_rear" file="battery_strap_rear.stl"/>
+    <mesh name="battery_strap_rear_c0" file="battery_strap_rear_c0.stl"/>
+    <mesh name="battery_strap_rear_c1" file="battery_strap_rear_c1.stl"/>
+    <mesh name="battery_strap_rear_c2" file="battery_strap_rear_c2.stl"/>
+    <mesh name="battery_strap_rear_c3" file="battery_strap_rear_c3.stl"/>
+    <mesh name="battery_strap_rear_c4" file="battery_strap_rear_c4.stl"/>
+    <mesh name="battery_strap_front" file="battery_strap_front.stl"/>
+    <mesh name="battery_strap_front_c0" file="battery_strap_front_c0.stl"/>
+    <mesh name="battery_strap_front_c1" file="battery_strap_front_c1.stl"/>
+    <mesh name="battery_strap_front_c2" file="battery_strap_front_c2.stl"/>
+    <mesh name="battery_strap_front_c3" file="battery_strap_front_c3.stl"/>
+    <mesh name="battery_strap_front_c4" file="battery_strap_front_c4.stl"/>
     <mesh name="battery" file="battery.stl"/>
     <mesh name="battery_hull" file="battery_hull.stl"/>
     <mesh name="driver_board" file="driver_board.stl"/>
@@ -2320,10 +2353,11 @@
             <geom name="pin_knee_left" class="collision" mesh="pin_knee_left_hull"/>
             <body name="link_shank_left" pos="0 0 -0.162">
               <joint name="knee_left" type="hinge" axis="0 1 0" range="0 2.61799" armature="0.04539" damping="1.09688" actuatorfrcrange="-170 170"/>
-              <inertial pos="0.00468717 0.000488213 -0.16398" mass="3.7273" fullinertia="0.0186855 0.01942 0.00528249 2.48423e-05 -0.000317885 -0.00047756"/>
+              <inertial pos="0.00554203 0.000482761 -0.163925" mass="3.7694" fullinertia="0.0188769 0.0198322 0.00555181 2.63979e-05 -0.000333579 -0.00047746"/>
               <geom name="link_shank_left_visual" class="visual" mesh="link_shank_left"/>
               <geom name="bearing_knee_left_visual" class="visual" mesh="bearing_knee_left"/>
               <geom name="shank_plate_left_visual" class="visual" mesh="shank_plate_left"/>
+              <geom name="cover_shank_left_visual" class="visual" mesh="cover_shank_left"/>
               <geom name="actuator_ankle_a_left_visual" class="visual" mesh="actuator_ankle_a_left"/>
               <geom name="actuator_ankle_b_left_visual" class="visual" mesh="actuator_ankle_b_left"/>
               <geom name="bushing_ankle_a_left_visual" class="visual" mesh="bushing_ankle_a_left"/>
@@ -2368,6 +2402,11 @@
               <geom name="shank_plate_left_c0" class="collision" mesh="shank_plate_left_c0"/>
               <geom name="shank_plate_left_c1" class="collision" mesh="shank_plate_left_c1"/>
               <geom name="shank_plate_left_c2" class="collision" mesh="shank_plate_left_c2"/>
+              <geom name="cover_shank_left_c0" class="collision" mesh="cover_shank_left_c0"/>
+              <geom name="cover_shank_left_c1" class="collision" mesh="cover_shank_left_c1"/>
+              <geom name="cover_shank_left_c2" class="collision" mesh="cover_shank_left_c2"/>
+              <geom name="cover_shank_left_c3" class="collision" mesh="cover_shank_left_c3"/>
+              <geom name="cover_shank_left_c4" class="collision" mesh="cover_shank_left_c4"/>
               <geom name="actuator_ankle_a_left" class="collision" mesh="actuator_ankle_a_left_hull"/>
               <geom name="actuator_ankle_b_left" class="collision" mesh="actuator_ankle_b_left_hull"/>
               <geom name="bushing_ankle_a_left_c0" class="collision" mesh="bushing_ankle_a_left_c0"/>
@@ -2746,10 +2785,11 @@
             <geom name="pin_knee_right" class="collision" mesh="pin_knee_right_hull"/>
             <body name="link_shank_right" pos="0 0 -0.162">
               <joint name="knee_right" type="hinge" axis="0 1 0" range="0 2.61799" armature="0.04539" damping="1.09688" actuatorfrcrange="-170 170"/>
-              <inertial pos="0.00468717 -0.000488214 -0.16398" mass="3.7273" fullinertia="0.0186855 0.01942 0.00528249 -2.48422e-05 -0.000317885 0.00047756"/>
+              <inertial pos="0.00554203 -0.000482761 -0.163925" mass="3.7694" fullinertia="0.0188769 0.0198322 0.00555181 -2.63978e-05 -0.000333579 0.00047746"/>
               <geom name="link_shank_right_visual" class="visual" mesh="link_shank_right"/>
               <geom name="bearing_knee_right_visual" class="visual" mesh="bearing_knee_right"/>
               <geom name="shank_plate_right_visual" class="visual" mesh="shank_plate_right"/>
+              <geom name="cover_shank_right_visual" class="visual" mesh="cover_shank_right"/>
               <geom name="actuator_ankle_a_right_visual" class="visual" mesh="actuator_ankle_a_right"/>
               <geom name="actuator_ankle_b_right_visual" class="visual" mesh="actuator_ankle_b_right"/>
               <geom name="bushing_ankle_b_right_visual" class="visual" mesh="bushing_ankle_b_right"/>
@@ -2794,6 +2834,11 @@
               <geom name="shank_plate_right_c0" class="collision" mesh="shank_plate_right_c0"/>
               <geom name="shank_plate_right_c1" class="collision" mesh="shank_plate_right_c1"/>
               <geom name="shank_plate_right_c2" class="collision" mesh="shank_plate_right_c2"/>
+              <geom name="cover_shank_right_c0" class="collision" mesh="cover_shank_right_c0"/>
+              <geom name="cover_shank_right_c1" class="collision" mesh="cover_shank_right_c1"/>
+              <geom name="cover_shank_right_c2" class="collision" mesh="cover_shank_right_c2"/>
+              <geom name="cover_shank_right_c3" class="collision" mesh="cover_shank_right_c3"/>
+              <geom name="cover_shank_right_c4" class="collision" mesh="cover_shank_right_c4"/>
               <geom name="actuator_ankle_a_right" class="collision" mesh="actuator_ankle_a_right_hull"/>
               <geom name="actuator_ankle_b_right" class="collision" mesh="actuator_ankle_b_right_hull"/>
               <geom name="bushing_ankle_b_right_c0" class="collision" mesh="bushing_ankle_b_right_c0"/>
@@ -3205,7 +3250,7 @@
           <geom name="pin_waist_b" class="collision" mesh="pin_waist_b_hull"/>
           <body name="waist_frame" pos="0 0 0">
             <joint name="waist_pitch" type="hinge" axis="0 1 0" range="-0.523599 0.698132" armature="0.024143" damping="0.430177" actuatorfrcrange="-123.966 123.966"/>
-            <inertial pos="0.00852774 -0.000430759 0.138289" mass="8.0795" fullinertia="0.072549 0.056006 0.0339491 -0.000100726 0.00348446 -0.000147804"/>
+            <inertial pos="0.00850397 -0.000429491 0.138119" mass="8.1025" fullinertia="0.0725944 0.0559947 0.0340453 -0.00010064 0.00347262 -0.000147511"/>
             <geom name="waist_frame_visual" class="visual" mesh="waist_frame"/>
             <geom name="bushing_waist_a_visual" class="visual" mesh="bushing_waist_a"/>
             <geom name="bushing_waist_b_visual" class="visual" mesh="bushing_waist_b"/>
@@ -3219,6 +3264,9 @@
             <geom name="torso_visual" class="visual" mesh="torso"/>
             <geom name="torso_back_visual" class="visual" mesh="torso_back"/>
             <geom name="electronics_tray_visual" class="visual" mesh="electronics_tray"/>
+            <geom name="board_spacers_visual" class="visual" mesh="board_spacers"/>
+            <geom name="battery_strap_rear_visual" class="visual" mesh="battery_strap_rear"/>
+            <geom name="battery_strap_front_visual" class="visual" mesh="battery_strap_front"/>
             <geom name="battery_visual" class="visual" mesh="battery"/>
             <geom name="driver_board_visual" class="visual" mesh="driver_board"/>
             <geom name="compute_visual" class="visual" mesh="compute"/>
@@ -3510,6 +3558,24 @@
             <geom name="electronics_tray_c29" class="collision" mesh="electronics_tray_c29"/>
             <geom name="electronics_tray_c30" class="collision" mesh="electronics_tray_c30"/>
             <geom name="electronics_tray_c31" class="collision" mesh="electronics_tray_c31"/>
+            <geom name="board_spacers_c0" class="collision" mesh="board_spacers_c0"/>
+            <geom name="board_spacers_c1" class="collision" mesh="board_spacers_c1"/>
+            <geom name="board_spacers_c2" class="collision" mesh="board_spacers_c2"/>
+            <geom name="board_spacers_c3" class="collision" mesh="board_spacers_c3"/>
+            <geom name="board_spacers_c4" class="collision" mesh="board_spacers_c4"/>
+            <geom name="board_spacers_c5" class="collision" mesh="board_spacers_c5"/>
+            <geom name="board_spacers_c6" class="collision" mesh="board_spacers_c6"/>
+            <geom name="board_spacers_c7" class="collision" mesh="board_spacers_c7"/>
+            <geom name="battery_strap_rear_c0" class="collision" mesh="battery_strap_rear_c0"/>
+            <geom name="battery_strap_rear_c1" class="collision" mesh="battery_strap_rear_c1"/>
+            <geom name="battery_strap_rear_c2" class="collision" mesh="battery_strap_rear_c2"/>
+            <geom name="battery_strap_rear_c3" class="collision" mesh="battery_strap_rear_c3"/>
+            <geom name="battery_strap_rear_c4" class="collision" mesh="battery_strap_rear_c4"/>
+            <geom name="battery_strap_front_c0" class="collision" mesh="battery_strap_front_c0"/>
+            <geom name="battery_strap_front_c1" class="collision" mesh="battery_strap_front_c1"/>
+            <geom name="battery_strap_front_c2" class="collision" mesh="battery_strap_front_c2"/>
+            <geom name="battery_strap_front_c3" class="collision" mesh="battery_strap_front_c3"/>
+            <geom name="battery_strap_front_c4" class="collision" mesh="battery_strap_front_c4"/>
             <geom name="battery" class="collision" mesh="battery_hull"/>
             <geom name="driver_board" class="collision" mesh="driver_board_hull"/>
             <geom name="compute" class="collision" mesh="compute_hull"/>

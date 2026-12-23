@@ -164,10 +164,11 @@
     <collision name="pin_knee_left_hull"><geometry><mesh filename="package://icarus_description/meshes/pin_knee_left_hull.stl"/></geometry></collision>
   </link>
   <link name="link_shank_left">
-    <inertial><origin xyz="0.00468717 0.000488213 -0.16398" rpy="0 0 0"/><mass value="3.7273"/><inertia ixx="0.0186855" ixy="2.48423e-05" ixz="-0.000317885" iyy="0.01942" iyz="-0.00047756" izz="0.00528249"/></inertial>
+    <inertial><origin xyz="0.00554203 0.000482761 -0.163925" rpy="0 0 0"/><mass value="3.7694"/><inertia ixx="0.0188769" ixy="2.63979e-05" ixz="-0.000333579" iyy="0.0198322" iyz="-0.00047746" izz="0.00555181"/></inertial>
     <visual name="link_shank_left"><geometry><mesh filename="package://icarus_description/meshes/link_shank_left.stl"/></geometry></visual>
     <visual name="bearing_knee_left"><geometry><mesh filename="package://icarus_description/meshes/bearing_knee_left.stl"/></geometry></visual>
     <visual name="shank_plate_left"><geometry><mesh filename="package://icarus_description/meshes/shank_plate_left.stl"/></geometry></visual>
+    <visual name="cover_shank_left"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_left.stl"/></geometry></visual>
     <visual name="actuator_ankle_a_left"><geometry><mesh filename="package://icarus_description/meshes/actuator_ankle_a_left.stl"/></geometry></visual>
     <visual name="actuator_ankle_b_left"><geometry><mesh filename="package://icarus_description/meshes/actuator_ankle_b_left.stl"/></geometry></visual>
     <visual name="bushing_ankle_a_left"><geometry><mesh filename="package://icarus_description/meshes/bushing_ankle_a_left.stl"/></geometry></visual>
@@ -212,6 +213,11 @@
     <collision name="shank_plate_left_c0"><geometry><mesh filename="package://icarus_description/meshes/shank_plate_left_c0.stl"/></geometry></collision>
     <collision name="shank_plate_left_c1"><geometry><mesh filename="package://icarus_description/meshes/shank_plate_left_c1.stl"/></geometry></collision>
     <collision name="shank_plate_left_c2"><geometry><mesh filename="package://icarus_description/meshes/shank_plate_left_c2.stl"/></geometry></collision>
+    <collision name="cover_shank_left_c0"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_left_c0.stl"/></geometry></collision>
+    <collision name="cover_shank_left_c1"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_left_c1.stl"/></geometry></collision>
+    <collision name="cover_shank_left_c2"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_left_c2.stl"/></geometry></collision>
+    <collision name="cover_shank_left_c3"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_left_c3.stl"/></geometry></collision>
+    <collision name="cover_shank_left_c4"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_left_c4.stl"/></geometry></collision>
     <collision name="actuator_ankle_a_left_hull"><geometry><mesh filename="package://icarus_description/meshes/actuator_ankle_a_left_hull.stl"/></geometry></collision>
     <collision name="actuator_ankle_b_left_hull"><geometry><mesh filename="package://icarus_description/meshes/actuator_ankle_b_left_hull.stl"/></geometry></collision>
     <collision name="bushing_ankle_a_left_c0"><geometry><mesh filename="package://icarus_description/meshes/bushing_ankle_a_left_c0.stl"/></geometry></collision>
@@ -584,10 +590,11 @@
     <collision name="pin_knee_right_hull"><geometry><mesh filename="package://icarus_description/meshes/pin_knee_right_hull.stl"/></geometry></collision>
   </link>
   <link name="link_shank_right">
-    <inertial><origin xyz="0.00468717 -0.000488214 -0.16398" rpy="0 0 0"/><mass value="3.7273"/><inertia ixx="0.0186855" ixy="-2.48422e-05" ixz="-0.000317885" iyy="0.01942" iyz="0.00047756" izz="0.00528249"/></inertial>
+    <inertial><origin xyz="0.00554203 -0.000482761 -0.163925" rpy="0 0 0"/><mass value="3.7694"/><inertia ixx="0.0188769" ixy="-2.63978e-05" ixz="-0.000333579" iyy="0.0198322" iyz="0.00047746" izz="0.00555181"/></inertial>
     <visual name="link_shank_right"><geometry><mesh filename="package://icarus_description/meshes/link_shank_right.stl"/></geometry></visual>
     <visual name="bearing_knee_right"><geometry><mesh filename="package://icarus_description/meshes/bearing_knee_right.stl"/></geometry></visual>
     <visual name="shank_plate_right"><geometry><mesh filename="package://icarus_description/meshes/shank_plate_right.stl"/></geometry></visual>
+    <visual name="cover_shank_right"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_right.stl"/></geometry></visual>
     <visual name="actuator_ankle_a_right"><geometry><mesh filename="package://icarus_description/meshes/actuator_ankle_a_right.stl"/></geometry></visual>
     <visual name="actuator_ankle_b_right"><geometry><mesh filename="package://icarus_description/meshes/actuator_ankle_b_right.stl"/></geometry></visual>
     <visual name="bushing_ankle_b_right"><geometry><mesh filename="package://icarus_description/meshes/bushing_ankle_b_right.stl"/></geometry></visual>
@@ -632,6 +639,11 @@
     <collision name="shank_plate_right_c0"><geometry><mesh filename="package://icarus_description/meshes/shank_plate_right_c0.stl"/></geometry></collision>
     <collision name="shank_plate_right_c1"><geometry><mesh filename="package://icarus_description/meshes/shank_plate_right_c1.stl"/></geometry></collision>
     <collision name="shank_plate_right_c2"><geometry><mesh filename="package://icarus_description/meshes/shank_plate_right_c2.stl"/></geometry></collision>
+    <collision name="cover_shank_right_c0"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_right_c0.stl"/></geometry></collision>
+    <collision name="cover_shank_right_c1"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_right_c1.stl"/></geometry></collision>
+    <collision name="cover_shank_right_c2"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_right_c2.stl"/></geometry></collision>
+    <collision name="cover_shank_right_c3"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_right_c3.stl"/></geometry></collision>
+    <collision name="cover_shank_right_c4"><geometry><mesh filename="package://icarus_description/meshes/cover_shank_right_c4.stl"/></geometry></collision>
     <collision name="actuator_ankle_a_right_hull"><geometry><mesh filename="package://icarus_description/meshes/actuator_ankle_a_right_hull.stl"/></geometry></collision>
     <collision name="actuator_ankle_b_right_hull"><geometry><mesh filename="package://icarus_description/meshes/actuator_ankle_b_right_hull.stl"/></geometry></collision>
     <collision name="bushing_ankle_b_right_c0"><geometry><mesh filename="package://icarus_description/meshes/bushing_ankle_b_right_c0.stl"/></geometry></collision>
@@ -1037,7 +1049,7 @@
     <collision name="pin_waist_b_hull"><geometry><mesh filename="package://icarus_description/meshes/pin_waist_b_hull.stl"/></geometry></collision>
   </link>
   <link name="waist_frame">
-    <inertial><origin xyz="0.00852774 -0.000430759 0.138289" rpy="0 0 0"/><mass value="8.0795"/><inertia ixx="0.072549" ixy="-0.000100726" ixz="0.00348446" iyy="0.056006" iyz="-0.000147804" izz="0.0339491"/></inertial>
+    <inertial><origin xyz="0.00850397 -0.000429491 0.138119" rpy="0 0 0"/><mass value="8.1025"/><inertia ixx="0.0725944" ixy="-0.00010064" ixz="0.00347262" iyy="0.0559947" iyz="-0.000147511" izz="0.0340453"/></inertial>
     <visual name="waist_frame"><geometry><mesh filename="package://icarus_description/meshes/waist_frame.stl"/></geometry></visual>
     <visual name="bushing_waist_a"><geometry><mesh filename="package://icarus_description/meshes/bushing_waist_a.stl"/></geometry></visual>
     <visual name="bushing_waist_b"><geometry><mesh filename="package://icarus_description/meshes/bushing_waist_b.stl"/></geometry></visual>
@@ -1051,6 +1063,9 @@
     <visual name="torso"><geometry><mesh filename="package://icarus_description/meshes/torso.stl"/></geometry></visual>
     <visual name="torso_back"><geometry><mesh filename="package://icarus_description/meshes/torso_back.stl"/></geometry></visual>
     <visual name="electronics_tray"><geometry><mesh filename="package://icarus_description/meshes/electronics_tray.stl"/></geometry></visual>
+    <visual name="board_spacers"><geometry><mesh filename="package://icarus_description/meshes/board_spacers.stl"/></geometry></visual>
+    <visual name="battery_strap_rear"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_rear.stl"/></geometry></visual>
+    <visual name="battery_strap_front"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_front.stl"/></geometry></visual>
     <visual name="battery"><geometry><mesh filename="package://icarus_description/meshes/battery.stl"/></geometry></visual>
     <visual name="driver_board"><geometry><mesh filename="package://icarus_description/meshes/driver_board.stl"/></geometry></visual>
     <visual name="compute"><geometry><mesh filename="package://icarus_description/meshes/compute.stl"/></geometry></visual>
@@ -1342,6 +1357,24 @@
     <collision name="electronics_tray_c29"><geometry><mesh filename="package://icarus_description/meshes/electronics_tray_c29.stl"/></geometry></collision>
     <collision name="electronics_tray_c30"><geometry><mesh filename="package://icarus_description/meshes/electronics_tray_c30.stl"/></geometry></collision>
     <collision name="electronics_tray_c31"><geometry><mesh filename="package://icarus_description/meshes/electronics_tray_c31.stl"/></geometry></collision>
+    <collision name="board_spacers_c0"><geometry><mesh filename="package://icarus_description/meshes/board_spacers_c0.stl"/></geometry></collision>
+    <collision name="board_spacers_c1"><geometry><mesh filename="package://icarus_description/meshes/board_spacers_c1.stl"/></geometry></collision>
+    <collision name="board_spacers_c2"><geometry><mesh filename="package://icarus_description/meshes/board_spacers_c2.stl"/></geometry></collision>
+    <collision name="board_spacers_c3"><geometry><mesh filename="package://icarus_description/meshes/board_spacers_c3.stl"/></geometry></collision>
+    <collision name="board_spacers_c4"><geometry><mesh filename="package://icarus_description/meshes/board_spacers_c4.stl"/></geometry></collision>
+    <collision name="board_spacers_c5"><geometry><mesh filename="package://icarus_description/meshes/board_spacers_c5.stl"/></geometry></collision>
+    <collision name="board_spacers_c6"><geometry><mesh filename="package://icarus_description/meshes/board_spacers_c6.stl"/></geometry></collision>
+    <collision name="board_spacers_c7"><geometry><mesh filename="package://icarus_description/meshes/board_spacers_c7.stl"/></geometry></collision>
+    <collision name="battery_strap_rear_c0"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_rear_c0.stl"/></geometry></collision>
+    <collision name="battery_strap_rear_c1"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_rear_c1.stl"/></geometry></collision>
+    <collision name="battery_strap_rear_c2"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_rear_c2.stl"/></geometry></collision>
+    <collision name="battery_strap_rear_c3"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_rear_c3.stl"/></geometry></collision>
+    <collision name="battery_strap_rear_c4"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_rear_c4.stl"/></geometry></collision>
+    <collision name="battery_strap_front_c0"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_front_c0.stl"/></geometry></collision>
+    <collision name="battery_strap_front_c1"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_front_c1.stl"/></geometry></collision>
+    <collision name="battery_strap_front_c2"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_front_c2.stl"/></geometry></collision>
+    <collision name="battery_strap_front_c3"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_front_c3.stl"/></geometry></collision>
+    <collision name="battery_strap_front_c4"><geometry><mesh filename="package://icarus_description/meshes/battery_strap_front_c4.stl"/></geometry></collision>
     <collision name="battery_hull"><geometry><mesh filename="package://icarus_description/meshes/battery_hull.stl"/></geometry></collision>
     <collision name="driver_board_hull"><geometry><mesh filename="package://icarus_description/meshes/driver_board_hull.stl"/></geometry></collision>
     <collision name="compute_hull"><geometry><mesh filename="package://icarus_description/meshes/compute_hull.stl"/></geometry></collision>
