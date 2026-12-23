@@ -9,9 +9,9 @@
     "meshes": "sim/humanoid_streamlined/meshes"
   },
   "mass": {
-    "total_kg": 41.1804,
+    "total_kg": 41.2876,
     "actuator_kg": 28.736,
-    "spec_estimate_total_kg": 45.3,
+    "spec_estimate_total_kg": 44.9,
     "spec_estimate_actuator_kg": 28.98,
     "spec_mass_budget_kg": 38
   },
@@ -69,6 +69,7 @@
         "link_shank_left",
         "bearing_knee_left",
         "shank_plate_left",
+        "cover_shank_left",
         "actuator_ankle_a_left",
         "actuator_ankle_b_left",
         "bushing_ankle_a_left",
@@ -78,7 +79,7 @@
         "ankle_crank_b_left",
         "ankle_rod_b_left"
       ],
-      "mass_kg": 3.7273,
+      "mass_kg": 3.7694,
       "parent": "link_thigh_left",
       "joint": "knee_left"
     },
@@ -143,6 +144,7 @@
         "link_shank_right",
         "bearing_knee_right",
         "shank_plate_right",
+        "cover_shank_right",
         "actuator_ankle_a_right",
         "actuator_ankle_b_right",
         "bushing_ankle_b_right",
@@ -152,7 +154,7 @@
         "ankle_crank_b_right",
         "ankle_rod_b_right"
       ],
-      "mass_kg": 3.7273,
+      "mass_kg": 3.7694,
       "parent": "link_thigh_right",
       "joint": "knee_right"
     },
@@ -215,6 +217,9 @@
         "torso",
         "torso_back",
         "electronics_tray",
+        "board_spacers",
+        "battery_strap_rear",
+        "battery_strap_front",
         "battery",
         "driver_board",
         "compute",
@@ -230,7 +235,7 @@
         "shoulder_ring_right",
         "actuator_neck_yaw"
       ],
-      "mass_kg": 8.0795,
+      "mass_kg": 8.1025,
       "parent": "waist_cross",
       "joint": "waist_pitch"
     },
@@ -765,7 +770,11 @@
       "source": "spec mass_kg"
     },
     "shank_plate_left": {
-      "mass_kg": 0.142,
+      "mass_kg": 0.1419,
+      "source": "spec mass_kg"
+    },
+    "cover_shank_left": {
+      "mass_kg": 0.0422,
       "source": "spec mass_kg"
     },
     "actuator_ankle_a_left": {
@@ -901,7 +910,11 @@
       "source": "spec mass_kg"
     },
     "shank_plate_right": {
-      "mass_kg": 0.142,
+      "mass_kg": 0.1419,
+      "source": "spec mass_kg"
+    },
+    "cover_shank_right": {
+      "mass_kg": 0.0422,
       "source": "spec mass_kg"
     },
     "actuator_ankle_a_right": {
@@ -1057,7 +1070,19 @@
       "source": "spec printed.grams"
     },
     "electronics_tray": {
-      "mass_kg": 0.0398,
+      "mass_kg": 0.0396,
+      "source": "spec mass_kg"
+    },
+    "board_spacers": {
+      "mass_kg": 0.0006,
+      "source": "spec mass_kg"
+    },
+    "battery_strap_rear": {
+      "mass_kg": 0.0113,
+      "source": "spec mass_kg"
+    },
+    "battery_strap_front": {
+      "mass_kg": 0.0113,
       "source": "spec mass_kg"
     },
     "battery": {
@@ -2895,6 +2920,7 @@
     "bearing_knee_left": 1,
     "pin_knee_left": 1,
     "shank_plate_left": 3,
+    "cover_shank_left": 5,
     "actuator_ankle_a_left": 1,
     "actuator_ankle_b_left": 1,
     "foot_left": 32,
@@ -2929,6 +2955,7 @@
     "bearing_knee_right": 1,
     "pin_knee_right": 1,
     "shank_plate_right": 3,
+    "cover_shank_right": 5,
     "actuator_ankle_a_right": 1,
     "actuator_ankle_b_right": 1,
     "foot_right": 32,
@@ -2968,6 +2995,9 @@
     "torso": 32,
     "torso_back": 17,
     "electronics_tray": 32,
+    "board_spacers": 8,
+    "battery_strap_rear": 5,
+    "battery_strap_front": 5,
     "battery": 1,
     "driver_board": 1,
     "compute": 1,
@@ -3120,6 +3150,7 @@
   "coacd_refined": {
     "link_shank_left": 0.02,
     "shank_plate_left": 0.02,
+    "cover_shank_left": 0.02,
     "foot_left": 0.02,
     "bushing_ankle_front_left": 0.02,
     "bushing_ankle_a_left": 0.02,
@@ -3129,6 +3160,7 @@
     "ankle_crank_b_left": 0.02,
     "link_shank_right": 0.02,
     "shank_plate_right": 0.02,
+    "cover_shank_right": 0.02,
     "foot_right": 0.02,
     "bushing_ankle_front_right": 0.02,
     "bushing_ankle_b_right": 0.02,
@@ -3148,6 +3180,9 @@
     "torso": 0.02,
     "torso_back": 0.02,
     "electronics_tray": 0.02,
+    "board_spacers": 0.02,
+    "battery_strap_rear": 0.02,
+    "battery_strap_front": 0.02,
     "converter_bracket": 0.02,
     "converter_rail": 0.02,
     "relay_mount": 0.02,

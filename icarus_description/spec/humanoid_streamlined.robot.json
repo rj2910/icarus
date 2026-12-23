@@ -152,7 +152,19 @@
       "name": "Shank plate left (carbon fibre)",
       "layer": "structure",
       "side": "left",
-      "mass_kg": 0.142
+      "mass_kg": 0.1419
+    },
+    {
+      "label": "cover_shank_left",
+      "name": "Cover shank left (PA12, printed solid, 2 mm)",
+      "layer": "skin",
+      "side": "left",
+      "mass_kg": 0.0422,
+      "printed": {
+        "material": "PA12",
+        "grams": 42,
+        "hours": 2.3
+      }
     },
     {
       "label": "actuator_ankle_a_left",
@@ -402,7 +414,19 @@
       "name": "Shank plate right (carbon fibre)",
       "layer": "structure",
       "side": "right",
-      "mass_kg": 0.142
+      "mass_kg": 0.1419
+    },
+    {
+      "label": "cover_shank_right",
+      "name": "Cover shank right (PA12, printed solid, 2 mm)",
+      "layer": "skin",
+      "side": "right",
+      "mass_kg": 0.0422,
+      "printed": {
+        "material": "PA12",
+        "grams": 42,
+        "hours": 2.3
+      }
     },
     {
       "label": "actuator_ankle_a_right",
@@ -693,7 +717,28 @@
       "name": "Electronics tray (carbon fibre)",
       "layer": "structure",
       "side": "center",
-      "mass_kg": 0.0398
+      "mass_kg": 0.0396
+    },
+    {
+      "label": "board_spacers",
+      "name": "Board spacers (8 x nylon, 6 x 3 mm)",
+      "layer": "electronics",
+      "side": "center",
+      "mass_kg": 0.0006
+    },
+    {
+      "label": "battery_strap_rear",
+      "name": "Battery strap (20 mm hook-and-loop webbing)",
+      "layer": "electronics",
+      "side": "center",
+      "mass_kg": 0.0113
+    },
+    {
+      "label": "battery_strap_front",
+      "name": "Battery strap (20 mm hook-and-loop webbing)",
+      "layer": "electronics",
+      "side": "center",
+      "mass_kg": 0.0113
     },
     {
       "label": "battery",
@@ -2252,6 +2297,22 @@
       ]
     },
     {
+      "name": "cover_shank_left_fix",
+      "type": "fixed",
+      "parent": "shank_plate_left",
+      "child": "cover_shank_left",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "origin_mm": [
+        81.2,
+        128.5,
+        193.0
+      ]
+    },
+    {
       "name": "ankle_a_left_mount",
       "type": "fixed",
       "parent": "link_shank_left",
@@ -2819,6 +2880,22 @@
       ],
       "origin_mm": [
         63.08,
+        -128.5,
+        193.0
+      ]
+    },
+    {
+      "name": "cover_shank_right_fix",
+      "type": "fixed",
+      "parent": "shank_plate_right",
+      "child": "cover_shank_right",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "origin_mm": [
+        81.2,
         -128.5,
         193.0
       ]
@@ -3431,9 +3508,9 @@
         1.0
       ],
       "origin_mm": [
-        13.4,
+        13.41,
         0.0,
-        1017.23
+        1017.17
       ]
     },
     {
@@ -3464,8 +3541,56 @@
       ],
       "origin_mm": [
         0.0,
-        -2.41,
-        1006.05
+        -2.39,
+        1003.05
+      ]
+    },
+    {
+      "name": "board_spacers_fix",
+      "type": "fixed",
+      "parent": "electronics_tray",
+      "child": "board_spacers",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "origin_mm": [
+        0.0,
+        2.5,
+        1005.75
+      ]
+    },
+    {
+      "name": "battery_strap_rear_fix",
+      "type": "fixed",
+      "parent": "electronics_tray",
+      "child": "battery_strap_rear",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "origin_mm": [
+        -27.0,
+        0.0,
+        986.48
+      ]
+    },
+    {
+      "name": "battery_strap_front_fix",
+      "type": "fixed",
+      "parent": "electronics_tray",
+      "child": "battery_strap_front",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "origin_mm": [
+        27.0,
+        0.0,
+        986.48
       ]
     },
     {
@@ -3481,7 +3606,7 @@
       "origin_mm": [
         0.0,
         0.0,
-        986.2
+        985.3
       ]
     },
     {
@@ -6299,8 +6424,8 @@
     "glb": "portal/public/models/humanoid_streamlined.glb"
   },
   "estimates": {
-    "total_mass_kg": 45.3,
+    "total_mass_kg": 44.9,
     "actuator_mass_kg": 28.98,
-    "notes": "Modelled parts 41.18 kg (aluminium 7.92, actuators 28.98, bearings 0.11, pins and bushings 0.32, carbon fibre 0.58, printed 0.98, electronics 2.29, steel 0.01), +10% fasteners, bearings and wiring (the drawn bearings, pins and bushings are part of that), +0.5 kg allowance for covers. CoM [2.8, -0.1, 637.4] mm."
+    "notes": "Modelled parts 41.29 kg (aluminium 7.92, actuators 28.98, bearings 0.11, pins and bushings 0.32, carbon fibre 0.58, covers 0.08, printed 0.98, straps and spacers 0.02, electronics 2.29, steel 0.01), +10% fasteners, bearings and wiring (the drawn bearings, pins and bushings are part of that), covers drawn (shins only). CoM [2.9, -0.1, 636.7] mm."
   }
 }
