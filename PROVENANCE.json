@@ -6,14 +6,14 @@
     "copied_to": "icarus_description/ros2_control/kokalos/humanoid_streamlined.ros2_control.xml"
   },
   "source_repo": "https://github.com/rj2910/Daedalus",
-  "source_commit": "571175eeb5e5896a05133ab2d1b0c3489a3d36d6",
-  "source_commit_date": "2026-12-22T23:14:45-05:00",
+  "source_commit": "1ba3c6683d8b9d5fc73558c81f3e57a446400802",
+  "source_commit_date": "2026-12-23T21:04:45-05:00",
   "last_commit_touching_models": {
-    "sha": "571175eeb5e5896a05133ab2d1b0c3489a3d36d6",
-    "date": "2026-12-22",
-    "subject": "Streamlined: shin covers, battery straps, board screws; sim rebuilt (#42)"
+    "sha": "1ba3c6683d8b9d5fc73558c81f3e57a446400802",
+    "date": "2026-12-23",
+    "subject": "Streamlined: power board placed, waist coil checked, cables and clips list, knee recount; sim rebuilt (#51)"
   },
-  "imported_on": "2026-12-22",
+  "imported_on": "2026-12-23",
   "paths": {
     "icarus_description/urdf/humanoid_streamlined.urdf": "sim/humanoid_streamlined/humanoid_streamlined.urdf",
     "icarus_description/mujoco/humanoid_streamlined.xml": "sim/humanoid_streamlined/humanoid_streamlined.xml",
@@ -23,13 +23,18 @@
     "icarus_description/spec/humanoid_streamlined.robot.json": "spec/examples/humanoid_streamlined.robot.json",
     "icarus_description/meshes/": "sim/humanoid_streamlined/meshes/"
   },
-  "mesh_files": 2176,
+  "mesh_files": 2391,
   "rewrites": [
     "URDF filename=\"meshes/ -> filename=\"package://icarus_description/meshes/",
     "MJCF meshdir=\"meshes\" -> meshdir=\"../meshes\""
   ],
-  "spec_total_mass_kg": 44.9,
-  "model_mass_kg": 41.2876,
-  "model_built_against_spec_mass_kg": 44.9,
+  "checks_json": {
+    "regenerated_with": "Daedalus sim/checks.py humanoid_streamlined at 1ba3c6683d",
+    "daedalus_copy_model_total_kg": 41.18,
+    "regenerated_model_total_kg": 41.645
+  },
+  "spec_total_mass_kg": 45.3,
+  "model_mass_kg": 41.6451,
+  "model_built_against_spec_mass_kg": 45.3,
   "regenerate_in_daedalus": "uv run sim/build_fast.py humanoid_streamlined 8"
 }

@@ -8,7 +8,8 @@ Checks, in order:
   spec         61 movable joints; 31 body joints (23 on the CAN bus, 8 Feetech); 12 hand joints
   urdf         parses; one tree; same movable joints, limits and mimics as the spec; meshes exist
   mjcf         robot and scene load in MuJoCo; same joints as the spec; one actuator per body joint
-               with the spec's limits and the URDF's effort; matches checks.json's load counts
+               with the spec's limits and the URDF's effort; matches checks.json's load counts, and
+               checks.json's mass is this model's mass and the spec's estimate, all checks ok
   ros2 mjcf    the ros2_control model, its scene and the gantry scene load; <joint>_motor and IMU
   gantry       hung at 0.9 m with the sim gains, the pelvis stays put and the feet stay clear
   xacro        expands for mock, mujoco and real; crank joints are in the URDF; mock is motor space
@@ -157,9 +158,19 @@ def check_mjcf(spec: dict, urdf_limits: dict):
         lo, hi = limits_rad(j)
         check(jid >= 0 and abs(m.jnt_range[jid, 0] - lo) < TOL and abs(m.jnt_range[jid, 1] - hi) < TOL,
               f"MJCF joint {j['name']} range differs from the spec")
-    load = json.loads(CHECKS.read_text())["load"]
+    checks_json = json.loads(CHECKS.read_text())
+    load = checks_json["load"]
     for key, val in (("nbody", m.nbody), ("njnt", m.njnt), ("nu", m.nu), ("nq", m.nq)):
         check(load[key] == val, f"checks.json says {key}={load[key]}, model has {val}")
+    cmass = checks_json.get("mass", {})
+    model_kg = float(sum(m.body_mass))
+    check(abs(cmass.get("model_total_kg", float("nan")) - model_kg) < 0.005,
+          f"checks.json says the model is {cmass.get('model_total_kg')} kg, MuJoCo sums {model_kg:.3f} kg "
+          "(stale checks.json: re-run tools/sync_from_daedalus.py)")
+    check(cmass.get("spec_estimate_total_kg") == spec["estimates"]["total_mass_kg"],
+          f"checks.json's spec estimate {cmass.get('spec_estimate_total_kg')} != the spec's "
+          f"{spec['estimates']['total_mass_kg']} kg")
+    check(checks_json.get("ok") is True, "checks.json: Daedalus's checks did not all pass")
     d = mujoco.MjData(scene)
     mujoco.mj_resetDataKeyframe(scene, d, 0)
     mujoco.mj_step(scene, d, 10)

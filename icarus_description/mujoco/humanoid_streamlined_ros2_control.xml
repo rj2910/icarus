@@ -74,6 +74,32 @@
     <mesh name="waist_yaw_cup_c9" file="waist_yaw_cup_c9.stl" />
     <mesh name="waist_yaw_cup_c10" file="waist_yaw_cup_c10.stl" />
     <mesh name="waist_yaw_cup_c11" file="waist_yaw_cup_c11.stl" />
+    <mesh name="cable_drum" file="cable_drum.stl" />
+    <mesh name="cable_drum_c0" file="cable_drum_c0.stl" />
+    <mesh name="cable_drum_c1" file="cable_drum_c1.stl" />
+    <mesh name="cable_drum_c2" file="cable_drum_c2.stl" />
+    <mesh name="cable_drum_c3" file="cable_drum_c3.stl" />
+    <mesh name="cable_drum_c4" file="cable_drum_c4.stl" />
+    <mesh name="cable_drum_c5" file="cable_drum_c5.stl" />
+    <mesh name="cable_drum_c6" file="cable_drum_c6.stl" />
+    <mesh name="cable_drum_c7" file="cable_drum_c7.stl" />
+    <mesh name="cable_drum_c8" file="cable_drum_c8.stl" />
+    <mesh name="cable_drum_c9" file="cable_drum_c9.stl" />
+    <mesh name="cable_drum_c10" file="cable_drum_c10.stl" />
+    <mesh name="cable_drum_c11" file="cable_drum_c11.stl" />
+    <mesh name="leg_board" file="leg_board.stl" />
+    <mesh name="leg_board_c0" file="leg_board_c0.stl" />
+    <mesh name="leg_board_c1" file="leg_board_c1.stl" />
+    <mesh name="leg_board_c2" file="leg_board_c2.stl" />
+    <mesh name="leg_board_c3" file="leg_board_c3.stl" />
+    <mesh name="leg_board_c4" file="leg_board_c4.stl" />
+    <mesh name="leg_board_c5" file="leg_board_c5.stl" />
+    <mesh name="leg_board_c6" file="leg_board_c6.stl" />
+    <mesh name="leg_board_c7" file="leg_board_c7.stl" />
+    <mesh name="leg_board_c8" file="leg_board_c8.stl" />
+    <mesh name="leg_board_c9" file="leg_board_c9.stl" />
+    <mesh name="leg_board_c10" file="leg_board_c10.stl" />
+    <mesh name="leg_board_c11" file="leg_board_c11.stl" />
     <mesh name="hip_pitch_bracket_left" file="hip_pitch_bracket_left.stl" />
     <mesh name="hip_pitch_bracket_left_c0" file="hip_pitch_bracket_left_c0.stl" />
     <mesh name="hip_pitch_bracket_left_c1" file="hip_pitch_bracket_left_c1.stl" />
@@ -922,7 +948,6 @@
     <mesh name="waist_bracket_c28" file="waist_bracket_c28.stl" />
     <mesh name="waist_bracket_c29" file="waist_bracket_c29.stl" />
     <mesh name="waist_bracket_c30" file="waist_bracket_c30.stl" />
-    <mesh name="waist_bracket_c31" file="waist_bracket_c31.stl" />
     <mesh name="bushing_waist_front" file="bushing_waist_front.stl" />
     <mesh name="bushing_waist_front_c0" file="bushing_waist_front_c0.stl" />
     <mesh name="bushing_waist_front_c1" file="bushing_waist_front_c1.stl" />
@@ -989,6 +1014,39 @@
     <mesh name="bushing_waist_rear_c29" file="bushing_waist_rear_c29.stl" />
     <mesh name="bushing_waist_rear_c30" file="bushing_waist_rear_c30.stl" />
     <mesh name="bushing_waist_rear_c31" file="bushing_waist_rear_c31.stl" />
+    <mesh name="drum_hub" file="drum_hub.stl" />
+    <mesh name="drum_hub_c0" file="drum_hub_c0.stl" />
+    <mesh name="drum_hub_c1" file="drum_hub_c1.stl" />
+    <mesh name="drum_hub_c2" file="drum_hub_c2.stl" />
+    <mesh name="drum_hub_c3" file="drum_hub_c3.stl" />
+    <mesh name="drum_hub_c4" file="drum_hub_c4.stl" />
+    <mesh name="drum_hub_c5" file="drum_hub_c5.stl" />
+    <mesh name="drum_hub_c6" file="drum_hub_c6.stl" />
+    <mesh name="drum_hub_c7" file="drum_hub_c7.stl" />
+    <mesh name="drum_hub_c8" file="drum_hub_c8.stl" />
+    <mesh name="drum_hub_c9" file="drum_hub_c9.stl" />
+    <mesh name="drum_hub_c10" file="drum_hub_c10.stl" />
+    <mesh name="drum_hub_c11" file="drum_hub_c11.stl" />
+    <mesh name="drum_hub_c12" file="drum_hub_c12.stl" />
+    <mesh name="drum_hub_c13" file="drum_hub_c13.stl" />
+    <mesh name="drum_hub_c14" file="drum_hub_c14.stl" />
+    <mesh name="drum_hub_c15" file="drum_hub_c15.stl" />
+    <mesh name="drum_hub_c16" file="drum_hub_c16.stl" />
+    <mesh name="drum_hub_c17" file="drum_hub_c17.stl" />
+    <mesh name="drum_hub_c18" file="drum_hub_c18.stl" />
+    <mesh name="drum_hub_c19" file="drum_hub_c19.stl" />
+    <mesh name="drum_hub_c20" file="drum_hub_c20.stl" />
+    <mesh name="drum_hub_c21" file="drum_hub_c21.stl" />
+    <mesh name="drum_hub_c22" file="drum_hub_c22.stl" />
+    <mesh name="drum_hub_c23" file="drum_hub_c23.stl" />
+    <mesh name="drum_hub_c24" file="drum_hub_c24.stl" />
+    <mesh name="drum_hub_c25" file="drum_hub_c25.stl" />
+    <mesh name="drum_hub_c26" file="drum_hub_c26.stl" />
+    <mesh name="drum_hub_c27" file="drum_hub_c27.stl" />
+    <mesh name="drum_hub_c28" file="drum_hub_c28.stl" />
+    <mesh name="drum_hub_c29" file="drum_hub_c29.stl" />
+    <mesh name="drum_hub_c30" file="drum_hub_c30.stl" />
+    <mesh name="drum_hub_c31" file="drum_hub_c31.stl" />
     <mesh name="waist_cross" file="waist_cross.stl" />
     <mesh name="waist_cross_hull" file="waist_cross_hull.stl" />
     <mesh name="pin_waist_shaft" file="pin_waist_shaft.stl" />
@@ -1275,6 +1333,76 @@
     <mesh name="torso_back_c14" file="torso_back_c14.stl" />
     <mesh name="torso_back_c15" file="torso_back_c15.stl" />
     <mesh name="torso_back_c16" file="torso_back_c16.stl" />
+    <mesh name="torso_back_c17" file="torso_back_c17.stl" />
+    <mesh name="torso_back_c18" file="torso_back_c18.stl" />
+    <mesh name="torso_back_c19" file="torso_back_c19.stl" />
+    <mesh name="torso_back_c20" file="torso_back_c20.stl" />
+    <mesh name="torso_back_c21" file="torso_back_c21.stl" />
+    <mesh name="torso_back_c22" file="torso_back_c22.stl" />
+    <mesh name="torso_back_c23" file="torso_back_c23.stl" />
+    <mesh name="torso_back_c24" file="torso_back_c24.stl" />
+    <mesh name="torso_back_c25" file="torso_back_c25.stl" />
+    <mesh name="torso_back_c26" file="torso_back_c26.stl" />
+    <mesh name="torso_back_c27" file="torso_back_c27.stl" />
+    <mesh name="torso_back_c28" file="torso_back_c28.stl" />
+    <mesh name="torso_back_c29" file="torso_back_c29.stl" />
+    <mesh name="torso_back_c30" file="torso_back_c30.stl" />
+    <mesh name="torso_back_c31" file="torso_back_c31.stl" />
+    <mesh name="power_board" file="power_board.stl" />
+    <mesh name="power_board_c0" file="power_board_c0.stl" />
+    <mesh name="power_board_c1" file="power_board_c1.stl" />
+    <mesh name="power_board_c2" file="power_board_c2.stl" />
+    <mesh name="power_board_c3" file="power_board_c3.stl" />
+    <mesh name="power_board_c4" file="power_board_c4.stl" />
+    <mesh name="power_board_c5" file="power_board_c5.stl" />
+    <mesh name="power_board_c6" file="power_board_c6.stl" />
+    <mesh name="power_board_c7" file="power_board_c7.stl" />
+    <mesh name="power_board_c8" file="power_board_c8.stl" />
+    <mesh name="power_board_c9" file="power_board_c9.stl" />
+    <mesh name="power_board_c10" file="power_board_c10.stl" />
+    <mesh name="power_board_c11" file="power_board_c11.stl" />
+    <mesh name="power_board_c12" file="power_board_c12.stl" />
+    <mesh name="power_board_c13" file="power_board_c13.stl" />
+    <mesh name="power_board_c14" file="power_board_c14.stl" />
+    <mesh name="power_board_c15" file="power_board_c15.stl" />
+    <mesh name="power_board_c16" file="power_board_c16.stl" />
+    <mesh name="power_board_c17" file="power_board_c17.stl" />
+    <mesh name="power_board_c18" file="power_board_c18.stl" />
+    <mesh name="power_board_c19" file="power_board_c19.stl" />
+    <mesh name="power_board_c20" file="power_board_c20.stl" />
+    <mesh name="power_board_c21" file="power_board_c21.stl" />
+    <mesh name="power_board_c22" file="power_board_c22.stl" />
+    <mesh name="power_board_c23" file="power_board_c23.stl" />
+    <mesh name="power_board_c24" file="power_board_c24.stl" />
+    <mesh name="power_board_c25" file="power_board_c25.stl" />
+    <mesh name="power_board_c26" file="power_board_c26.stl" />
+    <mesh name="power_board_c27" file="power_board_c27.stl" />
+    <mesh name="power_board_c28" file="power_board_c28.stl" />
+    <mesh name="power_board_c29" file="power_board_c29.stl" />
+    <mesh name="power_board_c30" file="power_board_c30.stl" />
+    <mesh name="power_board_c31" file="power_board_c31.stl" />
+    <mesh name="brake_plate" file="brake_plate.stl" />
+    <mesh name="brake_plate_c0" file="brake_plate_c0.stl" />
+    <mesh name="brake_plate_c1" file="brake_plate_c1.stl" />
+    <mesh name="brake_plate_c2" file="brake_plate_c2.stl" />
+    <mesh name="brake_plate_c3" file="brake_plate_c3.stl" />
+    <mesh name="brake_plate_c4" file="brake_plate_c4.stl" />
+    <mesh name="brake_plate_c5" file="brake_plate_c5.stl" />
+    <mesh name="brake_plate_c6" file="brake_plate_c6.stl" />
+    <mesh name="brake_plate_c7" file="brake_plate_c7.stl" />
+    <mesh name="brake_plate_c8" file="brake_plate_c8.stl" />
+    <mesh name="brake_plate_c9" file="brake_plate_c9.stl" />
+    <mesh name="brake_plate_c10" file="brake_plate_c10.stl" />
+    <mesh name="brake_plate_c11" file="brake_plate_c11.stl" />
+    <mesh name="brake_plate_c12" file="brake_plate_c12.stl" />
+    <mesh name="brake_plate_c13" file="brake_plate_c13.stl" />
+    <mesh name="brake_plate_c14" file="brake_plate_c14.stl" />
+    <mesh name="brake_plate_c15" file="brake_plate_c15.stl" />
+    <mesh name="brake_plate_c16" file="brake_plate_c16.stl" />
+    <mesh name="brake_resistor" file="brake_resistor.stl" />
+    <mesh name="brake_resistor_hull" file="brake_resistor_hull.stl" />
+    <mesh name="bus_plate" file="bus_plate.stl" />
+    <mesh name="bus_plate_hull" file="bus_plate_hull.stl" />
     <mesh name="electronics_tray" file="electronics_tray.stl" />
     <mesh name="electronics_tray_c0" file="electronics_tray_c0.stl" />
     <mesh name="electronics_tray_c1" file="electronics_tray_c1.stl" />
@@ -1307,7 +1435,6 @@
     <mesh name="electronics_tray_c28" file="electronics_tray_c28.stl" />
     <mesh name="electronics_tray_c29" file="electronics_tray_c29.stl" />
     <mesh name="electronics_tray_c30" file="electronics_tray_c30.stl" />
-    <mesh name="electronics_tray_c31" file="electronics_tray_c31.stl" />
     <mesh name="board_spacers" file="board_spacers.stl" />
     <mesh name="board_spacers_c0" file="board_spacers_c0.stl" />
     <mesh name="board_spacers_c1" file="board_spacers_c1.stl" />
@@ -1317,6 +1444,14 @@
     <mesh name="board_spacers_c5" file="board_spacers_c5.stl" />
     <mesh name="board_spacers_c6" file="board_spacers_c6.stl" />
     <mesh name="board_spacers_c7" file="board_spacers_c7.stl" />
+    <mesh name="board_spacers_c8" file="board_spacers_c8.stl" />
+    <mesh name="board_spacers_c9" file="board_spacers_c9.stl" />
+    <mesh name="board_spacers_c10" file="board_spacers_c10.stl" />
+    <mesh name="board_spacers_c11" file="board_spacers_c11.stl" />
+    <mesh name="board_spacers_c12" file="board_spacers_c12.stl" />
+    <mesh name="board_spacers_c13" file="board_spacers_c13.stl" />
+    <mesh name="board_spacers_c14" file="board_spacers_c14.stl" />
+    <mesh name="board_spacers_c15" file="board_spacers_c15.stl" />
     <mesh name="battery_strap_rear" file="battery_strap_rear.stl" />
     <mesh name="battery_strap_rear_c0" file="battery_strap_rear_c0.stl" />
     <mesh name="battery_strap_rear_c1" file="battery_strap_rear_c1.stl" />
@@ -1329,14 +1464,94 @@
     <mesh name="battery_strap_front_c2" file="battery_strap_front_c2.stl" />
     <mesh name="battery_strap_front_c3" file="battery_strap_front_c3.stl" />
     <mesh name="battery_strap_front_c4" file="battery_strap_front_c4.stl" />
+    <mesh name="imu_bracket" file="imu_bracket.stl" />
+    <mesh name="imu_bracket_c0" file="imu_bracket_c0.stl" />
+    <mesh name="imu_bracket_c1" file="imu_bracket_c1.stl" />
+    <mesh name="imu_bracket_c2" file="imu_bracket_c2.stl" />
+    <mesh name="imu_bracket_c3" file="imu_bracket_c3.stl" />
+    <mesh name="imu_bracket_c4" file="imu_bracket_c4.stl" />
+    <mesh name="imu_bracket_c5" file="imu_bracket_c5.stl" />
+    <mesh name="imu_bracket_c6" file="imu_bracket_c6.stl" />
+    <mesh name="imu_bracket_c7" file="imu_bracket_c7.stl" />
+    <mesh name="imu_bracket_c8" file="imu_bracket_c8.stl" />
+    <mesh name="imu_bracket_c9" file="imu_bracket_c9.stl" />
+    <mesh name="imu_bracket_c10" file="imu_bracket_c10.stl" />
+    <mesh name="imu_bracket_c11" file="imu_bracket_c11.stl" />
+    <mesh name="imu_bracket_c12" file="imu_bracket_c12.stl" />
+    <mesh name="imu_bracket_c13" file="imu_bracket_c13.stl" />
+    <mesh name="imu_bracket_c14" file="imu_bracket_c14.stl" />
+    <mesh name="imu_bracket_c15" file="imu_bracket_c15.stl" />
+    <mesh name="imu_bracket_c16" file="imu_bracket_c16.stl" />
+    <mesh name="imu_bracket_c17" file="imu_bracket_c17.stl" />
+    <mesh name="imu_bracket_c18" file="imu_bracket_c18.stl" />
+    <mesh name="imu_bracket_c19" file="imu_bracket_c19.stl" />
+    <mesh name="imu_bracket_c20" file="imu_bracket_c20.stl" />
+    <mesh name="imu_bracket_c21" file="imu_bracket_c21.stl" />
+    <mesh name="imu_bracket_c22" file="imu_bracket_c22.stl" />
+    <mesh name="imu_bracket_c23" file="imu_bracket_c23.stl" />
+    <mesh name="imu_bracket_c24" file="imu_bracket_c24.stl" />
+    <mesh name="imu_bracket_c25" file="imu_bracket_c25.stl" />
+    <mesh name="imu_bracket_c26" file="imu_bracket_c26.stl" />
+    <mesh name="imu_bracket_c27" file="imu_bracket_c27.stl" />
+    <mesh name="imu_bracket_c28" file="imu_bracket_c28.stl" />
+    <mesh name="imu_bracket_c29" file="imu_bracket_c29.stl" />
+    <mesh name="imu_bracket_c30" file="imu_bracket_c30.stl" />
+    <mesh name="imu_bracket_c31" file="imu_bracket_c31.stl" />
+    <mesh name="bus_rack" file="bus_rack.stl" />
+    <mesh name="bus_rack_c0" file="bus_rack_c0.stl" />
+    <mesh name="bus_rack_c1" file="bus_rack_c1.stl" />
+    <mesh name="bus_rack_c2" file="bus_rack_c2.stl" />
+    <mesh name="bus_rack_c3" file="bus_rack_c3.stl" />
+    <mesh name="bus_rack_c4" file="bus_rack_c4.stl" />
+    <mesh name="bus_rack_c5" file="bus_rack_c5.stl" />
+    <mesh name="bus_rack_c6" file="bus_rack_c6.stl" />
+    <mesh name="bus_rack_c7" file="bus_rack_c7.stl" />
+    <mesh name="bus_rack_c8" file="bus_rack_c8.stl" />
+    <mesh name="bus_rack_c9" file="bus_rack_c9.stl" />
+    <mesh name="bus_rack_c10" file="bus_rack_c10.stl" />
+    <mesh name="bus_rack_c11" file="bus_rack_c11.stl" />
+    <mesh name="bus_rack_c12" file="bus_rack_c12.stl" />
+    <mesh name="bus_rack_c13" file="bus_rack_c13.stl" />
+    <mesh name="bus_rack_c14" file="bus_rack_c14.stl" />
+    <mesh name="bus_rack_c15" file="bus_rack_c15.stl" />
+    <mesh name="bus_rack_c16" file="bus_rack_c16.stl" />
+    <mesh name="bus_rack_c17" file="bus_rack_c17.stl" />
+    <mesh name="bus_rack_c18" file="bus_rack_c18.stl" />
+    <mesh name="bus_rack_c19" file="bus_rack_c19.stl" />
+    <mesh name="bus_rack_c20" file="bus_rack_c20.stl" />
+    <mesh name="bus_rack_c21" file="bus_rack_c21.stl" />
+    <mesh name="bus_rack_c22" file="bus_rack_c22.stl" />
+    <mesh name="bus_rack_c23" file="bus_rack_c23.stl" />
+    <mesh name="bus_rack_c24" file="bus_rack_c24.stl" />
+    <mesh name="bus_rack_c25" file="bus_rack_c25.stl" />
+    <mesh name="bus_rack_c26" file="bus_rack_c26.stl" />
+    <mesh name="bus_rack_c27" file="bus_rack_c27.stl" />
+    <mesh name="bus_rack_c28" file="bus_rack_c28.stl" />
+    <mesh name="bus_rack_c29" file="bus_rack_c29.stl" />
+    <mesh name="bus_rack_c30" file="bus_rack_c30.stl" />
+    <mesh name="bus_rack_c31" file="bus_rack_c31.stl" />
     <mesh name="battery" file="battery.stl" />
     <mesh name="battery_hull" file="battery_hull.stl" />
-    <mesh name="driver_board" file="driver_board.stl" />
-    <mesh name="driver_board_hull" file="driver_board_hull.stl" />
     <mesh name="compute" file="compute.stl" />
     <mesh name="compute_hull" file="compute_hull.stl" />
     <mesh name="imu" file="imu.stl" />
     <mesh name="imu_hull" file="imu_hull.stl" />
+    <mesh name="bus_adapter_1" file="bus_adapter_1.stl" />
+    <mesh name="bus_adapter_1_hull" file="bus_adapter_1_hull.stl" />
+    <mesh name="bus_adapter_2" file="bus_adapter_2.stl" />
+    <mesh name="bus_adapter_2_hull" file="bus_adapter_2_hull.stl" />
+    <mesh name="bus_adapter_3" file="bus_adapter_3.stl" />
+    <mesh name="bus_adapter_3_hull" file="bus_adapter_3_hull.stl" />
+    <mesh name="bus_adapter_4" file="bus_adapter_4.stl" />
+    <mesh name="bus_adapter_4_hull" file="bus_adapter_4_hull.stl" />
+    <mesh name="bus_adapter_5" file="bus_adapter_5.stl" />
+    <mesh name="bus_adapter_5_hull" file="bus_adapter_5_hull.stl" />
+    <mesh name="bus_adapter_6" file="bus_adapter_6.stl" />
+    <mesh name="bus_adapter_6_hull" file="bus_adapter_6_hull.stl" />
+    <mesh name="usb_hub_1" file="usb_hub_1.stl" />
+    <mesh name="usb_hub_1_hull" file="usb_hub_1_hull.stl" />
+    <mesh name="usb_hub_2" file="usb_hub_2.stl" />
+    <mesh name="usb_hub_2_hull" file="usb_hub_2_hull.stl" />
     <mesh name="converter_bracket" file="converter_bracket.stl" />
     <mesh name="converter_bracket_c0" file="converter_bracket_c0.stl" />
     <mesh name="converter_bracket_c1" file="converter_bracket_c1.stl" />
@@ -2196,7 +2411,7 @@
   <worldbody>
     <body name="pelvis" pos="0 0 0.6845" childclass="humanoid_streamlined">
       <freejoint name="root" />
-      <inertial pos="0.000291586 -4.29078e-09 0.0189867" mass="4.9426" fullinertia="0.0190524 0.0180282 0.0105863 -4.17835e-08 3.09726e-05 -5.72257e-11" />
+      <inertial pos="-0.00129627 -4.17586e-09 0.0200553" mass="5.0868" fullinertia="0.0195478 0.0190639 0.0115828 -4.17479e-08 0.000226726 -7.84027e-11" />
       <geom name="pelvis_visual" class="visual" mesh="pelvis" />
       <geom name="actuator_hip_pitch_left_visual" class="visual" mesh="actuator_hip_pitch_left" />
       <geom name="hip_pitch_ring_left_visual" class="visual" mesh="hip_pitch_ring_left" />
@@ -2204,6 +2419,8 @@
       <geom name="hip_pitch_ring_right_visual" class="visual" mesh="hip_pitch_ring_right" />
       <geom name="actuator_waist_yaw_visual" class="visual" mesh="actuator_waist_yaw" />
       <geom name="waist_yaw_cup_visual" class="visual" mesh="waist_yaw_cup" />
+      <geom name="cable_drum_visual" class="visual" mesh="cable_drum" />
+      <geom name="leg_board_visual" class="visual" mesh="leg_board" />
       <geom name="pelvis_c0" class="collision" mesh="pelvis_c0" />
       <geom name="pelvis_c1" class="collision" mesh="pelvis_c1" />
       <geom name="pelvis_c2" class="collision" mesh="pelvis_c2" />
@@ -2255,6 +2472,30 @@
       <geom name="waist_yaw_cup_c9" class="collision" mesh="waist_yaw_cup_c9" />
       <geom name="waist_yaw_cup_c10" class="collision" mesh="waist_yaw_cup_c10" />
       <geom name="waist_yaw_cup_c11" class="collision" mesh="waist_yaw_cup_c11" />
+      <geom name="cable_drum_c0" class="collision" mesh="cable_drum_c0" />
+      <geom name="cable_drum_c1" class="collision" mesh="cable_drum_c1" />
+      <geom name="cable_drum_c2" class="collision" mesh="cable_drum_c2" />
+      <geom name="cable_drum_c3" class="collision" mesh="cable_drum_c3" />
+      <geom name="cable_drum_c4" class="collision" mesh="cable_drum_c4" />
+      <geom name="cable_drum_c5" class="collision" mesh="cable_drum_c5" />
+      <geom name="cable_drum_c6" class="collision" mesh="cable_drum_c6" />
+      <geom name="cable_drum_c7" class="collision" mesh="cable_drum_c7" />
+      <geom name="cable_drum_c8" class="collision" mesh="cable_drum_c8" />
+      <geom name="cable_drum_c9" class="collision" mesh="cable_drum_c9" />
+      <geom name="cable_drum_c10" class="collision" mesh="cable_drum_c10" />
+      <geom name="cable_drum_c11" class="collision" mesh="cable_drum_c11" />
+      <geom name="leg_board_c0" class="collision" mesh="leg_board_c0" />
+      <geom name="leg_board_c1" class="collision" mesh="leg_board_c1" />
+      <geom name="leg_board_c2" class="collision" mesh="leg_board_c2" />
+      <geom name="leg_board_c3" class="collision" mesh="leg_board_c3" />
+      <geom name="leg_board_c4" class="collision" mesh="leg_board_c4" />
+      <geom name="leg_board_c5" class="collision" mesh="leg_board_c5" />
+      <geom name="leg_board_c6" class="collision" mesh="leg_board_c6" />
+      <geom name="leg_board_c7" class="collision" mesh="leg_board_c7" />
+      <geom name="leg_board_c8" class="collision" mesh="leg_board_c8" />
+      <geom name="leg_board_c9" class="collision" mesh="leg_board_c9" />
+      <geom name="leg_board_c10" class="collision" mesh="leg_board_c10" />
+      <geom name="leg_board_c11" class="collision" mesh="leg_board_c11" />
       <body name="hip_pitch_bracket_left" pos="0 0.03275 -0.0025">
         <joint name="hip_pitch_left" type="hinge" axis="0 1 0" range="-1.91986 0.698132" armature="0.04539" damping="1.09688" actuatorfrcrange="-170 170" />
         <inertial pos="-0.00344871 0.0912149 0.000122563" mass="2.7323" fullinertia="0.00440756 0.00382002 0.00426564 -3.4105e-05 1.81314e-06 1.44629e-05" />
@@ -3121,10 +3362,11 @@
       </body>
       <body name="waist_bracket" pos="0 0 0.136">
         <joint name="waist_yaw" type="hinge" axis="0 0 1" range="-2.61799 2.61799" armature="0.00908343" damping="0.187241" actuatorfrcrange="-60 60" />
-        <inertial pos="-0.0206134 2.94003e-18 0.00354039" mass="0.1865" fullinertia="0.000334308 0.00010641 0.000421065 8.62022e-08 -7.99702e-06 -6.95964e-20" />
+        <inertial pos="-0.0190396 6.78375e-18 0.00043237" mass="0.2015" fullinertia="0.00037518 0.000154305 0.000458048 8.61932e-08 3.8144e-06 -1.59338e-20" />
         <geom name="waist_bracket_visual" class="visual" mesh="waist_bracket" />
         <geom name="bushing_waist_front_visual" class="visual" mesh="bushing_waist_front" />
         <geom name="bushing_waist_rear_visual" class="visual" mesh="bushing_waist_rear" />
+        <geom name="drum_hub_visual" class="visual" mesh="drum_hub" />
         <geom name="waist_bracket_c0" class="collision" mesh="waist_bracket_c0" />
         <geom name="waist_bracket_c1" class="collision" mesh="waist_bracket_c1" />
         <geom name="waist_bracket_c2" class="collision" mesh="waist_bracket_c2" />
@@ -3156,7 +3398,6 @@
         <geom name="waist_bracket_c28" class="collision" mesh="waist_bracket_c28" />
         <geom name="waist_bracket_c29" class="collision" mesh="waist_bracket_c29" />
         <geom name="waist_bracket_c30" class="collision" mesh="waist_bracket_c30" />
-        <geom name="waist_bracket_c31" class="collision" mesh="waist_bracket_c31" />
         <geom name="bushing_waist_front_c0" class="collision" mesh="bushing_waist_front_c0" />
         <geom name="bushing_waist_front_c1" class="collision" mesh="bushing_waist_front_c1" />
         <geom name="bushing_waist_front_c2" class="collision" mesh="bushing_waist_front_c2" />
@@ -3221,6 +3462,38 @@
         <geom name="bushing_waist_rear_c29" class="collision" mesh="bushing_waist_rear_c29" />
         <geom name="bushing_waist_rear_c30" class="collision" mesh="bushing_waist_rear_c30" />
         <geom name="bushing_waist_rear_c31" class="collision" mesh="bushing_waist_rear_c31" />
+        <geom name="drum_hub_c0" class="collision" mesh="drum_hub_c0" />
+        <geom name="drum_hub_c1" class="collision" mesh="drum_hub_c1" />
+        <geom name="drum_hub_c2" class="collision" mesh="drum_hub_c2" />
+        <geom name="drum_hub_c3" class="collision" mesh="drum_hub_c3" />
+        <geom name="drum_hub_c4" class="collision" mesh="drum_hub_c4" />
+        <geom name="drum_hub_c5" class="collision" mesh="drum_hub_c5" />
+        <geom name="drum_hub_c6" class="collision" mesh="drum_hub_c6" />
+        <geom name="drum_hub_c7" class="collision" mesh="drum_hub_c7" />
+        <geom name="drum_hub_c8" class="collision" mesh="drum_hub_c8" />
+        <geom name="drum_hub_c9" class="collision" mesh="drum_hub_c9" />
+        <geom name="drum_hub_c10" class="collision" mesh="drum_hub_c10" />
+        <geom name="drum_hub_c11" class="collision" mesh="drum_hub_c11" />
+        <geom name="drum_hub_c12" class="collision" mesh="drum_hub_c12" />
+        <geom name="drum_hub_c13" class="collision" mesh="drum_hub_c13" />
+        <geom name="drum_hub_c14" class="collision" mesh="drum_hub_c14" />
+        <geom name="drum_hub_c15" class="collision" mesh="drum_hub_c15" />
+        <geom name="drum_hub_c16" class="collision" mesh="drum_hub_c16" />
+        <geom name="drum_hub_c17" class="collision" mesh="drum_hub_c17" />
+        <geom name="drum_hub_c18" class="collision" mesh="drum_hub_c18" />
+        <geom name="drum_hub_c19" class="collision" mesh="drum_hub_c19" />
+        <geom name="drum_hub_c20" class="collision" mesh="drum_hub_c20" />
+        <geom name="drum_hub_c21" class="collision" mesh="drum_hub_c21" />
+        <geom name="drum_hub_c22" class="collision" mesh="drum_hub_c22" />
+        <geom name="drum_hub_c23" class="collision" mesh="drum_hub_c23" />
+        <geom name="drum_hub_c24" class="collision" mesh="drum_hub_c24" />
+        <geom name="drum_hub_c25" class="collision" mesh="drum_hub_c25" />
+        <geom name="drum_hub_c26" class="collision" mesh="drum_hub_c26" />
+        <geom name="drum_hub_c27" class="collision" mesh="drum_hub_c27" />
+        <geom name="drum_hub_c28" class="collision" mesh="drum_hub_c28" />
+        <geom name="drum_hub_c29" class="collision" mesh="drum_hub_c29" />
+        <geom name="drum_hub_c30" class="collision" mesh="drum_hub_c30" />
+        <geom name="drum_hub_c31" class="collision" mesh="drum_hub_c31" />
         <body name="waist_cross" pos="0 0 0.027">
           <joint name="waist_roll" type="hinge" axis="1 0 0" range="-0.523599 0.523599" armature="0.0395558" damping="0.762387" actuatorfrcrange="-169.366 169.366" />
           <inertial pos="-0.000103859 3.02457e-14 -7.78413e-06" mass="0.084" fullinertia="1.42574e-05 9.47599e-06 2.05485e-05 -3.26553e-16 6.79097e-11 -6.87378e-18" />
@@ -3255,7 +3528,7 @@
           <geom name="pin_waist_b" class="collision" mesh="pin_waist_b_hull" />
           <body name="waist_frame" pos="0 0 0">
             <joint name="waist_pitch" type="hinge" axis="0 1 0" range="-0.523599 0.698132" armature="0.024143" damping="0.430177" actuatorfrcrange="-123.966 123.966" />
-            <inertial pos="0.00850397 -0.000429491 0.138119" mass="8.1025" fullinertia="0.0725944 0.0559947 0.0340453 -0.00010064 0.00347262 -0.000147511" />
+            <inertial pos="0.00330839 -0.000572821 0.140539" mass="8.3008" fullinertia="0.0747461 0.0613986 0.0373067 1.62459e-05 0.0058712 -0.000208497" />
             <geom name="waist_frame_visual" class="visual" mesh="waist_frame" />
             <geom name="bushing_waist_a_visual" class="visual" mesh="bushing_waist_a" />
             <geom name="bushing_waist_b_visual" class="visual" mesh="bushing_waist_b" />
@@ -3268,14 +3541,27 @@
             <geom name="waist_rod_b_visual" class="visual" mesh="waist_rod_b" />
             <geom name="torso_visual" class="visual" mesh="torso" />
             <geom name="torso_back_visual" class="visual" mesh="torso_back" />
+            <geom name="power_board_visual" class="visual" mesh="power_board" />
+            <geom name="brake_plate_visual" class="visual" mesh="brake_plate" />
+            <geom name="brake_resistor_visual" class="visual" mesh="brake_resistor" />
+            <geom name="bus_plate_visual" class="visual" mesh="bus_plate" />
             <geom name="electronics_tray_visual" class="visual" mesh="electronics_tray" />
             <geom name="board_spacers_visual" class="visual" mesh="board_spacers" />
             <geom name="battery_strap_rear_visual" class="visual" mesh="battery_strap_rear" />
             <geom name="battery_strap_front_visual" class="visual" mesh="battery_strap_front" />
+            <geom name="imu_bracket_visual" class="visual" mesh="imu_bracket" />
+            <geom name="bus_rack_visual" class="visual" mesh="bus_rack" />
             <geom name="battery_visual" class="visual" mesh="battery" />
-            <geom name="driver_board_visual" class="visual" mesh="driver_board" />
             <geom name="compute_visual" class="visual" mesh="compute" />
             <geom name="imu_visual" class="visual" mesh="imu" />
+            <geom name="bus_adapter_1_visual" class="visual" mesh="bus_adapter_1" />
+            <geom name="bus_adapter_2_visual" class="visual" mesh="bus_adapter_2" />
+            <geom name="bus_adapter_3_visual" class="visual" mesh="bus_adapter_3" />
+            <geom name="bus_adapter_4_visual" class="visual" mesh="bus_adapter_4" />
+            <geom name="bus_adapter_5_visual" class="visual" mesh="bus_adapter_5" />
+            <geom name="bus_adapter_6_visual" class="visual" mesh="bus_adapter_6" />
+            <geom name="usb_hub_1_visual" class="visual" mesh="usb_hub_1" />
+            <geom name="usb_hub_2_visual" class="visual" mesh="usb_hub_2" />
             <geom name="converter_bracket_visual" class="visual" mesh="converter_bracket" />
             <geom name="converter_rail_visual" class="visual" mesh="converter_rail" />
             <geom name="converter_12v_visual" class="visual" mesh="converter_12v" />
@@ -3531,6 +3817,72 @@
             <geom name="torso_back_c14" class="collision" mesh="torso_back_c14" />
             <geom name="torso_back_c15" class="collision" mesh="torso_back_c15" />
             <geom name="torso_back_c16" class="collision" mesh="torso_back_c16" />
+            <geom name="torso_back_c17" class="collision" mesh="torso_back_c17" />
+            <geom name="torso_back_c18" class="collision" mesh="torso_back_c18" />
+            <geom name="torso_back_c19" class="collision" mesh="torso_back_c19" />
+            <geom name="torso_back_c20" class="collision" mesh="torso_back_c20" />
+            <geom name="torso_back_c21" class="collision" mesh="torso_back_c21" />
+            <geom name="torso_back_c22" class="collision" mesh="torso_back_c22" />
+            <geom name="torso_back_c23" class="collision" mesh="torso_back_c23" />
+            <geom name="torso_back_c24" class="collision" mesh="torso_back_c24" />
+            <geom name="torso_back_c25" class="collision" mesh="torso_back_c25" />
+            <geom name="torso_back_c26" class="collision" mesh="torso_back_c26" />
+            <geom name="torso_back_c27" class="collision" mesh="torso_back_c27" />
+            <geom name="torso_back_c28" class="collision" mesh="torso_back_c28" />
+            <geom name="torso_back_c29" class="collision" mesh="torso_back_c29" />
+            <geom name="torso_back_c30" class="collision" mesh="torso_back_c30" />
+            <geom name="torso_back_c31" class="collision" mesh="torso_back_c31" />
+            <geom name="power_board_c0" class="collision" mesh="power_board_c0" />
+            <geom name="power_board_c1" class="collision" mesh="power_board_c1" />
+            <geom name="power_board_c2" class="collision" mesh="power_board_c2" />
+            <geom name="power_board_c3" class="collision" mesh="power_board_c3" />
+            <geom name="power_board_c4" class="collision" mesh="power_board_c4" />
+            <geom name="power_board_c5" class="collision" mesh="power_board_c5" />
+            <geom name="power_board_c6" class="collision" mesh="power_board_c6" />
+            <geom name="power_board_c7" class="collision" mesh="power_board_c7" />
+            <geom name="power_board_c8" class="collision" mesh="power_board_c8" />
+            <geom name="power_board_c9" class="collision" mesh="power_board_c9" />
+            <geom name="power_board_c10" class="collision" mesh="power_board_c10" />
+            <geom name="power_board_c11" class="collision" mesh="power_board_c11" />
+            <geom name="power_board_c12" class="collision" mesh="power_board_c12" />
+            <geom name="power_board_c13" class="collision" mesh="power_board_c13" />
+            <geom name="power_board_c14" class="collision" mesh="power_board_c14" />
+            <geom name="power_board_c15" class="collision" mesh="power_board_c15" />
+            <geom name="power_board_c16" class="collision" mesh="power_board_c16" />
+            <geom name="power_board_c17" class="collision" mesh="power_board_c17" />
+            <geom name="power_board_c18" class="collision" mesh="power_board_c18" />
+            <geom name="power_board_c19" class="collision" mesh="power_board_c19" />
+            <geom name="power_board_c20" class="collision" mesh="power_board_c20" />
+            <geom name="power_board_c21" class="collision" mesh="power_board_c21" />
+            <geom name="power_board_c22" class="collision" mesh="power_board_c22" />
+            <geom name="power_board_c23" class="collision" mesh="power_board_c23" />
+            <geom name="power_board_c24" class="collision" mesh="power_board_c24" />
+            <geom name="power_board_c25" class="collision" mesh="power_board_c25" />
+            <geom name="power_board_c26" class="collision" mesh="power_board_c26" />
+            <geom name="power_board_c27" class="collision" mesh="power_board_c27" />
+            <geom name="power_board_c28" class="collision" mesh="power_board_c28" />
+            <geom name="power_board_c29" class="collision" mesh="power_board_c29" />
+            <geom name="power_board_c30" class="collision" mesh="power_board_c30" />
+            <geom name="power_board_c31" class="collision" mesh="power_board_c31" />
+            <geom name="brake_plate_c0" class="collision" mesh="brake_plate_c0" />
+            <geom name="brake_plate_c1" class="collision" mesh="brake_plate_c1" />
+            <geom name="brake_plate_c2" class="collision" mesh="brake_plate_c2" />
+            <geom name="brake_plate_c3" class="collision" mesh="brake_plate_c3" />
+            <geom name="brake_plate_c4" class="collision" mesh="brake_plate_c4" />
+            <geom name="brake_plate_c5" class="collision" mesh="brake_plate_c5" />
+            <geom name="brake_plate_c6" class="collision" mesh="brake_plate_c6" />
+            <geom name="brake_plate_c7" class="collision" mesh="brake_plate_c7" />
+            <geom name="brake_plate_c8" class="collision" mesh="brake_plate_c8" />
+            <geom name="brake_plate_c9" class="collision" mesh="brake_plate_c9" />
+            <geom name="brake_plate_c10" class="collision" mesh="brake_plate_c10" />
+            <geom name="brake_plate_c11" class="collision" mesh="brake_plate_c11" />
+            <geom name="brake_plate_c12" class="collision" mesh="brake_plate_c12" />
+            <geom name="brake_plate_c13" class="collision" mesh="brake_plate_c13" />
+            <geom name="brake_plate_c14" class="collision" mesh="brake_plate_c14" />
+            <geom name="brake_plate_c15" class="collision" mesh="brake_plate_c15" />
+            <geom name="brake_plate_c16" class="collision" mesh="brake_plate_c16" />
+            <geom name="brake_resistor" class="collision" mesh="brake_resistor_hull" />
+            <geom name="bus_plate" class="collision" mesh="bus_plate_hull" />
             <geom name="electronics_tray_c0" class="collision" mesh="electronics_tray_c0" />
             <geom name="electronics_tray_c1" class="collision" mesh="electronics_tray_c1" />
             <geom name="electronics_tray_c2" class="collision" mesh="electronics_tray_c2" />
@@ -3562,7 +3914,6 @@
             <geom name="electronics_tray_c28" class="collision" mesh="electronics_tray_c28" />
             <geom name="electronics_tray_c29" class="collision" mesh="electronics_tray_c29" />
             <geom name="electronics_tray_c30" class="collision" mesh="electronics_tray_c30" />
-            <geom name="electronics_tray_c31" class="collision" mesh="electronics_tray_c31" />
             <geom name="board_spacers_c0" class="collision" mesh="board_spacers_c0" />
             <geom name="board_spacers_c1" class="collision" mesh="board_spacers_c1" />
             <geom name="board_spacers_c2" class="collision" mesh="board_spacers_c2" />
@@ -3571,6 +3922,14 @@
             <geom name="board_spacers_c5" class="collision" mesh="board_spacers_c5" />
             <geom name="board_spacers_c6" class="collision" mesh="board_spacers_c6" />
             <geom name="board_spacers_c7" class="collision" mesh="board_spacers_c7" />
+            <geom name="board_spacers_c8" class="collision" mesh="board_spacers_c8" />
+            <geom name="board_spacers_c9" class="collision" mesh="board_spacers_c9" />
+            <geom name="board_spacers_c10" class="collision" mesh="board_spacers_c10" />
+            <geom name="board_spacers_c11" class="collision" mesh="board_spacers_c11" />
+            <geom name="board_spacers_c12" class="collision" mesh="board_spacers_c12" />
+            <geom name="board_spacers_c13" class="collision" mesh="board_spacers_c13" />
+            <geom name="board_spacers_c14" class="collision" mesh="board_spacers_c14" />
+            <geom name="board_spacers_c15" class="collision" mesh="board_spacers_c15" />
             <geom name="battery_strap_rear_c0" class="collision" mesh="battery_strap_rear_c0" />
             <geom name="battery_strap_rear_c1" class="collision" mesh="battery_strap_rear_c1" />
             <geom name="battery_strap_rear_c2" class="collision" mesh="battery_strap_rear_c2" />
@@ -3581,10 +3940,81 @@
             <geom name="battery_strap_front_c2" class="collision" mesh="battery_strap_front_c2" />
             <geom name="battery_strap_front_c3" class="collision" mesh="battery_strap_front_c3" />
             <geom name="battery_strap_front_c4" class="collision" mesh="battery_strap_front_c4" />
+            <geom name="imu_bracket_c0" class="collision" mesh="imu_bracket_c0" />
+            <geom name="imu_bracket_c1" class="collision" mesh="imu_bracket_c1" />
+            <geom name="imu_bracket_c2" class="collision" mesh="imu_bracket_c2" />
+            <geom name="imu_bracket_c3" class="collision" mesh="imu_bracket_c3" />
+            <geom name="imu_bracket_c4" class="collision" mesh="imu_bracket_c4" />
+            <geom name="imu_bracket_c5" class="collision" mesh="imu_bracket_c5" />
+            <geom name="imu_bracket_c6" class="collision" mesh="imu_bracket_c6" />
+            <geom name="imu_bracket_c7" class="collision" mesh="imu_bracket_c7" />
+            <geom name="imu_bracket_c8" class="collision" mesh="imu_bracket_c8" />
+            <geom name="imu_bracket_c9" class="collision" mesh="imu_bracket_c9" />
+            <geom name="imu_bracket_c10" class="collision" mesh="imu_bracket_c10" />
+            <geom name="imu_bracket_c11" class="collision" mesh="imu_bracket_c11" />
+            <geom name="imu_bracket_c12" class="collision" mesh="imu_bracket_c12" />
+            <geom name="imu_bracket_c13" class="collision" mesh="imu_bracket_c13" />
+            <geom name="imu_bracket_c14" class="collision" mesh="imu_bracket_c14" />
+            <geom name="imu_bracket_c15" class="collision" mesh="imu_bracket_c15" />
+            <geom name="imu_bracket_c16" class="collision" mesh="imu_bracket_c16" />
+            <geom name="imu_bracket_c17" class="collision" mesh="imu_bracket_c17" />
+            <geom name="imu_bracket_c18" class="collision" mesh="imu_bracket_c18" />
+            <geom name="imu_bracket_c19" class="collision" mesh="imu_bracket_c19" />
+            <geom name="imu_bracket_c20" class="collision" mesh="imu_bracket_c20" />
+            <geom name="imu_bracket_c21" class="collision" mesh="imu_bracket_c21" />
+            <geom name="imu_bracket_c22" class="collision" mesh="imu_bracket_c22" />
+            <geom name="imu_bracket_c23" class="collision" mesh="imu_bracket_c23" />
+            <geom name="imu_bracket_c24" class="collision" mesh="imu_bracket_c24" />
+            <geom name="imu_bracket_c25" class="collision" mesh="imu_bracket_c25" />
+            <geom name="imu_bracket_c26" class="collision" mesh="imu_bracket_c26" />
+            <geom name="imu_bracket_c27" class="collision" mesh="imu_bracket_c27" />
+            <geom name="imu_bracket_c28" class="collision" mesh="imu_bracket_c28" />
+            <geom name="imu_bracket_c29" class="collision" mesh="imu_bracket_c29" />
+            <geom name="imu_bracket_c30" class="collision" mesh="imu_bracket_c30" />
+            <geom name="imu_bracket_c31" class="collision" mesh="imu_bracket_c31" />
+            <geom name="bus_rack_c0" class="collision" mesh="bus_rack_c0" />
+            <geom name="bus_rack_c1" class="collision" mesh="bus_rack_c1" />
+            <geom name="bus_rack_c2" class="collision" mesh="bus_rack_c2" />
+            <geom name="bus_rack_c3" class="collision" mesh="bus_rack_c3" />
+            <geom name="bus_rack_c4" class="collision" mesh="bus_rack_c4" />
+            <geom name="bus_rack_c5" class="collision" mesh="bus_rack_c5" />
+            <geom name="bus_rack_c6" class="collision" mesh="bus_rack_c6" />
+            <geom name="bus_rack_c7" class="collision" mesh="bus_rack_c7" />
+            <geom name="bus_rack_c8" class="collision" mesh="bus_rack_c8" />
+            <geom name="bus_rack_c9" class="collision" mesh="bus_rack_c9" />
+            <geom name="bus_rack_c10" class="collision" mesh="bus_rack_c10" />
+            <geom name="bus_rack_c11" class="collision" mesh="bus_rack_c11" />
+            <geom name="bus_rack_c12" class="collision" mesh="bus_rack_c12" />
+            <geom name="bus_rack_c13" class="collision" mesh="bus_rack_c13" />
+            <geom name="bus_rack_c14" class="collision" mesh="bus_rack_c14" />
+            <geom name="bus_rack_c15" class="collision" mesh="bus_rack_c15" />
+            <geom name="bus_rack_c16" class="collision" mesh="bus_rack_c16" />
+            <geom name="bus_rack_c17" class="collision" mesh="bus_rack_c17" />
+            <geom name="bus_rack_c18" class="collision" mesh="bus_rack_c18" />
+            <geom name="bus_rack_c19" class="collision" mesh="bus_rack_c19" />
+            <geom name="bus_rack_c20" class="collision" mesh="bus_rack_c20" />
+            <geom name="bus_rack_c21" class="collision" mesh="bus_rack_c21" />
+            <geom name="bus_rack_c22" class="collision" mesh="bus_rack_c22" />
+            <geom name="bus_rack_c23" class="collision" mesh="bus_rack_c23" />
+            <geom name="bus_rack_c24" class="collision" mesh="bus_rack_c24" />
+            <geom name="bus_rack_c25" class="collision" mesh="bus_rack_c25" />
+            <geom name="bus_rack_c26" class="collision" mesh="bus_rack_c26" />
+            <geom name="bus_rack_c27" class="collision" mesh="bus_rack_c27" />
+            <geom name="bus_rack_c28" class="collision" mesh="bus_rack_c28" />
+            <geom name="bus_rack_c29" class="collision" mesh="bus_rack_c29" />
+            <geom name="bus_rack_c30" class="collision" mesh="bus_rack_c30" />
+            <geom name="bus_rack_c31" class="collision" mesh="bus_rack_c31" />
             <geom name="battery" class="collision" mesh="battery_hull" />
-            <geom name="driver_board" class="collision" mesh="driver_board_hull" />
             <geom name="compute" class="collision" mesh="compute_hull" />
             <geom name="imu" class="collision" mesh="imu_hull" />
+            <geom name="bus_adapter_1" class="collision" mesh="bus_adapter_1_hull" />
+            <geom name="bus_adapter_2" class="collision" mesh="bus_adapter_2_hull" />
+            <geom name="bus_adapter_3" class="collision" mesh="bus_adapter_3_hull" />
+            <geom name="bus_adapter_4" class="collision" mesh="bus_adapter_4_hull" />
+            <geom name="bus_adapter_5" class="collision" mesh="bus_adapter_5_hull" />
+            <geom name="bus_adapter_6" class="collision" mesh="bus_adapter_6_hull" />
+            <geom name="usb_hub_1" class="collision" mesh="usb_hub_1_hull" />
+            <geom name="usb_hub_2" class="collision" mesh="usb_hub_2_hull" />
             <geom name="converter_bracket_c0" class="collision" mesh="converter_bracket_c0" />
             <geom name="converter_bracket_c1" class="collision" mesh="converter_bracket_c1" />
             <geom name="converter_bracket_c2" class="collision" mesh="converter_bracket_c2" />
@@ -3737,7 +4167,7 @@
             <geom name="shoulder_ring_right_c30" class="collision" mesh="shoulder_ring_right_c30" />
             <geom name="shoulder_ring_right_c31" class="collision" mesh="shoulder_ring_right_c31" />
             <geom name="actuator_neck_yaw" class="collision" mesh="actuator_neck_yaw_hull" />
-            <site name="imu" pos="0 0.015 0.2003" size="0.01" group="4" />
+            <site name="imu" pos="0.061 -0.067 0.1775" size="0.01" group="4" />
             <body name="shoulder_bracket_left" pos="0 0.07125 0.2375">
               <joint name="shoulder_pitch_left" type="hinge" axis="0 1 0" range="-3.14159 1.0472" armature="0.00908343" damping="0.187241" actuatorfrcrange="-60 60" />
               <inertial pos="-0.000742243 0.076942 7.64965e-09" mass="1.0033" fullinertia="0.000940649 0.000811439 0.000956545 1.15874e-05 -3.96145e-10 4.17635e-08" />
