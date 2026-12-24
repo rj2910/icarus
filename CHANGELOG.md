@@ -3,7 +3,33 @@
 Releases are git tags on rj2910/icarus. Each one says which Daedalus commit the robot model comes from
 and which kokalos commit the `real` ros2_control block comes from (both also in `PROVENANCE.json`).
 
-## 0.3.0 (unreleased)
+## 0.4.0 (unreleased)
+
+Model from Daedalus `1ba3c66`, from Daedalus PR #51 (build round 2): the power board, the brake
+resistor on its plate, pre-charge, the pelvis leg board and cable drum, the torso trim, the NVIDIA
+computer turned (layout C), the bus adapters on the panel and tray, the IMU bracket and new
+converters. The ros2_control block is unchanged (kokalos `36dfae4`). Daedalus PRs #45 and #49–57,
+also since 0.3.0, don't touch the model.
+
+- **Mass:** 41.65 kg of drawn parts (was 41.29). The spec estimate is 45.3 kg (was 44.9).
+- **Model:** only three links change: pelvis 4.943 → 5.087 kg (+144 g), waist_frame (the torso)
+  8.103 → 8.301 kg (+198 g) and waist_bracket 0.187 → 0.202 kg (+15 g). Their inertias and centres of
+  mass change with them.
+- **Unchanged:** joint names, order, limits and efforts; the motor order; `joints.yaml`; the
+  ros2_control xacro.
+- **Sim gains:** kd follows the new inertias; kp is unchanged.
+- **Meshes:** 2391 STL files (was 2176): 219 new and 4 removed (`driver_board`, `driver_board_hull`,
+  `electronics_tray_c31`, `waist_bracket_c31`).
+- **checks.json is now regenerated, not copied.** Daedalus's copy was last written at `f5e5b5f` and
+  still said 41.18 kg; so did the one in 0.3.0. `tools/sync_from_daedalus.py` now runs Daedalus's
+  own `sim/checks.py` on the synced commit and imports what it writes: 41.645 kg, spec estimate
+  45.3, and all of load, sweep, stand and mass pass. The sweep and stand results now describe this
+  model too.
+- **New check:** `tools/check_models.py` fails if checks.json's mass isn't the MJCF's mass or its
+  spec estimate isn't the spec's, or if any of its checks failed.
+- **Version 0.4.0.**
+
+## 0.3.0 (`df1237a`)
 
 Model from Daedalus `571175e` (Daedalus PR #42: shin covers, battery straps, board spacers and screws).
 The ros2_control block is unchanged (kokalos `36dfae4`).

@@ -2,7 +2,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>icarus_bringup</name>
-  <version>0.3.0</version>
+  <version>0.4.0</version>
   <description>
     Bringup for humanoid_streamlined: one launch file for mock hardware, MuJoCo and the real robot,
     controller configuration in the spec's joint order, and first-power-on gains.

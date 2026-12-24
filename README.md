@@ -20,7 +20,7 @@ Part of the Daedalus repo family. The map is [rj2910/ariadne](https://github.com
 
 | | |
 |---|---|
-| Height, mass | 1320 mm; 44.9 kg estimated in the spec: 41.29 kg of drawn parts (what the model's links sum to; the shin covers are now drawn), +10 % for fasteners, bearings and wiring |
+| Height, mass | 1320 mm; 45.3 kg estimated in the spec: 41.65 kg of drawn parts (what the model's links sum to; the shin covers are drawn), +10 % for fasteners, bearings and wiring |
 | Joints | 31 motorised body joints, plus 12 driven finger joints and 18 coupled ones: 61 revolute joints in the model |
 | Motors | 23 MyActuator on CAN at 1 Mbit/s and 48 V (RSU ankles and waist: two motors drive each roll/pitch pair); 8 Feetech STS3250 at 12 V (wrists, neck); 12 Feetech STS3032 at 6 V (fingers) |
 
@@ -36,7 +36,7 @@ icarus_description/                 ROS 2 package (ament_cmake)
   mujoco/humanoid_streamlined.xml         generated MJCF (MuJoCo 4.2), scene.xml, checks.json, build_report.json
   mujoco/humanoid_streamlined_ros2_control.xml   generated: the MJCF + IMU site/sensors + <joint>_motor torque motors
   mujoco/scene_ros2_control.xml, scene_gantry.xml generated: floor scene; robot hung from a weld at 0.9 m
-  meshes/                                 2176 STL files (visual and collision)
+  meshes/                                 2391 STL files (visual and collision)
   spec/humanoid_streamlined.robot.json    the robot spec: the source of truth for joint names and order
   config/joints.yaml                      generated joint table: limits, effort, actuator, bus, RSU transmission
   launch/display.launch.py                RViz with joint sliders

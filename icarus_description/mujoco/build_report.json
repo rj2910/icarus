@@ -9,9 +9,9 @@
     "meshes": "sim/humanoid_streamlined/meshes"
   },
   "mass": {
-    "total_kg": 41.2876,
+    "total_kg": 41.6451,
     "actuator_kg": 28.736,
-    "spec_estimate_total_kg": 44.9,
+    "spec_estimate_total_kg": 45.3,
     "spec_estimate_actuator_kg": 28.98,
     "spec_mass_budget_kg": 38
   },
@@ -24,9 +24,11 @@
         "actuator_hip_pitch_right",
         "hip_pitch_ring_right",
         "actuator_waist_yaw",
-        "waist_yaw_cup"
+        "waist_yaw_cup",
+        "cable_drum",
+        "leg_board"
       ],
-      "mass_kg": 4.9426,
+      "mass_kg": 5.0868,
       "parent": null,
       "joint": null
     },
@@ -184,9 +186,10 @@
       "parts": [
         "waist_bracket",
         "bushing_waist_front",
-        "bushing_waist_rear"
+        "bushing_waist_rear",
+        "drum_hub"
       ],
-      "mass_kg": 0.1865,
+      "mass_kg": 0.2015,
       "parent": "pelvis",
       "joint": "waist_yaw"
     },
@@ -216,14 +219,27 @@
         "waist_rod_b",
         "torso",
         "torso_back",
+        "power_board",
+        "brake_plate",
+        "brake_resistor",
+        "bus_plate",
         "electronics_tray",
         "board_spacers",
         "battery_strap_rear",
         "battery_strap_front",
+        "imu_bracket",
+        "bus_rack",
         "battery",
-        "driver_board",
         "compute",
         "imu",
+        "bus_adapter_1",
+        "bus_adapter_2",
+        "bus_adapter_3",
+        "bus_adapter_4",
+        "bus_adapter_5",
+        "bus_adapter_6",
+        "usb_hub_1",
+        "usb_hub_2",
         "converter_bracket",
         "converter_rail",
         "converter_12v",
@@ -235,7 +251,7 @@
         "shoulder_ring_right",
         "actuator_neck_yaw"
       ],
-      "mass_kg": 8.1025,
+      "mass_kg": 8.3008,
       "parent": "waist_cross",
       "joint": "waist_pitch"
     },
@@ -698,7 +714,7 @@
   },
   "parts": {
     "pelvis": {
-      "mass_kg": 0.6331,
+      "mass_kg": 0.6328,
       "source": "spec mass_kg"
     },
     "actuator_hip_pitch_left": {
@@ -986,15 +1002,15 @@
       "source": "catalog myactuator-x6-60"
     },
     "waist_yaw_cup": {
-      "mass_kg": 0.1437,
+      "mass_kg": 0.1432,
       "source": "spec mass_kg"
     },
     "waist_bracket": {
-      "mass_kg": 0.1853,
+      "mass_kg": 0.1843,
       "source": "spec mass_kg"
     },
     "waist_frame": {
-      "mass_kg": 0.3357,
+      "mass_kg": 0.3336,
       "source": "spec mass_kg"
     },
     "waist_cross": {
@@ -1034,7 +1050,7 @@
       "source": "spec mass_kg"
     },
     "waist_ring_b": {
-      "mass_kg": 0.0998,
+      "mass_kg": 0.0974,
       "source": "spec mass_kg"
     },
     "actuator_waist_a": {
@@ -1061,16 +1077,44 @@
       "mass_kg": 0.0091,
       "source": "spec mass_kg"
     },
+    "cable_drum": {
+      "mass_kg": 0.045,
+      "source": "spec printed.grams"
+    },
+    "drum_hub": {
+      "mass_kg": 0.016,
+      "source": "spec printed.grams"
+    },
+    "leg_board": {
+      "mass_kg": 0.1,
+      "source": "spec mass_kg"
+    },
     "torso": {
-      "mass_kg": 0.442,
+      "mass_kg": 0.438,
       "source": "spec printed.grams"
     },
     "torso_back": {
-      "mass_kg": 0.103,
+      "mass_kg": 0.104,
+      "source": "spec printed.grams"
+    },
+    "power_board": {
+      "mass_kg": 0.26,
+      "source": "spec mass_kg"
+    },
+    "brake_plate": {
+      "mass_kg": 0.1671,
+      "source": "spec mass_kg"
+    },
+    "brake_resistor": {
+      "mass_kg": 0.1,
+      "source": "spec mass_kg"
+    },
+    "bus_plate": {
+      "mass_kg": 0.012,
       "source": "spec printed.grams"
     },
     "electronics_tray": {
-      "mass_kg": 0.0396,
+      "mass_kg": 0.0425,
       "source": "spec mass_kg"
     },
     "board_spacers": {
@@ -1085,20 +1129,56 @@
       "mass_kg": 0.0113,
       "source": "spec mass_kg"
     },
+    "imu_bracket": {
+      "mass_kg": 0.003,
+      "source": "spec printed.grams"
+    },
+    "bus_rack": {
+      "mass_kg": 0.007,
+      "source": "spec printed.grams"
+    },
     "battery": {
       "mass_kg": 1.4,
       "source": "spec mass_kg"
     },
-    "driver_board": {
-      "mass_kg": 0.25,
-      "source": "spec mass_kg"
-    },
     "compute": {
-      "mass_kg": 0.35,
+      "mass_kg": 0.175,
       "source": "spec mass_kg"
     },
     "imu": {
       "mass_kg": 0.02,
+      "source": "spec mass_kg"
+    },
+    "bus_adapter_1": {
+      "mass_kg": 0.0118,
+      "source": "spec mass_kg"
+    },
+    "bus_adapter_2": {
+      "mass_kg": 0.0118,
+      "source": "spec mass_kg"
+    },
+    "bus_adapter_3": {
+      "mass_kg": 0.0118,
+      "source": "spec mass_kg"
+    },
+    "bus_adapter_4": {
+      "mass_kg": 0.0118,
+      "source": "spec mass_kg"
+    },
+    "bus_adapter_5": {
+      "mass_kg": 0.0118,
+      "source": "spec mass_kg"
+    },
+    "bus_adapter_6": {
+      "mass_kg": 0.0118,
+      "source": "spec mass_kg"
+    },
+    "usb_hub_1": {
+      "mass_kg": 0.004,
+      "source": "spec mass_kg"
+    },
+    "usb_hub_2": {
+      "mass_kg": 0.004,
       "source": "spec mass_kg"
     },
     "converter_bracket": {
@@ -2974,7 +3054,7 @@
     "ankle_rod_b_right": 1,
     "actuator_waist_yaw": 1,
     "waist_yaw_cup": 12,
-    "waist_bracket": 32,
+    "waist_bracket": 31,
     "waist_frame": 32,
     "waist_cross": 1,
     "pin_waist_shaft": 11,
@@ -2992,16 +3072,32 @@
     "actuator_waist_b": 1,
     "waist_crank_b": 32,
     "waist_rod_b": 1,
+    "cable_drum": 12,
+    "drum_hub": 32,
+    "leg_board": 12,
     "torso": 32,
-    "torso_back": 17,
-    "electronics_tray": 32,
-    "board_spacers": 8,
+    "torso_back": 32,
+    "power_board": 32,
+    "brake_plate": 17,
+    "brake_resistor": 1,
+    "bus_plate": 1,
+    "electronics_tray": 31,
+    "board_spacers": 16,
     "battery_strap_rear": 5,
     "battery_strap_front": 5,
+    "imu_bracket": 32,
+    "bus_rack": 32,
     "battery": 1,
-    "driver_board": 1,
     "compute": 1,
     "imu": 1,
+    "bus_adapter_1": 1,
+    "bus_adapter_2": 1,
+    "bus_adapter_3": 1,
+    "bus_adapter_4": 1,
+    "bus_adapter_5": 1,
+    "bus_adapter_6": 1,
+    "usb_hub_1": 1,
+    "usb_hub_2": 1,
     "converter_bracket": 32,
     "converter_rail": 19,
     "converter_12v": 1,
@@ -3177,12 +3273,17 @@
     "waist_ring_b": 0.02,
     "waist_crank_a": 0.02,
     "waist_crank_b": 0.02,
+    "drum_hub": 0.02,
     "torso": 0.02,
     "torso_back": 0.02,
+    "power_board": 0.02,
+    "brake_plate": 0.02,
     "electronics_tray": 0.02,
     "board_spacers": 0.02,
     "battery_strap_rear": 0.02,
     "battery_strap_front": 0.02,
+    "imu_bracket": 0.02,
+    "bus_rack": 0.02,
     "converter_bracket": 0.02,
     "converter_rail": 0.02,
     "relay_mount": 0.02,
